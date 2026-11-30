@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:02:10.801579+00:00",
+  "generated_at": "2026-11-30T10:12:37.337326+00:00",
   "location": {
     "city": "Kolkata",
     "state": "West Bengal",
@@ -8,1020 +8,146 @@
   "topics": {
     "Healthcare": {
       "city": {
-        "summary": "Recent developments in Kolkata's healthcare sector focus on infrastructure expansion and institutional initiatives. The state government announced plans to establish four new medical colleges, while the Chief Minister ordered an audit of the rural healthcare workforce. Additionally, local institutions are expanding preventive and community health services, complemented by student-focused science and technology showcases featuring healthcare innovations.",
-        "articles": [
-          {
-            "title": "Bengal plans to set up 4 new medical colleges - Medical Dialogues",
-            "source": "Medical Dialogues",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQODBCaVF3Wk1CT3B3VG1LLVJ3bnZZVTI4eENzamlYZU9zV0hNQUVsODBEZmhJdkY4NjNwb0hOZ2tHMDdDM1RJZ29GYi1lZGpRQUhRZEl2N2xvcVZZNjJacDEzcVlxQUFaa20tYVRRaHpvYU0zOC1EWWVVNUx2U2t3U0RJSjBLbWU0a0g2N0NRQmtYSnVSTEo1cEI3QlhRcGRxOXBSTUt4TWNZMkXSAasBQVVfeXFMUDgwQmlRd1pNQk9wd1RtSy1Sd252WVUyOHhDc2ppWGVPc1dITUFFbDgwRGZoSXZGODYzcG9ITmdrRzA3QzNUSWdvRmItZWRqUUFIUWRJdjdsb3FWWTYyWnAxM3FZcUFBWmttLWFUUWh6b2FNMzgtRFllVTVMdlNrd1NESUowS21lNGtINjdDUUJrWEp1UkxKNXBCN0JYUXBkcTlwUk1LeE1jWTJF?oc=5"
-          },
-          {
-            "title": "SC, ST Patients with Annual Family Income of up to ₹5 Lakh Eligible for Medical Assistance under the Revised Dr. Ambedkar Medical Aid Scheme - www.pib.gov.in",
-            "source": "www.pib.gov.in",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzZXc5MzBTUmJ6SU91clFRSW9waUVtNUROaV9hNWJ4V3kwU243MU0xdWlGcU05d3FhSXcwU1NqWVp0d2FXOS1qX1Y5eGJvWG9DOTR2cE10Vjhfdmo4M2toRUdBU1RjNnpFUHE4cXk5dnBDcmR1UkJvTnFkbw?oc=5"
-          },
-          {
-            "title": "CM orders audit of rural healthcare workforce - The Times of India",
-            "source": "The Times of India",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVXJJQ1pzNUlMdVpBbUtoTFlieHczRTd6N2hTVWhSMmczMGE1RkdRSy1DNzI3bzc0em8ydzRVU2lVNFJwZ2hBWUItNEloLTFYbmdUUGhUSFJ0MDF3YnBxQmNxUkRzWWNQQm9QRnhVc3l4R0ltdmNOcUhuSG8wVVpIM1QwRmNESnRlbUVPT1pra250cmR0ekx2b1p2SWlqbmhjTXBqeldkSkw2eU1ZdE1IMEhvQTZUVHEySVA4WGpaY1nSAcABQVVfeXFMUFVySUNaczVJTHVaQW1LaExZYnh3M0U3ejdoU1VoUjJnMzBhNUZHUUstQzcyN283NHpvMnc0VVNpVTRScGdoQVlCLTRJaC0xWG5nVFBoVEhSdDAxd2JwcUJjcVJEc1ljUEJvUEZ4VXN5eEdJbXZjTnFIbkhvMFVaSDNUMEZjREp0ZW1FT09aa2tudHJkdHpMdm9adklpam5oY01wanpXZEpMNnlNWXRNSDBIb0E2VFRxMklQOFhqWmNZ?oc=5"
-          },
-          {
-            "title": "RCCRF launches monthly preventive healthcare clinic at Presidency - MillenniumPost",
-            "source": "MillenniumPost",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRVZINGUxUXJXMVNLM0FFYkNHLTRxU2VHOXlBWlVtemY1bnp0MUtBZlQ4WmViQ3RFNkhiWUROY3FvbDREVFJPdFVQTUVyZlVwcWVwZVhMd3gzTGc5SXdnQlp0Z3NpbF9CY1FLckNqZ2JxLWtBVlkzdVJLUm1kcmVpWjk3ZzJiM3c5UkRWaHRzQXc4S1Q3SlRhOTZHanZ0SDlSUHdUM3BhS2dkdmlwQlHSAbMBQVVfeXFMTUxGNTVhSlVibUNXMVpXT0lNVDBSOUpsMy1kNGRMSUw2UlhjN0JrR1VBMWdlQnZ3clJoRnlITG5KdXlmNGl3TzR0VFZvUHZqOXZBZHlUb01aY0g5MXhYSkw4MXlkcGtvSVQwOF9uZHdFZkg4cUROck1jZmZSZTUyLXJTMWJjQkFWaVVYcWhXZEVtSlR4UmJLSFZFWGNIVzhYSS1uUE12djk2emxKcVZsNnZhTjQ?oc=5"
-          },
-          {
-            "title": "JLNM Hospital Srinagar opens 10-bed NICU for critical care - Medical Dialogues",
-            "source": "Medical Dialogues",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWHBVRjFNemlkTUQ4UHQweTBRbXdMOHdnRHIxelFUTExjYVh2UDJRckVOM3UwZU1KZHJDa2NUYVlKTEVVRXlleGJvam1YbkU5b3gzZjJCemE3ZHZ2NWx0WENkVEtsOUJRMklXNjgxSE54d3o3NURXS0Nwd1Y2S2M3cHAwcTUtX2VJZjBEWVZaYzFldXFSaE5DeUZJZkpjTTNXY0dvOWdaOEFpbFlJaUpjWS1QRnl2eG9XTl9wLU80TXFvU3gxMkgzR1JB0gHKAUFVX3lxTE9YcFVGMU16aWRNRDhQdDB5MFFtd0w4d2dEcjF6UVRMTGNhWHZQMlFyRU4zdTBlTUpkckNrY1RhWUpMRVVFeWV4Ym9qbVhuRTlveDNmMkJ6YTdkdnY1bHRYQ2RUS2w5QlEySVc2ODFITnh3ejc1RFdLQ3B3VjZLYzdwcDBxNS1fZUlmMERZVlpjMWV1cVJoTkN5RklmSmNNM1djR285Z1o4QWlsWUlpSmNZLVBGeXZ4b1dOX3AtTzRNcW9TeDEySDNHUkE?oc=5"
-          },
-          {
-            "title": "From puchka to AI-powered drones, six startups showcase diverse ideas at Infocom 2026 - Telegraph India",
-            "source": "Telegraph India",
-            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTjRkSUFZbTlzdjVMdktkdkxmQnhhWTlHM0ZEbk55TDd5bmhKaUEzbnc3UXRxN1ZJVEpNZzlDX3F6RloyX1I1dUdwdXRQRVF1NlB4eU8zWUtmYmRuTFFIVlNQMEVJVlpvV1d2Y3hPNGxwS1lKbkxLeGxqanhiT3poUUlzV3dDcHJyckZzQnhhTWdOdHhXV1RycGRpaWVTRmNLYi16QUk3NGpPTVF1RHZpOHh6Mzc1NGZTYjFsbmdRbjc3NkJkVlNVa3B6dzFXWEIyS1R1NGtLZGU2SE1KckI1akZTQlVHSmZCSlVxMNIB7AFBVV95cUxPTjRkSUFZbTlzdjVMdktkdkxmQnhhWTlHM0ZEbk55TDd5bmhKaUEzbnc3UXRxN1ZJVEpNZzlDX3F6RloyX1I1dUdwdXRQRVF1NlB4eU8zWUtmYmRuTFFIVlNQMEVJVlpvV1d2Y3hPNGxwS1lKbkxLeGxqanhiT3poUUlzV3dDcHJyckZzQnhhTWdOdHhXV1RycGRpaWVTRmNLYi16QUk3NGpPTVF1RHZpOHh6Mzc1NGZTYjFsbmdRbjc3NkJkVlNVa3B6dzFXWEIyS1R1NGtLZGU2SE1KckI1akZTQlVHSmZCSlVxMA?oc=5"
-          },
-          {
-            "title": "Tata Motors Medical Society Jamshedpur conference focuses on teamwork in patient care - The Avenue Mail",
-            "source": "The Avenue Mail",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa21fRXhaZldSQzlwUF95TWlIaGhmR1JuYkFJajB3NTRLNUx2eVRSa2d6WlZNWS11Y0pCM0dIbmI3RGd3QjNLdGcxYjJGVXE5N2pIbFNwYlpyTHMxVFM3LW5aU1ByQ3NpVVNNNXVHZjg5RWp4eFJHX1AzVEViT2FXWURwVUlQM21YelRTNTJPRFJaOUFrSXVyQ0lZR0xOVUpfZGU5T0xCdjAzbTdp?oc=5"
-          },
-          {
-            "title": "Science fest draws 125 students, AI takes centre stage - The Times of India",
-            "source": "The Times of India",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNUVhYTBLSF8zSWROZHN3STFGRzc3Mm85Qk9yOEZUQW5YSlVOdXR1T3dVd2dsbUFlVzdMcm42TU9YZDQ1Z2Uyd1MxblZSbUpEZVd3M2FpSnNjOEVhdU16aVpzY2c3eXA0ek1YUnlGMG5hZ3N2QzlYN281TElBNVgwWlBJVzF2NVpXYmpkY0xHSXhFVzZ2X3hieHhaT0hQcHpyZU5nVWw1cUZ4amx3cWJPbDU4SXVybmJSNTRPMUJtVHE4dmx6YTZJ0gHMAUFVX3lxTE5lSWxHRk9NWWVnbjAweDFJZkdqWGgzVFRiNi01UUljbVdJVUktZnlSV0h6YV9laEFISVp0SmlHLVU1VlhzNXpYc3hQcjNCSjJKRG9CYkZSUndCMjZtMUlibXNJWlNQUTFKejBuYzRiQm85UF9NeTJ2OWliNmdHTDZLRFRzTjVfbm92RU5CcElYb05XNTUzcHJGMEdOdW1OUmU4YnlObDJwbFp2enVmdVNici1ld1o3T3VISWk0SVlodEFXemdkZkdJeEtBeg?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "state": {
-        "summary": "Across West Bengal, regional healthcare initiatives and law enforcement actions dominated news cycles. Plans were advanced for establishing four new medical colleges within the state. In unrelated developments, police arrested two executives from a healthcare firm in connection with an inter-state racketeering investigation.",
-        "articles": [
-          {
-            "title": "Bengal plans to set up 4 new medical colleges - Medical Dialogues",
-            "source": "Medical Dialogues",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQODBCaVF3Wk1CT3B3VG1LLVJ3bnZZVTI4eENzamlYZU9zV0hNQUVsODBEZmhJdkY4NjNwb0hOZ2tHMDdDM1RJZ29GYi1lZGpRQUhRZEl2N2xvcVZZNjJacDEzcVlxQUFaa20tYVRRaHpvYU0zOC1EWWVVNUx2U2t3U0RJSjBLbWU0a0g2N0NRQmtYSnVSTEo1cEI3QlhRcGRxOXBSTUt4TWNZMkXSAasBQVVfeXFMUDgwQmlRd1pNQk9wd1RtSy1Sd252WVUyOHhDc2ppWGVPc1dITUFFbDgwRGZoSXZGODYzcG9ITmdrRzA3QzNUSWdvRmItZWRqUUFIUWRJdjdsb3FWWTYyWnAxM3FZcUFBWmttLWFUUWh6b2FNMzgtRFllVTVMdlNrd1NESUowS21lNGtINjdDUUJrWEp1UkxKNXBCN0JYUXBkcTlwUk1LeE1jWTJF?oc=5"
-          },
-          {
-            "title": "2 Sadguru Healthcare Executives Held In Egg Racket - Deccan Chronicle",
-            "source": "Deccan Chronicle",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV1B0WTBKU192dHRhNkMyQlVmNzk0Tmw2eERJbDNzcWw2UVhxVWRPNm0weTRJNHoyblJSQ21UQlMxRWFaTUpvVXBXT1I2MnFseEg0c09Vc0l0cHBkaGV5Umh2eDVGdkltUDluRFFVbXhKSXR0dzkzSjlTLWk4cHNHZlVrQkRTU005dVRVbDhBYnZpYmFaalJhSWluX2JWN2JaOTA5Zk1vd3NQZ1hFRlBpNXo1WG1BQkHSAbwBQVVfeXFMTjBVenlUUGhpWTNsU2c1N3hsU2UzQ1VlSlFNUi1vUXFRMURGU294STJWVWFNeFpaZjJNcnllaXhTLWhtWk5ST1BfRzAyQ01UenhHeWI2c1lUb0x0OUExU1R2akx0Q0JDenMxVlgxTnlIdndzalNNQVdGVVpYVXRrNTJzTDI5bDk2dnJzTXlJYzY3QVI1bU9yd2dMM0thUVJIUmswZ3M2UC1kVWdDQnRaR0dMdXRVR0NpNl9vbF8?oc=5"
-          },
-          {
-            "title": "Telangana Cops Bust Inter-State Egg Racket, Fertility Firm Officials Arrested - شبكة تواصل الإخبارية",
-            "source": "شبكة تواصل الإخبارية",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CY2M0UGhzQXJZX2ZHNGx1S1d6R0tjaUIxU3YxaXE3TUM0T2s3Z2dCaHY0T2tvSXRLNXM0bXhiNk5ZTHR4UDlqOGloNHUzQW9tY0tr?oc=5"
-          },
-          {
-            "title": "1,800 people avail free healthcare services at medical camp in Vikaspuri under Pankaj Kumar Singh's initiative - https://www.indiagazette.com/",
-            "source": "https://www.indiagazette.com/",
-            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS2c4VnVqMG1hMlZVQnNnbFlhaWhrM2tKemhyelo0U0dpb0hpRHpyVnhwa2ZmZ09xcXhyNVo4QWJ2TjkwbkhUU0VZQ3Y3TUdGTWZPcUhhckhxSjlfSVJNd2xGRUpHbG91N3dYWW1NMjFkdFh6RjhTZWw2WmlFX3gwRjNVYklKWFBPUWNxbloyX0FTOUNRcWxKdnd1c0tHa29UNjJRWEQzX213Nm1va1NuNWlfSFZhaU5jVnpnclg2VUhvM2kxeEVIMXJIZjVJVGkzazNLUDN6VmpPMXBVMWF1MTJ0bUZJUQ?oc=5"
-          },
-          {
-            "title": "Centre weighs monthly subscription charges for Ayushman CAPF healthcare scheme - The New Indian Express",
-            "source": "The New Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdTk3aHhWTnpCd1hLRDdEaEhtZkFQaUU2eFMyZEtCamtPWHZ2eXdpUlBkUzhGdUhqbkNxcC1NNVV3NnRvVWV6MmtUWnZ1bWZHMUhkdW8tdHF3RjBvSXRBMDJnRXQ1NHRZeHdSMFEtcS1pZ19aaVFUWGppVURuUDFYcV8zYnlSa2JxUWZwZU84X1V0OXJvb3l5QmJHdHpZbmU2eEdCNVF3ZE5Fa2Fyb0ZXdEhWelo3bExNSTNLTzNkTjk3RGh3LVFCNVdtMzh3WHNKT2VDNXRR0gHWAUFVX3lxTFB1OTdoeFZOekJ3WEtEN0RoSG1mQVBpRTZ4UzJkS0Jqa09YdnZ5d2lSUGRTOEZ1SGpuQ3FwLU01VXc2dG9VZXoya1RadnVtZkcxSGR1by10cXdGMG9JdEEwMmdFdDU0dFl4d1IwUS1xLWlnX1ppUVRYamlVRG5QMVhxXzNieVJrYnFRZnBlTzhfVXQ5cm9veXlCYkd0elluZTZ4R0I1UXdkTkVrYXJvRld0SFZ6WjdsTE1JM0tPM2ROOTdEaHctUUI1V20zOHdYc0pPZUM1dFE?oc=5"
-          },
-          {
-            "title": "From puchka to AI-powered drones, six startups showcase diverse ideas at Infocom 2026 - Telegraph India",
-            "source": "Telegraph India",
-            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTjRkSUFZbTlzdjVMdktkdkxmQnhhWTlHM0ZEbk55TDd5bmhKaUEzbnc3UXRxN1ZJVEpNZzlDX3F6RloyX1I1dUdwdXRQRVF1NlB4eU8zWUtmYmRuTFFIVlNQMEVJVlpvV1d2Y3hPNGxwS1lKbkxLeGxqanhiT3poUUlzV3dDcHJyckZzQnhhTWdOdHhXV1RycGRpaWVTRmNLYi16QUk3NGpPTVF1RHZpOHh6Mzc1NGZTYjFsbmdRbjc3NkJkVlNVa3B6dzFXWEIyS1R1NGtLZGU2SE1KckI1akZTQlVHSmZCSlVxMNIB7AFBVV95cUxPTjRkSUFZbTlzdjVMdktkdkxmQnhhWTlHM0ZEbk55TDd5bmhKaUEzbnc3UXRxN1ZJVEpNZzlDX3F6RloyX1I1dUdwdXRQRVF1NlB4eU8zWUtmYmRuTFFIVlNQMEVJVlpvV1d2Y3hPNGxwS1lKbkxLeGxqanhiT3poUUlzV3dDcHJyckZzQnhhTWdOdHhXV1RycGRpaWVTRmNLYi16QUk3NGpPTVF1RHZpOHh6Mzc1NGZTYjFsbmdRbjc3NkJkVlNVa3B6dzFXWEIyS1R1NGtLZGU2SE1KckI1akZTQlVHSmZCSlVxMA?oc=5"
-          },
-          {
-            "title": "Taliban orders Afghan women's names be replaced with 'Bibi', 'cow' in official documents in Balkh - The Week",
-            "source": "The Week",
-            "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeE0ydzM4TzNUMzNfUktjV0JSN0RGUGstWUpia29RRHNFUXBfT1hBRW1oT1hiMmNybDBwLVJBem96T213TkV4OGx4YzNackhXdlFtLTNwbGpmaTFWdm91eXo1MUhNRG9pQlpWYWxrVUFQb0hham9SOFJxS2dFQWR1Nl9vRFVNcXJzWDJZZGhHNnFWOVBFTU8zWU1PSkxyNWZVYWhYazlwUHd2NllqM1VvT2p2ei1JUExwM0lidlZoakJQb0ZMdmZiR09EaEhBWkJPdWJaY2FaNk7SAd4BQVVfeXFMTnNSTkF5T2txZnZ4SVlyN0lPamRIRkd3OUY2TnhrY1VsYVk5SFhpVkpKakozTk5HbTAtbVZLUW5qVjN5SzNrd3I3YmhVajdQZ2oxbC1qSTlrT0pENldUMDlFQ195WHI4TzE1MkNZVmRkMEo3ZzhSeGZEVjBIMEt5dTRKZTFua05fQmJ3ZEppTGRjeFBXQmpCOGpOdXBUc2hFRzVfR3lnX1Q1cWpDQnc3WDlNVF9ubE5yX2xkMW5IdkpXWjFEc0RLYm9rU3Z5cnBCcnNMa3dvdFhfTlQ1ZFJ3?oc=5"
-          },
-          {
-            "title": "2 doctors jointly crowned Miss MedGala 2026, one wins Mrs MedGala 2026 - Medical Dialogues",
-            "source": "Medical Dialogues",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWndjY0V6NUFPM0c5Y3NCOUVSOWFWcWcwSnl6aHNhS2tKQ05JcFdMS1NLTHNYVFhDZFpfbmNnRG4zTWJzSTd5LWlfaTdubXdmb2tVR3l1T2JoWENhckhWeU1OUU9LSHI2aHlVZVFFTkZkT2g1dTgxZTdhaE0tUTZSM0s5V2FCZGRNczhXNW02aUUzbkRCb2h6WGxKZ0dTdnB6Z05YM0VfcXREWEVVc21EVzUyWFFiUER1WUxtcFFFbFZad9IBxwFBVV95cUxQN3B2VDZBSkdFUEo4TmRUT3BFbmNMc3FoMjZZeVU0MjVZQTAzbDIyWV9rQldSYkgzUl8zczZzUTdBd2taZmxMOEdidFBOcU9UdnRqM0pES2NYLTUxUlBUV3YtVUR3WkI5QXlkYVRVMWVkUTQxR0w4cTNNOHZfS0psa2RzRnVEanp6NkdvZDY4RXBXeVc2bnVtQkhzZ1NsRkNMSTA4YmJCWHdBcGphei1lOUZYQmhhUm0ybVNPTDJxS2ZkR2VtYVVV?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "country": {
-        "summary": "India's national healthcare discourse centered on technological advancement, affordability, and public health data. Government officials highlighted the country's emergence as a global healthcare powerhouse driven by indigenous research and affordable advanced treatments. Meanwhile, analysts examined insights and gaps within national household health surveys alongside growing discussions regarding the management of chronic conditions like diabetes.",
-        "articles": [
-          {
-            "title": "Early Detection, Lifestyle Changes Key to Tackling India’s Growing Diabetes Burden - INDIA New England News",
-            "source": "INDIA New England News",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTRUUzBmYWpVUFo4MDdaYjlRMUpIeXJyTHNGWHQ3Qk1hS0lSMHIyUDZWMzZ2VkRaZC1ueGo2cGNuZzM0MDRZLXNxWWdFVTVISGpFWmFfbTFqd3RDVllHb1Jyb1pEMVFudWk1aGRpNFlLdzJvandqMmxQTklMdWEza2d5bFBjTmZZUUgwWlEtSms3NzVMeHZXYXR1cVFVNWFSRzVUalhnUGpacFdiRFE?oc=5"
-          },
-          {
-            "title": "[Inquiry & Insights] What India's Household Health Surveys Reveal, and What They Leave Unanswered - The Policy Edge",
-            "source": "The Policy Edge",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVDZDYzlERVpQLUZRVkQwNFQ0VU03S2FUMy1VTE1TT3FfcHE1NUM1YUloTFlDSEpaNVJuMTRyWjhCMWdxZnlQclpfZ1FyXzdIT3JSelQyOEp1Q2pNbGJJeWdVZUR3dVZEZ3l0VGo2eWJKcXB3ZkFMSW9nZ0d6WkpzOFJGbDFsbHVfX3ljZ0xLTDRjOUYwOFdCci1oWWVFRm5sZXZRdUtUaUEwbWF3Y29XYVBVYmZCU0h5UlVz?oc=5"
-          },
-          {
-            "title": "'291 days for a dermatologist': Woman's post comparing US and Indian healthcare goes viral - Moneycontrol.com",
-            "source": "Moneycontrol.com",
-            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc1VTWGE1LWI3MTIxQUtjSlpzQnN3NEZoblBmZ1pPa3VHanV5dXJUUy1nT0VQbnZFREtDSEk3blRPNzBHYW9Xc0hRU1RuOFBXdUdkNDVVNzFBUmlKbWFzTW16NWh4QkRmZUtfN3pDZGp2R1ZzaG00dGVZTi1qYUJFNHUwSWV2WU0xc2VfMVZHUUItSThFNHBHazkwSlgyUnU2emVaQlVNcjR1NEVmYnY4NkpkeEs1V1cyRW9vSV9ZNE1vUXhHZWk5ekVnd1d3elpJSnBWX2FOMUp6Zw?oc=5"
-          },
-          {
-            "title": "India emerging as global healthcare powerhouse through indigenous research and affordable advanced treatments: Jitendra Singh - DD India",
-            "source": "DD India",
-            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd05PRkNSemtsem40bzU2a3VoeHE3YUZjRFNwRGxoSTZNOHN3UC0yQTIzYzRuQUxBWGZ6Vng0bzVla1lyTTRxXzVhaXVhS0lOdTJVT3B6MjhPTkNSM25XdGxubDc4eUYxQ0w4VjVZUk0yVkU2OTRPN3NldTl6WElWXzBiQTVwZThKLW9tTXNkOFM3U2E3XzlnemRaYl9SMXlhZUdHenQzRFprc0pBN2lXN2dzeVJPeUg5OXJGeUF0TG11cXRTT2ZMREJCMHMya3B4NUhEdzVxSHE5ZHJYTFFTZ09vaDlSWHU5QjdV?oc=5"
-          },
-          {
-            "title": "The Mental Healthcare Act, 2017 - IMPRI Impact and Policy Research Institute",
-            "source": "IMPRI Impact and Policy Research Institute",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbS1BazJsRklLY2FTMVpYUVhsbXF1ZFVkLW1FM1BSb0lOTzlRNXY5c0huTldJOFZ5elpydnNNQTY3Q195YjJDQmh0YXQ4TEZwZ09QTlU5R3pTaUcwaFFqTThhalVKN0JzQjExWWtrLVpYc2pRWVhPZTY1ODJ1Nkx2QzQxdG5FX2dC?oc=5"
-          },
-          {
-            "title": "India's healthcare sector set to transform with indigenous research, affordable treatment: Jitendra Singh - The Economic Times",
-            "source": "The Economic Times",
-            "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPTzhfQm5JaEhzbzJvazJ5RVZlRGRRTkhjLXFBZUt2bm1kQUlIbVU5eVFQdGxNX1ZrNkVWbTFOSVJTNmVWd1g1V0RqMktoS2tqYmx0dEctVmxLX1pHY2x4VVVyTWRmMFdTVTJkREluNWszcU5lX0hWUGthUUw3ZFl0ZDhFaUdBWVFKZHNXZFcxV3E1WGZTWDJTdWpxY0pINW13aGJ2U1JwNVo0amU5ZzVqXzE2OFRzZ1NhTE9ON0JnRWhzb1lHN3FvQ2xMQ0dTeHN0d1FPUVVFbGEwbk8xeHBhQlI5ZDFIdHU1RXBINi10ZGtBZF9wMkNXekNhd2hDb1hiZ3FmaVFuWHNiM0d2WkVXVThoNk1iNE1INlFpNlpZX0xsQVZxYnlPeklIM3LSAaYCQVVfeXFMT3M5UDRYMzhpeUJVY21WTmtPWTlxRzZXMDBnTnhIYjBFNjVadVJRa3BlZjFxcUFNTDNxcVBxU1RMbzdUVDFhVUdWUk1xRkdDOEN3cDg1VVB6bHpkVEJpUFpZOHBRUGVjbnM1ay00QXFlSmJzTTh5UUVzT1dIWFpZcHh4TVBYbE14dTVmaW5uQjFYOVROZnVaRm9haFJEZE94aGhjcjFzdDk1ZXMxN3Q1SGhXMTRTQzVsVW04ckRaenFxTW8wdEc2SmdTQnJJc0JlUUtDSnpLLVl5aFFnbTI0V0FVbG02VERabW9wQTVVWTNvZUdHVk9ITldlZ2d1N2ZMa3A3TTNKNnBLdHBxS0F6S2xMc0w1S3JoUXJxWHVxTjBnai04T21B?oc=5"
-          },
-          {
-            "title": "India Transforming into a Global Healthcare Powerhouse Through Indigenous Research, Innovation and Affordable Advanced Treatment; Dr. Jitendra Singh Calls for Judicious Balance Between Clinical Medicine and Technology-Driven Practices - www.pib.gov.in",
-            "source": "www.pib.gov.in",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tRzNHT2VQXzZYSjJPaUl0dzlxWUU3cER1c29zMHlEYTBPekpvUlIzeFZoOVIzdGNIQjAxUXZjLXpmS0F6ckNIMTVKYm02QjVJNXBGaWVPQ3lreHdYWlhjUDdBbG1kZ0VR?oc=5"
-          },
-          {
-            "title": "Prevention: The True Dharma of Healthcare - The Indian EYE",
-            "source": "The Indian EYE",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTC1nNDRiRjhOLWhVazhyY3gtMHl1TDZ2MGNncTZtemJPb3hJZlZsbmN4VUg0RWNsZDdVSWdnZEUxQ1lJVUtaZ29UVVIxd0FHelN1eWgza2p1ZjdtdV93a3RuSkY3LU05RkJVQjNHMlNpOVpacFFPemdDVzVLMTZoU29HWQ?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "world": {
-        "summary": "Global healthcare updates highlighted technological integration and economic challenges across various regions. Major developments included the expansion of artificial intelligence tools for administrative tasks such as staff rostering, alongside new diagnostic imaging platforms by medical technology firms. Analysts also focused on persistent affordability hurdles for consumers and strategies to improve healthcare worker well-being.",
-        "articles": [
-          {
-            "title": "Mean Green Clinch Spot in LHH Healthcare American Championship - University of North Texas Athletics",
-            "source": "University of North Texas Athletics",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSVJndFp3Q2gzRzdpVm1PUUtmcWNmMzZiQkNHQWtnRXhURXpuS2g0a1hXMEE2YlF1NkN1WmVDcVAtSEVTalJGUjNNbDZCRk1fZ2J1cGJGa0FtSUg2UERDYWxZUUhreHhZb01HS3o0ZWVycktGWXROcHpuS3ZiNGpyaHBHNHNFcTVVT3VIS2FZZDJOeFhSSmJzQzZtS1l0WFhjWFE?oc=5"
-          },
-          {
-            "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota - CNBC",
-            "source": "CNBC",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOG42R3VBTC16R2l1ZkNRd0RIS1dtbllmeG9yRHB3SGpTZFpZaGVHamJ3QVdOck9IN1JkSTJuMDh6LVdaSUxyV0NuZ256ZGJ4YnlSaFVwdF9yZGpZeXpaYkZJWlhZLThLTFZFNDkxeEpIRGExeWVOOFl5enMyOHRTYtIBhgFBVV95cUxQaXhGU1FlaHgyTnlTZnAwbk5DRnZhdzNMRmdrbkxidEMtWFFvVXpwOE9xX3dZMEIxQm9TdklqWUx2QThtUHh2a2JnOUFDRHI5bElySm5XN052WmxUVHpKM2RzWW85QVFIeE1DUFQ1ZTBhdHpCWU1mOHJ0RFlOOUZpcmhVQzhZUQ?oc=5"
-          },
-          {
-            "title": "Healthcare Stocks: Finding Growth Beyond the Headlines - AllianceBernstein",
-            "source": "AllianceBernstein",
-            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT1dFeHFXYVhna3FUOUhsQzliNFpFSWQzX29aNXNEd1lKWjdBMVBxQUF6LTdkUTZvbGdBYW1RdUhaWnZ4MTMyV2Ywc291M25IVC1laTNSVFY1cDFYTXdfOWczUmRxS0JSLXFjQ01NbHROWExUcUc1alhDUGRWLUhGWm9lLWZvOUIyUW9jMGYyNzVzczcwZU1TdkV1MmtDT0JoZjlib0N6RXhWUzNXcHJ3akI1TEpGWjNrLThNeXlDaW0yall2aVhXQlVGTnhRVkFKNThlSkp3?oc=5"
-          },
-          {
-            "title": "Affordable Health Care Is Out of Reach for Many Californians - California Budget & Policy Center",
-            "source": "California Budget & Policy Center",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVgxOGptOFVqMENoWDZEaXNQVnlWcUoxZkk0MVJlUUZvN25pN3oySm11Ui03bi1yT1BIMWpzQWFqbnNXRTduZTZfRDdYOWltZ1lIN25WRnVEOGY3MzAzTTBFd2ZyUngwc0xoa3NPb2pDR0ZGclN5czBNZVFGQ294T0dWeXpNSjJ6RlA3NnRiTi0wX2JqOHREZjlQcGlSY0cw?oc=5"
-          },
-          {
-            "title": "Creating a culture of care: How a training program helps healthcare workers support their colleagues' well-being - American Hospital Association",
-            "source": "American Hospital Association",
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcHRjb2xvSnhTcFRpQXVFak16YTdFR1ZEaVRxVXY2ZGY2RlEyT3JpVjVNaV9sU0JFSUtfZUlyOEloVEdLQ0IzV0FtZkJ0WWZ5YVpBVnNIa2lUWTdFd2s3OUpoNTJ5NXBNX2VsZ2JFVkVqS01DU2tvdDVEQ1pKVGdkN2FySGl3NEY4a0NfbTI3MmxwaTFEWHFEeC1QekZiRVctQWdXYlVTV3pURGdTYWtEVU52aXAtei03bWJVcUwwVlp4dm5PLWxMdjQyOEtXNjd4dXFxcS1YelN4ZmVQ?oc=5"
-          },
-          {
-            "title": "GE HealthCare adds new CT platforms and expands AI-enabled workflow tools - Applied Radiology",
-            "source": "Applied Radiology",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNenRSS0M5SnJQRU9jeGtwMzkzSWNFVUc1ZWJhQWxfNlgtcGhPd2tNMmwzOWprdV94YkFfUXdpU0VhTUNWUmVaYW9qU01EVTlmRHVfbTA3MEVDYzdEX2taMG9ZRG9RTkFIMk5iclJaajVZcFBmdTQ2TThPU0JLd2tDMDRDSHBWTUFvd015X2tETnJ1X1htNXRoUU91X2VDenQtNl9VZlBlZEI1aWc2UERMMg?oc=5"
-          },
-          {
-            "title": "It’s the Prices - Michael Kinnucan - Phenomenal World",
-            "source": "Phenomenal World",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YOWhLNzRsbXhqUzJCaWFmbndOZFo4aG1vZVhBX2U4VVN1RHpGMWQ5RE5hNkpyNjh5a21wYlVqaVRwME80WFdFUWZmdUQtN1Q4TVJCMVF1TFJiRTBsSVFwS3VJcXgwMm4xUjN1bjUtSQ?oc=5"
-          },
-          {
-            "title": "Tickets to LLH Healthcare American Football Championship game on sale now - UTSA Athletics",
-            "source": "UTSA Athletics",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ0ZuRzRHYTBVT0hIMnoxUkhrZlhBUy0tQTlJb0xNVzNrUHVHSlYxOWYyNGpFY2JyTUpWblZyR3FvQXJncTdwZVNJeXNwemVMakNZTnI1bnE3eEk3YkYxMXo3N1lKdlZPWk9QZ3ZwOHpzeUQxLWdEV1p0eUFwU2ZqbVF2bWxsNjF5aGYxZzJkcDhjcmRUVVZiQWlSdDBFQy1aZElCWk9nZzlvNzBZ?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       }
     },
     "Technology": {
       "city": {
-        "summary": "Kolkata's technology sector saw developments centered around infrastructure growth and educational events over the past 24 hours. Reports indicate a fifty percent rise in the city's data centre pipeline, though proposed facilities remain small-format. Additionally, local institutions hosted science festivals focusing on artificial intelligence, alongside industry showcases highlighting printing and industrial technologies.",
-        "articles": [
-          {
-            "title": "Kolkata Records 50 Per Cent Rise in Data Centre Pipeline - Deccan Chronicle",
-            "source": "Deccan Chronicle",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObVpIcHo4cnpiWWZhLUdObmVVRkp1RG1nZDRCZDZHbHliQV9CS2VJZ3VDTnNTUW94MElpWE5Jc3M5LWNUZ0x4d3djZ1Y5TElmT1Y1TWhOY2VscFVWMXlFUm02WW0tRlJQWlEyOXFlSUZfVy14Z1VVV0FvTWczeHFIcm5DRTNabGVBVU1aNnZucnZsMW1vUkdjVWh5RFdhQ1R6c1pCZkF5d3JwaE5yNnUxek1lUnUxdm9rSS15QzBLOXE4aFXSAcMBQVVfeXFMTm1aSHB6OHJ6YllmYS1HTm5lVUZKdURtZ2Q0QmQ2R2x5YkFfQktlSWd1Q05zU1FveDBJaVhOSXNzOS1jVGdMeHd3Y2dWOUxJZk9WNU1oTmNlbHBVVjF5RVJtNlltLUZSUFpRMjlxZUlGX1cteGdVVVdBb01nM3hxSHJuQ0UzWmxlQVVNWjZ2bnJ2bDFtb1JHY1VoeURXYUNUenNaQmZBeXdycGhOcjZ1MXpNZVJ1MXZva0kteUMwSzlxOGhV?oc=5"
-          },
-          {
-            "title": "Science fest draws 125 students, AI takes centre stage - The Times of India",
-            "source": "The Times of India",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNUVhYTBLSF8zSWROZHN3STFGRzc3Mm85Qk9yOEZUQW5YSlVOdXR1T3dVd2dsbUFlVzdMcm42TU9YZDQ1Z2Uyd1MxblZSbUpEZVd3M2FpSnNjOEVhdU16aVpzY2c3eXA0ek1YUnlGMG5hZ3N2QzlYN281TElBNVgwWlBJVzF2NVpXYmpkY0xHSXhFVzZ2X3hieHhaT0hQcHpyZU5nVWw1cUZ4amx3cWJPbDU4SXVybmJSNTRPMUJtVHE4dmx6YTZJ0gHMAUFVX3lxTE5lSWxHRk9NWWVnbjAweDFJZkdqWGgzVFRiNi01UUljbVdJVUktZnlSV0h6YV9laEFISVp0SmlHLVU1VlhzNXpYc3hQcjNCSjJKRG9CYkZSUndCMjZtMUlibXNJWlNQUTFKejBuYzRiQm85UF9NeTJ2OWliNmdHTDZLRFRzTjVfbm92RU5CcElYb05XNTUzcHJGMEdOdW1OUmU4YnlObDJwbFp2enVmdVNici1ld1o3T3VISWk0SVlodEFXemdkZkdJeEtBeg?oc=5"
-          },
-          {
-            "title": "Archer Hospitality targets ₹300 crore revenue, plans ₹200 crore investment - Business Standard",
-            "source": "Business Standard",
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQalpfOGVrMm1vMkxpZjJTbjhrbmRjTENoRXE0eXdheGtaSzdVOFZ6VXBhYXRRTGpDTHFaQmtlc0pXRFlDb2pNejJFVk84N3p5MVRRNnNWaDJvZmk4Ym1UQVVVbGZ2UlNMc094NXBuaGtSU3ppQV9UbndoY0F4Sl91Z1RZOC1nWGJPQnBzYVNHcXY1REtRNzZHeGplUmpSSlRNekxlTm1fMXhhN0dVcGZRTmE0WDI5YUl3OEZRQzNGeEN0RVNNcGFXbnVGSWN3ZkZsVnpSMVZjVkRoLURz0gHcAUFVX3lxTFBqWl84ZWsybW8yTGlmMlNuOGtuZGNMQ2hFcTR5d2F4a1pLN1U4VnpVcGFhdFFMakNMcVpCa2VzSldEWUNvak16MkVWTzg3enkxVFE2c1ZoMm9maThibVRBVVVsZnZSU0xzT3g1cG5oa1JTemlBX1Rud2hjQXhKX3VnVFk4LWdYYk9CcHNhU0dxdjVES1E3Nkd4amVSalJKVE16TGVObV8xeGE3R1VwZlFOYTRYMjlhSXc4RlFDM0Z4Q3RFU01wYVdudUZJY3dmRmxWelIxVmNWRGgtRHM?oc=5"
-          },
-          {
-            "title": "BKT to Showcase Its EARTHMAX Mining Tyre Range at the International Mining and Machinery Exhibition 2026 - Machine Maker",
-            "source": "Machine Maker",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMm5CQmN2UEFJc1o5NFplQ3gxbnVCcmdzbmhIWFB5YkxKcV80NmpmekRBYTNMbm1wZ2dGOElRa1BrdG1lNExLRmNWZ002QjZ2TlVrQXNYUHFaNHBzVVdpeVZUcnYyVWFBNlFzVkZmU1kwbVhuUTcxcjhHTU9NcWhvWWw0UDBRdlNrSDN3N1l3?oc=5"
-          },
-          {
-            "title": "Kolkata's Lifeline: Water Treatment Plants, Their History, Technology and the Future of a Growing City - IBG News",
-            "source": "IBG News",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOXFiVlBkaFVBZE5BZmZVMVpEWVM4ZnZkUHNWM1VXNVg2LThXbUsxbXBWalVMWExIS0J0UDc2akZZdFl6SG14ZWNHN21pMmt4X1FYYjlGbVRGR2t2SjNvZ1pMTGZpUHNNWWpsM3pCQ09QVXQ1TVJOSXdueldVT1o5enR5UXR3MjAzTFl0ZzJJUWxneno4NGp0LV9fR1pZODlmTVVCVGFhMmgtZ1k2TERuLWFpRElRNTdiVG0wLWlfSWl2SU44UXZ0WVh3?oc=5"
-          },
-          {
-            "title": "CapitalNumbers Infotech Limited Reports H1 FY27 Results - Big News Network.com",
-            "source": "Big News Network.com",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN1RDUDQyMkV5QVp2N3o1dDlpc0Z0VEtIbHZOczVoeXVJSkxRZFdRSmh5UElhaFl6ZUpPbGJUaTdNeXFOQXNhT3NlcUl3MncweFpvZWJudjBCSUxLV1pMNnZGTVctOFlrYmZGRUV2MzNSUUV5d210ZUJPeFdGRDNBZ1NJbUZ2amRKMDZRdDE4djVaNU1Cb1FMQkotM0pscURicEZv?oc=5"
-          },
-          {
-            "title": "Kolkata's data centre pipeline rises 50 per cent, but all three proposed facilities are small-format - The Pioneer",
-            "source": "The Pioneer",
-            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSF9fby11aTR1N0hOdW5iNWhWdkppelAtLUlPZFEwb3J4TThCaW15TFg1aGJ5SFFmNXJxcnBYLTdaXzJseVVTYmN1N25Hd0w3NjY1Nk5jY2dpcHBGMEFuUGE4WXI0V2NEV0luT21tRk9rUDJmRWxiUkpQNTgwTW40WERjVGduc2stdnJGckktUkpDbk1IQ2djeEpQS2VmQkEyOHd1c2VYUVpTMUxMaXpGODZSMUd1VEl3OXRtUlhjSW9INW9sVnk2RnRMWVNfTXPSAdwBQVVfeXFMTUpVaG1PaGdaTTRlbGZ3MnJtMjFGZnhhUjhFNjBrU1p5bmtKQjA0ci1vY0FGV2VleFlINHZXQUZMRkdOOFYxc2xGV2NUNnhRSmh4ZVFCdXhEcTJ1c3FpZjFjVUpDU2R5S3ZWZExKdkVjNzNOellIRTZLbk56S2dOaElfLWRKUjRXQlF2Tlo5WHNsdXF0dFlZdHVFU1RDSXhLVldidFZsWGVrNHBpOW9ieWhVWkZlVEFlUUx3SlMzamNOQ2dMQVpVMGE1a193ZVZPQ0xWVkE3b014MW9YNQ?oc=5"
-          },
-          {
-            "title": "FUJIFILM India Highlights Printing Technologies at Eastern Print and Pack 2026 - SMEStreet",
-            "source": "SMEStreet",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObDVMZDZRdmVDVWlOVEVBdnpuN0dIY29aRGtiRU5jSjdWbGhyUFBnaWV6cVctdjZWSmV6djU4aE1vX1p3UUNFcHBOanFxTTZNQnU3a1NFc1VJUjFZOS1oR1JFak55b0RRUHh2d3UtbU81Tzl4RkhoTUFFSXgtTTloVmJhZ3Fjb2hzRUR4WEVQNmJ0al9qMTVGS3lUQ1ZZZmVlRE9SVkhoNVllZ9IBqgFBVV95cUxObDVMZDZRdmVDVWlOVEVBdnpuN0dIY29aRGtiRU5jSjdWbGhyUFBnaWV6cVctdjZWSmV6djU4aE1vX1p3UUNFcHBOanFxTTZNQnU3a1NFc1VJUjFZOS1oR1JFak55b0RRUHh2d3UtbU81Tzl4RkhoTUFFSXgtTTloVmJhZ3Fjb2hzRUR4WEVQNmJ0al9qMTVGS3lUQ1ZZZmVlRE9SVkhoNVllZw?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "state": {
-        "summary": "Across West Bengal, recent technology-related updates featured startup showcases and financial results. At the Infocom 2026 event, local startups presented diverse innovations ranging from food services to AI-powered drones. Meanwhile, regional tech firms released their half-yearly financial reports, and broader discussions touched upon international research collaborations in nanorobots.",
-        "articles": [
-          {
-            "title": "Fact Check: Russia’s Proposed Satellite Cooperation With Pakistan Is For Non-Military Use - Howl.Link",
-            "source": "Howl.Link",
-            "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9MQ3pCUFducGM1dXN4eXVtTzdmV3Y4a0stY0JwVzlSSF9nN21TaEZIMDQ2UEVrbnUzbzdz0gE7QVVfeXFMT0xDekJQV25wYzV1c3h5dW1PN2ZXdjhrSy1jQnBXOVJIX2c3bVNoRkgwNDZQRWtudTNvN3M?oc=5"
-          },
-          {
-            "title": "NFR saves 255 elephants from train collisions through wildlife protection measures - DD News",
-            "source": "DD News",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVFpqYWNuc2EtSi0wV0NGRTZQQi1KNGFsSUtGNHAwNUNXRTUxYTJUNmk3cG44WnlTQ3RUU1JWdUh0akctLUJnMVplcFBEOEpMaS02dllmUWl3ZU1VbnFqR1hKdWhzOEdjZWFudEFIbGZMTDdVMHNkVWpQU0I4c09DekQwRm5FVWN6V21HU28wSnZKLWNTVEdiZHo5OTV2bDlqZGFhMXFpbkI0WGda?oc=5"
-          },
-          {
-            "title": "Sundar Pichai Surpasses Satya Nadella to Lead HSBC Hurun Global Indians List 2026 - INDIA New England News",
-            "source": "INDIA New England News",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1BuSFBla2RRY3VKQ1VLejNkUFlpUzdoZ1g2cW5nZ3JqamQ2b1A2OElTc3UwYlZaRERSdkxCeWdxUTRBOFFLeUdhc1MwdVFGYVpuQUFrN0pCMVdhTmlPWVlnejBVeFFuWHZncUZrc2lmcFZ3Y0x4WUdaczFkeWdJaHVYZGRCbmtjX0QzTDk0YS0xbzJsXzU4dndRY2dTUUs4b05PTmR1ejBIdWFNaFVn?oc=5"
-          },
-          {
-            "title": "2 Sadguru Healthcare Executives Held In Egg Racket - Deccan Chronicle",
-            "source": "Deccan Chronicle",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFV6eVRQaGlZM2xTZzU3eGxTZTNDVWVKUU1SLW9RcVExREZTb3hJMlZVYU14WlpmMk1yeWVpeFMtaG1aTlJPUF9HMDJDTVR6eEd5YjZzWVRvTHQ5QTFTVHZqTHRDQkN6czFWWDFOeUh2d3NqU01BV0ZVWlhVdGs1MnNMMjlsOTZ2cnNNeUljNjdBUjVtT3J3Z0wzS2FRUkhSazBnczZQLWRVZ0NCdFpHR0x1dFVHQ2k2X29sX9IBvAFBVV95cUxOMFV6eVRQaGlZM2xTZzU3eGxTZTNDVWVKUU1SLW9RcVExREZTb3hJMlZVYU14WlpmMk1yeWVpeFMtaG1aTlJPUF9HMDJDTVR6eEd5YjZzWVRvTHQ5QTFTVHZqTHRDQkN6czFWWDFOeUh2d3NqU01BV0ZVWlhVdGs1MnNMMjlsOTZ2cnNNeUljNjdBUjVtT3J3Z0wzS2FRUkhSazBnczZQLWRVZ0NCdFpHR0x1dFVHQ2k2X29sXw?oc=5"
-          },
-          {
-            "title": "From puchka to AI-powered drones, six startups showcase diverse ideas at Infocom 2026 - Telegraph India",
-            "source": "Telegraph India",
-            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTjRkSUFZbTlzdjVMdktkdkxmQnhhWTlHM0ZEbk55TDd5bmhKaUEzbnc3UXRxN1ZJVEpNZzlDX3F6RloyX1I1dUdwdXRQRVF1NlB4eU8zWUtmYmRuTFFIVlNQMEVJVlpvV1d2Y3hPNGxwS1lKbkxLeGxqanhiT3poUUlzV3dDcHJyckZzQnhhTWdOdHhXV1RycGRpaWVTRmNLYi16QUk3NGpPTVF1RHZpOHh6Mzc1NGZTYjFsbmdRbjc3NkJkVlNVa3B6dzFXWEIyS1R1NGtLZGU2SE1KckI1akZTQlVHSmZCSlVxMNIB7AFBVV95cUxPTjRkSUFZbTlzdjVMdktkdkxmQnhhWTlHM0ZEbk55TDd5bmhKaUEzbnc3UXRxN1ZJVEpNZzlDX3F6RloyX1I1dUdwdXRQRVF1NlB4eU8zWUtmYmRuTFFIVlNQMEVJVlpvV1d2Y3hPNGxwS1lKbkxLeGxqanhiT3poUUlzV3dDcHJyckZzQnhhTWdOdHhXV1RycGRpaWVTRmNLYi16QUk3NGpPTVF1RHZpOHh6Mzc1NGZTYjFsbmdRbjc3NkJkVlNVa3B6dzFXWEIyS1R1NGtLZGU2SE1KckI1akZTQlVHSmZCSlVxMA?oc=5"
-          },
-          {
-            "title": "Sikkim Moves Closer To First Railway Connectivity As Indian Railways Completes Excavation Of All 14 Tunnels On Sivok-Rangpo Line - Swarajya",
-            "source": "Swarajya",
-            "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNX2RHWUdaczYza2liRE1EbU53UE9aZ0xfSXVDRHlNOEJYVFpVQVNRNEJQbF9aNi1IeXdUWHliYjlIMllKZHdXeWdROVVFN0k0RWtkY0pFbWctcEtwMy1oX1NVdURrcG1WLV9jNG1jbHNGSkl0REpLcWxVZUdISlVNVWRKVllEQjQyWlM4Rjl2UERVbldOd0xpWWRydURINjB3Q0dYMHZ0d1NlQlVvM25GNk8zRDFKTkFQdWVPU0pIdHVXdmdTanZ5OHRvbmNxekVlUmFwNnVvNnotMWUyTWxzZkhYQVZDSVpBV2ItU0JZb09wOWFfQk50ZU0yX2FQdEV0UFpoaWtsX045Q1XSAYsCQVVfeXFMTV9kR1lHWnM2M2tpYkRNRG1Od1BPWmdMX0l1Q0R5TThCWFRaVUFTUTRCUGxfWjYtSHl3VFh5YmI5SDJZSmR3V3lnUTlVRTdJNEVrZGNKRW1nLXBLcDMtaF9TVXVEa3BtVi1fYzRtY2xzRkpJdERKS3FsVWVHSEpVTVVkSlZZREI0MlpTOEY5dlBEVW5XTndMaVlkcnVESDYwd0NHWDB2dHdTZUJVbzNuRjZPM0QxSk5BUHVlT1NKSHR1V3ZnU2p2eTh0b25jcXpFZVJhcDZ1bzZ6LTFlMk1sc2ZIWEFWQ0laQVdiLVNCWW9PcDlhX0JOdGVNMl9hUHRFdFBaaGlrbF9OOUNV?oc=5"
-          },
-          {
-            "title": "CapitalNumbers Infotech Limited Reports H1 FY27 Results - Business Standard",
-            "source": "Business Standard",
-            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZDgxSlFwSEtOTGhmSTBrZXhJRkpiLW9qcHFjWXQ4R1M4cmpfTnhKbDZqMTllUnZXV2dxdjRvZWY1SVRhbnpfamVBb1p0MkRWVF9TcFhfVmlZcE43b0RhakJRcEdjMVh6eW1kRHpNcW50ZnFDZUdUV1BIeDFBTVdHaTMweHM0bmFiWk5icGxkSjhRMEd4Nm03TW5sbnctazhtYUF3SUp6U2UxOG4xOVhQMmpSZEFEbUdqT2dXLW1LZTVkR19aYWFRbEtzWElsVTNRaTlGQ29ab9IB1wFBVV95cUxPZDgxSlFwSEtOTGhmSTBrZXhJRkpiLW9qcHFjWXQ4R1M4cmpfTnhKbDZqMTllUnZXV2dxdjRvZWY1SVRhbnpfamVBb1p0MkRWVF9TcFhfVmlZcE43b0RhakJRcEdjMVh6eW1kRHpNcW50ZnFDZUdUV1BIeDFBTVdHaTMweHM0bmFiWk5icGxkSjhRMEd4Nm03TW5sbnctazhtYUF3SUp6U2UxOG4xOVhQMmpSZEFEbUdqT2dXLW1LZTVkR19aYWFRbEtzWElsVTNRaTlGQ29abw?oc=5"
-          },
-          {
-            "title": "India-UK Research Collaboration Aims To Develop Nanorobots For Precise Drug Delivery Inside Human Body: Report - Swarajya",
-            "source": "Swarajya",
-            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLTlQbzlyOXZvcnFlblZ6SExJblJXQU44MzRJUVVWYXRELUdYZDh4S3B0eWczaUxuUnN2clBsakloWDAxNjlYNkRtbTZRNmhNbHJlOHVRb0ZuYWk4Rk9DLVlaZnh2cERxQ2w3enRsTGloSDllWWhCODFtNUJ5TEJOUzhaY3BWam9OeFB2eXpKUG4xcXltcGZ2Ynp2SkVKWElpVjBTakhnTWdaemYyN2trTm9uczhzV21PMmlybHlSTVJ0ampxQ3NlWWN5N2g0dGp3TGRONm1DTWZtNGhEQ3BlWExIY2xjdFpE0gHoAUFVX3lxTE8tOVBvOXI5dm9ycWVuVnpITEluUldBTjgzNElRVVZhdEQtR1hkOHhLcHR5ZzNpTG5Sc3ZyUGxqSWhYMDE2OVg2RG1tNlE2aE1scmU4dVFvRm5haThGT0MtWVpmeHZwRHFDbDd6dGxMaWhIOWVZaEI4MW01QnlMQk5TOFpjcFZqb054UHZ5ekpQbjFxeW1wZnZienZKRUpYSWlWMFNqSGdNZ1p6ZjI3a2tOb25zOHNXbU8yaXJseVJNUnRqanFDc2VZY3k3aDR0andMZE42bUNNZm00aERDcGVYTEhjbGN0WkQ?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "country": {
-        "summary": "At the national level, India engaged in several diplomatic and technological developments over the past day. India and Denmark signed five pacts to expand bilateral cooperation, with a strong focus on green technology and defense, while similar strategic partnerships were discussed with the Netherlands. Domestically, reports highlighted concerns over India's progress in quantum-safe encryption as future deadlines approach.",
-        "articles": [
-          {
-            "title": "India Lags on Quantum-Safe Encryption as Q Day Draws Closer - Industry Odisha",
-            "source": "Industry Odisha",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSU04WWZkc29kUmVsdV9BQ0dHVFpfdl9tWGZHTnZNRkw1UDVabXpGSnhSUGZ2NHFxZGFBMnd4RXpwd2RSMzFvLWJLOXdLcWRKT0RncVVWUHFlMW5ZRjhoVWlzMmpKbU9mYXc0VlN5eEJwRFZVSGZNMmZrS0tfUTBwSVBYb0JSOFhycWl0ZzlDMzNIMzBWWnBOMTJPc1ZNaThrZnY4?oc=5"
-          },
-          {
-            "title": "Anthropic rejects users’ claims that Claude is ‘trained to sabotage work’ - The Indian Express",
-            "source": "The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdDJudDR5emdZclpqN2oyY0JmVlhQUTJhR0dDVVpnSnZfZmNBaGE3OEJGcVJ5VzZ1OThVUXdwRXJzeGs4YlA4Ykx4UTJCay1tZ1FUaTZPZUtxUGxVOG5PT2V4THVNMThIN0FMcnhtVzB4ek8zdVhONjRuVWNJcTc4MEdJbXRYOGFwLVBnbEZ5LXlaUklTQzN6VURWMzhrQzMwRkEtc19fUVBoQU0tWDFYMG5Md1V0WjNkSS04N3hLZ9IBxgFBVV95cUxPX1VmRXVqUU04SHJMNVUtWGw5Nzd1MHhFbHNYa3VPWGFjdUtzb0pnQWVEMks2clhIOUNZWTlVWHE4Rm11dlR1VVp3WDhBYWN1eWEtbjI0eHhPaTRqbGU2RGoxZExsV21rRDczdEQ4V3JncFpqS0o3QlNVb2JGYkFRWjh0UEVUMVB5R2JVckt3ejNTVm8ydEJOYWVFQ2NQRWdBOEM3UDl3S3VyYW45RnFfdG52bE9tUmNYNWpXUlVVbWg4ZHd3Tnc?oc=5"
-          },
-          {
-            "title": "How have cold storage, modern harbors, satellite tracking, and weather forecasting supported India’s fishing industry? - Britannica",
-            "source": "Britannica",
-            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMF9EQXN1cmdUSWRGVy13cTlOaDJvT1RfMzdSbi02RWNrVjRoa2xiLXd0XzJzdWRiOUE0TzlGaGdMM1p1LXMyUTZ1aWRHT1FYLWpBMzZvbm9rak9yOTZucHE0YjNBbHkyRzBlMy1Ed1ZvVFNubXo0Y0ZBek1CN0tLQ1ZLTUt6alZrbWQ4MU8zc0N6VWlMRWh4RzFjSjdzT1RmbXpCQ25TNHVHbHB5NmlmZmZqNWZxcmg0NWFDaHJaTWJPMVBiZ3lfdGtOcEhRWm4zQkFBN2lNSTZGbFVKUWxvQ0NGVldVZw?oc=5"
-          },
-          {
-            "title": "India, Denmark Sign Five Pacts To Expand Bilateral Cooperation - TradingView",
-            "source": "TradingView",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc1VRckJQRzZwa2xWV0lWN0Vuem9fNWI4VktQQUotTUstTzlFTV9QUkh5R2U0TENlbzhIck51UWc0SXFYU0Fud3M2bzl4bXVzM0Jfa0ZZcXl5NE9HUVJwVm5OeWJSSURETlg4SWFUaFdRVERXaXcxLUM4d1VpNVpGMnBOc3Nmek9keTZoX0laRUs0d1BiV3pVMl9sZm82LUEwdnJHMkhhdFp5VEctbUNPdG5PWGZlWUstQlE?oc=5"
-          },
-          {
-            "title": "OpenAI files counter-claims against Apple, accuses iPhone maker of stealing its technology, pressuring su - The Times of India",
-            "source": "The Times of India",
-            "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPUW02V0wzWTMzQXBORnllVGdMWTZfeU83WFpGLURPNXV0RzBNUGl5a2xBZUpqSzJvanc0TDc0dGRWTlI4cHdodS1JT1lQRi03Y0VJcGN4SHdaSERqQXVfbFJCTW5MRWxTanpNLWJrTi1YMlUwWU9HT1JZZy1TNTRUSHh3aXRjN0lqUFBNTU16aUVxeVpTUGNMNF90ZTJHZXNBaHJaODNWQ1ZNV0xhT00tMmVWcm96dFlub0xUMEt2TUJsOXRKVEZzVUtoZDNwUDE2UHNQNHMyRGJaR0dTMTNJNkM3RXBZZzZqT3NNZnJpaWhFTGhrZGpoTkpJNFFCREdlMTNaMkgtcEZfb2MyLWY0TTZPV0hLdzdTZWs1REVRRGw5UFYtUDBRMTFrZVREXzhxNEpxVHB5Tm04SGFuWk5CVmxUYnTSAcoCQVVfeXFMTkl4YXhsMDNQUGEzYzJVQmJuS2RnNnpYbGNBSWpXeXRpbk1OZmpyb3pQVk9NQVNvelI0bEtxdVpsNDZUUjZ1Um9FVmVwSDRMX1pyZmNkZEZrazZCR2N6Zkh4VDFRR2FZMGhiVVBVY3JPWGRZRHRNb3RoWThSWGFlTWlYbWxoalVmRXRaeFQtWUotaGxtQXlrb2RpczVzZUtCOTZXbDZJZDFLN3gwcFNMZEVKNjgzM1J4WllXNDk2VzU1MFNUR0NRU2xZOF9MLWJURThkdEl3SFZSOG9Ham5jT3UtdXhqRkxFTDhUbWFWMlFMNlctMktfdGFyYmd2c1Y0NnFHMEpEcnBQQUVLemtCbEU3Z09BczFnYlFsWG5JNEprUWZ3YXRrMlBSelpMWV9Xalp0ZXBMU3o1a3ZfS1ZSOW8yS3llS3Y1Qi13?oc=5"
-          },
-          {
-            "title": "India’s Startup Leaders 100: 9 Named, Ranking Unconfirmed - shattered.io",
-            "source": "shattered.io",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYl9NRjN0UDBWdEdaemJ3WkxNZF80TmpjU0pxbzZpNDlaa2RxQ19UcUtLTDZ5c1FZSWJPUWRiMXp0a0dyMWRWTGRPWDI0MXNQMjRncWZxc0RTSmxsc3BaeXJDUlVzNWpfZDZlMjNBcnVtNU5rU2ctTS1mQjctclFZelE1MHU0WDZ2UFhWeGlZTUtfbEo0QnA5U3FxUQ?oc=5"
-          },
-          {
-            "title": "Denmark Seeks Deeper Defence, Tech And Green Cooperation with India - NDTV",
-            "source": "NDTV",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzU5XzFBVnpiZTlUMmg0NjR1eGp5VnZCamZiMHZuWF9WM2dMcTlqV3M3WGZYM09EbWYybGZ1S2dscXJtTUI4WWx5MXNXQTNZbVh1ekdIQ1I2R0ZYVDM1OHlQaXkzYUZRTmgyNDNWdlBQbVJVNkJsZ0gySTkyTm9rLWZqOVZMdTVHdUpDTUFLQmZGbjdLRm1aVUhvQzFJdWhieW4tMkJOZE83Q3fSAbMBQVVfeXFMTmw4TWpIQ0VsTzcxemdFRUJsN1h0bUdlbWlIYjlkZEJCRWhLR25jbWpsd0RTTWNBQWtzSzduQkNCaURvSndya2N0MlEzSDRNbDgyWTR2SllRbHZGUjl4YXh2NVZNQVRVcFBEVnowLXVsZHZOMGZLT2tVQTllS2U1UXlzUG9TbnBUZG9kUmNscmxVRUd6TXp2OFdTQzdmTlVWLWk3TDFiZWhpU3BDQ1JtNmxrbm8?oc=5"
-          },
-          {
-            "title": "India, Netherlands look to deepen strategic partnership in technology, defence, renewable energy: EAM Jaishankar - DD News",
-            "source": "DD News",
-            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSUF3TWRNTGl0VTFuMENwSEVGaVh3RTNWTG5pX1c0cXBMTTJZV1lfcFJibTFrQmhMdk44SGZlSlQ4ZGZReXUxd2w4TEg0WFBZa2Z6UzRrQ1VMV3l2MUhTTl9vNTE2WU0tSVBfTVlqX2hsR1lmMjQwUGJBX2RFRXlNX3ZSMFZZMjMwcW13YjNOOE95ZmtPcXpOZVZFNUZLRDNaajgyZmdJY1p3NktWRk55TWJZelJ3MHpranRLM1h2OUZUdzNuUUVHbW16Q3Y0czg?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "world": {
-        "summary": "Global technology news over the past 24 hours covered a broad mix of workforce discussions, infrastructure incidents, and corporate updates. Analyses focused on the intersection of technology and worker power, as well as the shifting demands on tech vendors to sell trust rather than hardware. Other reports noted local operational impacts from technical outages, such as a spectrum disruption affecting a municipal jail.",
-        "articles": [
-          {
-            "title": "A future for all workers: Technology and worker power - Equitable Growth",
-            "source": "Equitable Growth",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONG5HYjBYTEJ5MFUwLTFWbEVZNjl2WEY0SDF6RDJGUl9HYllsSThseEttTmdodk5RT2VGSnltNWRYVC1KNkZDUzJpejlnMVAwTnR1T0d0X1FTMGJ2ODdXV1IzNUpsbXRROHpjYWIwY095NTk2a2ZYaHRSYkpZQ1FhUURfQ1NrX08zRUpTSW50NlFxaU1pbE5N?oc=5"
-          },
-          {
-            "title": "In a post-Mythos world, technology partners must sell trust, not boxes - SDxCentral",
-            "source": "SDxCentral",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0xJZGZHVW9oS2lMa2JsWE1HbUNHZld2WUw3UEY2OFBmeXVzMWNXT2FYcXlTVmVSSW81a0ZxbHVBRW53MFFUc2RpaFZPZFdyRzdWRWt5SFptNkljcEhWNzRtaW5BRDB2bE5kUlItdE53c3NWOTlYaVN6WmpZeUlwNzMxakV2THRIbFYxNlBhQ1M5NFFIaXM3V1Z0Tm9VTVdiSFp2UXRnTG4?oc=5"
-          },
-          {
-            "title": "Spectrum outage affects technology at the Norfolk City Jail - WAVY.com",
-            "source": "WAVY.com",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWJJam9PRjBQdV8tdXBkUkowZlg0Q3NSb0I4bWdSX0YyMzd4aUo2WTBfYnF4NEFGTVhsWnlfamtZMVExU2lxU01ZVW1lb2pFMHh1UXBiRkk3NUltTXMtYzV6VnVTTWszMUtpSzlOeHlvVF9kM1JxWTFvNHpId1FacE1WakNWZDkzLS1WbUlwRUxuQVBHMVFhZlNsTDRWbUNnNm5RZmZJVU7SAa4BQVVfeXFMUE5lYTN4UWFGbWE3MmhjQlBZclpmWkZoT2FSXzlnMG5kci1VampwX1hDUnVWck1rUzVMdlBLTmJ0anRsdFZtc1Y4VDR6bHNKT3FEMjJBRlVJc1o0MmpZNUxSY1hTOUhQR1dFNnlqNTFta1lzbnYydG1RTDF0SjkxNnFmV08wSmdTMVdRLU80VnpCak1oeHhYb0l3NVFfVzEyR3JkRXV2eGd2ZUJmVlFn?oc=5"
-          },
-          {
-            "title": "Central AI Technology Group (SEHK:1735) Stock Looks Fully Valued On Sales Expectations - Yahoo Finance",
-            "source": "Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNlJaWU5UYWdnamF0d1pUN3A1UzNKcnl0SEF5NVJ4M3V0c3YxQnlpdS0tQ3U1QmoxOUZsYmJpQlVzMk9zRzhRczlCaGFGTkVBd3hFUk1HSXZIUWg0LWluSkpnTFptVklrZmpwNVVfUFBFUkFENmRHYlB4bW1ic2lKbTN5NGFnMWRYZWxjNW1vOURQYXdhV21EcUZGd0JlUQ?oc=5"
-          },
-          {
-            "title": "Technology, expanded staffing reshaping CalFire - Moorpark Acorn",
-            "source": "Moorpark Acorn",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZlBhOXdvNE02Y2JFR29DRHRJaDJCWEFCQ3EtSzVCeHJuMDI5T3BqQi1YVnBaaDE2d0JHRkNwUGk3SFBzM2NrUHhDNGtxcWZpZU9kQ2VKVlU1Nk9EZGYydHBtYzlpamc1UnRZS2QxTkpiNDRJdHg0N3poVVp2VDJ3REFkS2MxbW8?oc=5"
-          },
-          {
-            "title": "Using cameras and allied technologies - Wildfire Today",
-            "source": "Wildfire Today",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEUVRzQ1ZkNm9GczFYbG9rWnFvM0V2bjBHQmZDNEtVSmdVMGlqam1YMzBHZEFOcHl4QjR2ZC1BSXBLTl9lb0xSZkVJOWJBY2FaSmk5U09nRC1WZ3NzeWlZejdUczlzVFlIQnVYcDZVSDQwZw?oc=5"
-          },
-          {
-            "title": "Ochsner Health elevates neuroscience care with innovative technology, expertise and a team approach - NOLA.com",
-            "source": "NOLA.com",
-            "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOT0ZYWTg3SElHUG5VcC0zTF9Ya2k4NXFZRFlJc2tEM1FTT2x4a3NhcWlpbHlPYnpXeHRTS1lnQWZCWGxxQU1ucGRLdG5rS3pOR25yV1NGQ2pfYUpoMkFGWkdoV1VZVW5TXzc5NThxNEpqamhvcndKSzZ6SDRtR2FaY1JZWElTLWJRRkUxZFJadXVyNmlZQ3BseWNsd19JblZ3UVVZbC1VYWZnR0wzMjNKTkkwYVVnWF9fOXFfNUphVXlCSV9KS3BHR1dtNXptYmxtWXRUQ09Vd04xMnNhYnBrTnlYQWt4TU96SHVwTmh3d29ENy1UMDVWVGlTT2E5UGdpS1VOdDdqWkluVHlOakRFdlYtMlFTNWVKc2VRSVlERHBlTFNaMFBjME1TSdIBqwJBVV95cUxOT0ZYWTg3SElHUG5VcC0zTF9Ya2k4NXFZRFlJc2tEM1FTT2x4a3NhcWlpbHlPYnpXeHRTS1lnQWZCWGxxQU1ucGRLdG5rS3pOR25yV1NGQ2pfYUpoMkFGWkdoV1VZVW5TXzc5NThxNEpqamhvcndKSzZ6SDRtR2FaY1JZWElTLWJRRkUxZFJadXVyNmlZQ3BseWNsd19JblZ3UVVZbC1VYWZnR0wzMjNKTkkwYVVnWF9fOXFfNUphVXlCSV9KS3BHR1dtNXptYmxtWXRUQ09Vd04xMnNhYnBrTnlYQWt4TU96SHVwTmh3d29ENy1UMDVWVGlTT2E5UGdpS1VOdDdqWkluVHlOakRFdlYtMlFTNWVKc2VRSVlERHBlTFNaMFBjME1TSQ?oc=5"
-          },
-          {
-            "title": "My love/hate relationship with technology - Bassmaster",
-            "source": "Bassmaster",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSjNGMENzNVpFQlAxYmhxMEdRN2k3Slg0U09POC1ycU03UkFidTVReHhsOUw2NUxFYjdUUnFaRGtoUU52TXotSmVxVjJLZVpKcVg0MURCSzFiQV8yb2NQN0k2Zmc3Mkx2Qi1xUWk5TG0wbF90c05vcnB0MTRVd2xLV3E5Q2x4QmkzeG50M3Fn?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       }
     },
     "Technology or Healthcare Conferences/ Summits": {
       "city": {
-        "summary": "No headlines found for technology or healthcare conferences or summits in Kolkata over the past 24 hours.",
+        "summary": "No notable stories turned up for this topic and region in the last day.",
         "articles": []
       },
       "state": {
-        "summary": "No headlines found for technology or healthcare conferences or summits in West Bengal over the past 24 hours.",
+        "summary": "No notable stories turned up for this topic and region in the last day.",
         "articles": []
       },
       "country": {
-        "summary": "Recent discussions in Indian healthcare media focused on the future of diagnostics, questioning whether convenience alone can define quality. Additionally, announcements and community discussions surrounding the upcoming Healthcare Leaders Summit 2026 highlight ongoing dialogues regarding health tech, patient safety, and hospital leadership in the region.",
-        "articles": [
-          {
-            "title": "Beyond Discounts and Doorstep Delivery: Can Convenience Alone Define Quality in Indian Diagnostics? - Voice of Healthcare",
-            "source": "Voice of Healthcare",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSlpDWG9jUlo1dmM3REdjaFRNWXJNcUhjZkVVRWNEZ1F3NHVHUi1udFUzSWE2V0g1OUxRRmxEUGtQQnVqclY5VE5iaTFzUXNBZmgzemhMcmVrcktkVW9WZmNQVGp6cVFrV0phNllBWUc3NW41al96ejBfaEQxa0xiR1JxS2RhWjRfX3VsREFWclIteUFIM1F0UndEcmpEMEhlVHdxeVhTTmdCa09D?oc=5"
-          },
-          {
-            "title": "HealthcareLeadersSummit2026 #BengaluruHealthCommunity #HealthcareIndia #BengaluruNews #HealthcareInnovation #HealthTech #DigitalHealthcare #AffordableHealthcare #PatientSafety #HospitalLeadership #He - City Today News",
-            "source": "City Today News",
-            "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQZUN3WE9fMXcyVXd0MzJrMEZYUFlTS1NfMkNUSlBjOEtxV3BRUU9ULU4xSDNHaU96N0VlTnJWZXo5clhoWTR0ZGMzSWFtcDJublhocWZBSVA2VEE0WHNCdmVQalJ0TnJEUjEzdWRaTlBmQ2hiSDBrWFVuR3pPZkdvQ2ludzJKTkpJeWpHQ1dGTGIxaWl5NDZYVHdLNEt6Y0JoQkVXTnJpR1NvSXpGRHMtY1pzSTFOaGd3VzJialdXSU9Yc3FURDRSR2N1UEhMV2stdWNZbE1WUi03YWR0MWxEUVhUOVpBTWI3U2dqaWlMV3JFbjlfcF9yQ2FfR0RoWjgzWE12NHhOeVlTbUowQWpfUTdlNk1XZHM0bmhtdFBSSUtkSmxtQzRWRkVhRzZRU3VVUjFpQm5sblJ6Z3BKYjg0?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "world": {
-        "summary": "No headlines found for technology or healthcare conferences or summits globally over the past 24 hours.",
+        "summary": "No notable stories turned up for this topic and region in the last day.",
         "articles": []
       }
     },
     "Spatial Computing": {
       "city": {
-        "summary": "No spatial computing headlines were found for Kolkata in the last 24 hours.",
+        "summary": "No notable stories turned up for this topic and region in the last day.",
         "articles": []
       },
       "state": {
-        "summary": "No spatial computing headlines were found for West Bengal in the last 24 hours.",
+        "summary": "No notable stories turned up for this topic and region in the last day.",
         "articles": []
       },
       "country": {
-        "summary": "No spatial computing headlines were found for India in the last 24 hours.",
+        "summary": "No notable stories turned up for this topic and region in the last day.",
         "articles": []
       },
       "world": {
-        "summary": "Recent developments in spatial computing and portable productivity hardware include reviews of new augmented reality devices such as the XREAL AURA and the Inair 2 Go Pack, which offer portable big-screen experiences and remote PC access. Meanwhile, broader tech sectors saw advancements in quantum computing workflows and cloud-based geographic information systems for local government infrastructure.",
-        "articles": [
-          {
-            "title": "U.S. Naval Research Laboratory and BlueQubit Demonstrate Multigrid Carleman Linearization Workflow for Nonlinear Fluid Dynamics on IBM Hardware - Quantum Computing Report",
-            "source": "Quantum Computing Report",
-            "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVlBHNE1XeE5PYkw5VHFPRVNaUDVXaDR0ZUFIbFViN2NnSHd5QTdXZlNPcFRqUmRRY2tVaU1UcmZ1TktEaTFOMDdzNWxlaFZfRDhwaExTQnhHZmIxbFRJX3gyUXdoeFdxcXRjTG5pYnhtSmZoRk1rNWI0TEFnQ3UzeC1zNHluZEJnQWM0bnpWU3BtUk53Nl9jOWliU1lZSGgtUlFJd1lOWk8zZkZhTUNXcUszd3pBMVAzQ3BIbVBwQ1FpQ2RnWDRIOU16alBiR2hGckJ6Yld4dXhMTVBmRVVaWFhaV1J2T2tkY09IOWdLeGYxLTd2UGxyVnZlZzVaYXM0Z3VrejBqTzFJd9IBjwJBVV95cUxOOUY4cURXWmQxNWxkSnNWOXVYVGJSSEtMUGdHcURRTURJVnRIYVZoRHVyT09KN29MdzVJdkdBSFMxZk1qenNHemdUNmpSOTJrc1AxUkswYlBwYVRnR1UwS0FOZ1owQ0NoREw1UnpwcmhUZ0E4UHdBdDNDY2xsWl9zN3VUa1FMNmR4LTloLTI3N3JoTllwenJoUGxnXzVBOGZ0VFJ6N1Nha3ZGanhVNG5jNDd3TUctUUxNamE1a0JrSGVCOERQa1I0ejM4cG9HOFV0T0xsc2xzb1ZTdERGSXY2VFI4Wjlqa1R6M092UGs5aDQ2SWNCSVZPYlRHS0FPcmdxcGRrVldTNzZHcFowdUo4?oc=5"
-          },
-          {
-            "title": "Portable big-screen productivity with remote PC access: Inair 2 Go Pack review - Notebookcheck",
-            "source": "Notebookcheck",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPR2dLVUxVRGtINHR4T1NCZlpuSkUweHlTNU5LbExwbWtVaUMxVFlLNmgxNUNab29QSUtWOGJOcmNDRWxfTEVMTFFwMGdGNmtDSGhmdXRkUWRXY2V2TEJNQTY3cHBldm0zQ3JPX2dLT0Z3alpscWJPb0xvZTA2QUYzR2F6WEFDX2g3elJ5T0Y3NU1NQUN2bTVmTmFUVG5mUjMyYjZEdUNTbTEzdm9uUjE0MnV0Q1pZWi1aTDA5ZGxYbw?oc=5"
-          },
-          {
-            "title": "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor Using Spin-Selective Orbit Qubits - Quantum Computing Report",
-            "source": "Quantum Computing Report",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVHU0clBLU3EtcTBDaTJLcDRGaGkzNDc5V2N1NjdrUWNpTEktaVZVek9nNlJmVWVib3daeG1yZFUzUTBtejVSaGY4Mnc1VDJ0aUk2S253OVBuREpLTm9vTnh2SFNaaXdrUUNrU0xjR1pxNTh1bC1PM0RGMVp4VDVrMGFvUW96VkMxNURaUmJkaUtkdU5VYlRWSThsNUdsMDJ6OVdMbGdsZEFxT05YZDZfbWkxWnVnS1BHUG0tMktIRVFZRjF4Ym1aZkEwWFlLTzhtenNLbNIB2gFBVV95cUxQaFJPZHBQcXY1RjV2VU5rUFI0MG9JVnZidlpqdG1ZRXRTNzk4bHJxZmxyQ1FacV9KLXBQckRWZUNzZEFnUUc5YmNlVFVRYldZT2p2Vy13N3BDckpnTThUVFd2TUVUM3owTHFUZ05jVFptRTFkdGtYc3JFSWVCOWZuLW5rVkdpQlE4eGhkdDNXV2NWNUh6Rk1rMUpyWHp4aUJxU0pLeXFDZGo1cDctTTZES0VyRk16NWgyd0hyZDhSYzVaeTVoTHNaczY5ZG9XTk51VURlLXBEeUIyZw?oc=5"
-          },
-          {
-            "title": "XREAL AURA review: Is Android XR really worth it? - Android Authority",
-            "source": "Android Authority",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UUmVZcU11ZWJ5bkY4RHBxZWg1VS1CeWdBOTJjUjBORWdxaE5Hb3BNN3N3THZwQmZfQlNNU1NJaUIwMVMwdkp4RW0yZFlkOFZpdHFPb0xmbnhDOC0xOGp4ZWY0SkRfejhyZlRF?oc=5"
-          },
-          {
-            "title": "Tweed Shire Council to move its GIS to the cloud - Spatial Source",
-            "source": "Spatial Source",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYWVZOGFVdUYzTHRBUkdSS0dKVHphRU5ueTZuTEdMYVM1WHlZNlRwUFg5aVhWNFV4SGo5MUpkMkFYb1otMGFIdWF3aC1DR3JBcmZQY1Zka3pyU1pSQ0tHV0JiY2NjRDNFb01oamZMU3NCLWVpYVZSeWxubHdRQjdlQ3JXM3dVZ09sZWc?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       }
     },
     "Spatial Intelligence": {
       "city": {
-        "summary": "No headlines were found regarding spatial intelligence in Kolkata over the past 24 hours.",
+        "summary": "No notable stories turned up for this topic and region in the last day.",
         "articles": []
       },
       "state": {
-        "summary": "No headlines were found regarding spatial intelligence in West Bengal over the past 24 hours.",
+        "summary": "No notable stories turned up for this topic and region in the last day.",
         "articles": []
       },
       "country": {
-        "summary": "Recent discussions in India highlight workforce development for the creative sector alongside industry analyses of drone survey companies. General consumer technology comparisons also appeared, though direct spatial intelligence developments were thin.",
-        "articles": [
-          {
-            "title": "Educating for imagination: Building Bharat’s creative workforce - The Hans India",
-            "source": "The Hans India",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR0Y3eGtKUlpJT2VRSDVmVVZWTmwwRnB6cDZiRlNodThrMlVwTkFWc1FkS1dJRTV4c1lac2RGS3dpczNvN2g3MzBUQldwaVZHRHFOZEJDSFdSM3U3Mjg5RmJ3bWNCWUhsbmNkM2JsaW9XN2lFcU9pMWVzZldvLXg0bng0ZEU4UExxSUdKNEFzR2FSc2JlNWVyZ1l3X1JGeFEtM0NxSlR3NnhxYV9zWTBHUU1HWEs4MVloY21xc2JGa07SAcABQVVfeXFMT0dGN3hrSlJaSU9lUUg1ZlVWVk5sMEZwenA2YkZTaHU4azJVcE5BVnNRZEtXSUU1eHNZWnNkRkt3aXMzbzdoNzMwVEJXcGlWR0RxTmRCQ0hXUjN1NzI4OUZid21jQllIbG5jZDNibGlvVzdpRXFPaTFlc2ZXby14NG54NGRFOFBMcUlHSjRBc0dhUnNiZTVlcmdZd19SRnhRLTNDcUpUdzZ4cWFfc1kwR1FNR1hLODFZaGNtcXNiRmtO?oc=5"
-          },
-          {
-            "title": "Top 10 Best Drone Survey Companies In India In 2027 - Inventiva",
-            "source": "Inventiva",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnhiRHhvU0c1R2p0MmVuYzJCU05fVy11RGcyRmVoQmF3LWlLWTc1eWVfenU2UlZudzJnbVZCUXM3amRCZmRfNWZfX1llODBGY011VnlKN2pGcW1vVWdDZGhrcFJfeWFldktuNkRwdDdZQ05UMUNUUEY4UHo0MmRFR29SalVPRmlCdnpVVDZUd20?oc=5"
-          },
-          {
-            "title": "iPhone 16 Plus vs 15 Plus: Price and Upgrade Guide - TechnoSports Media Group",
-            "source": "TechnoSports Media Group",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcG11UDVkYl93S1ZTWWdOSzExOW4yRkVjcWR4TmdLblNfVXA4N3c0N09mTlFhRFV3VmZXZEQ4WXlLNTJvX2ltZlhIMzZpRTJWb2NrQWFmMWg5OVEwczJCMV9fYm44eExJa3ZBZHZyeE5WWFNEcTJySWEwYi04eHJlQnBUTQ?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "world": {
-        "summary": "Global advancements in spatial intelligence and robotics over the past 24 hours include significant venture funding for world-model AI startups like Embo and the launch of new industrial humanoid robots by UBTech in China. Additionally, researchers demonstrated advanced computational workflows for fluid dynamics and applied generative AI to map soil nutrients from hyperspectral data. Concurrently, new federal funding was allocated to support satellite data projects.",
-        "articles": [
-          {
-            "title": "U.S. Naval Research Laboratory and BlueQubit Demonstrate Multigrid Carleman Linearization Workflow for Nonlinear Fluid Dynamics on IBM Hardware - Quantum Computing Report",
-            "source": "Quantum Computing Report",
-            "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVlBHNE1XeE5PYkw5VHFPRVNaUDVXaDR0ZUFIbFViN2NnSHd5QTdXZlNPcFRqUmRRY2tVaU1UcmZ1TktEaTFOMDdzNWxlaFZfRDhwaExTQnhHZmIxbFRJX3gyUXdoeFdxcXRjTG5pYnhtSmZoRk1rNWI0TEFnQ3UzeC1zNHluZEJnQWM0bnpWU3BtUk53Nl9jOWliU1lZSGgtUlFJd1lOWk8zZkZhTUNXcUszd3pBMVAzQ3BIbVBwQ1FpQ2RnWDRIOU16alBiR2hGckJ6Yld4dXhMTVBmRVVaWFhaV1J2T2tkY09IOWdLeGYxLTd2UGxyVnZlZzVaYXM0Z3VrejBqTzFJd9IBjwJBVV95cUxOOUY4cURXWmQxNWxkSnNWOXVYVGJSSEtMUGdHcURRTURJVnRIYVZoRHVyT09KN29MdzVJdkdBSFMxZk1qenNHemdUNmpSOTJrc1AxUkswYlBwYVRnR1UwS0FOZ1owQ0NoREw1UnpwcmhUZ0E4UHdBdDNDY2xsWl9zN3VUa1FMNmR4LTloLTI3N3JoTllwenJoUGxnXzVBOGZ0VFJ6N1Nha3ZGanhVNG5jNDd3TUctUUxNamE1a0JrSGVCOERQa1I0ejM4cG9HOFV0T0xsc2xzb1ZTdERGSXY2VFI4Wjlqa1R6M092UGs5aDQ2SWNCSVZPYlRHS0FPcmdxcGRrVldTNzZHcFowdUo4?oc=5"
-          },
-          {
-            "title": "China’s UBTech launches Walker S3 industrial humanoid robot - Tech in Asia",
-            "source": "Tech in Asia",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTUxRcnpVVmZjeFJZMnVweWpoWTNONWZsc2t4WXBkYnVzNG84TlVVSm9wdHl6MXhwcE1tQkFrSG5VTVJ0enFvWFV6NGlLc1lCNVJfVmw0VWN3bHNaX0M2U2piS3BOY3l6M1BDc095U2llS0R1Qk1xSU1hUl9vRUZ4QW41QmpmWUZTMDNuTVNad3JqTlZJ?oc=5"
-          },
-          {
-            "title": "Souveraineté franco-allemande en renseignement militaire - lediplomate.media",
-            "source": "lediplomate.media",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanA2MEpHSXU4ekFvYWNsZlZ3SE9JSll6amRzSEdXUC1JOUhBNUtMbThnUGl0SFhqWFJsQWFSczJZc1l2VGxKd2xTQjVBT0tuNnk2RVpRemFPMHdnNG9nUGJpTmJJRTJTb0dMakZyNnZDZ3NVdGZaeHRBZXcxZUc1VE9Daw?oc=5"
-          },
-          {
-            "title": "$3m federal funding for satellite data project - Spatial Source",
-            "source": "Spatial Source",
-            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRWpjTl9uaEt1a2hKQml0aUtwNE0xQWt0clNSRkFnYmltb00xMFZEYmxyYXNOSFM0dTYyR3NsdjZ0ZE45SjdLMWctQWxtV2hoT25zTjdDZnZLYk9GZ2tSUHNncXRtTHJJQWQxRS1fWHVqVWJEYjRLbUo0b3NGQ0kzbEd3SkdOQQ?oc=5"
-          },
-          {
-            "title": "Generative AI and Transformers Accurately Map Soil Nutrients From Hyperspectral Data - Bioengineer.org",
-            "source": "Bioengineer.org",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQck5HbVl0cWkyOUZiUmxuazVUbW5qcHJUdkZMbUNaM3hGejJLY1NIU3BxajBSbFVyOFlhcmFYWENSdExUQjdmUmcwREVPOHNreGczQ2hnTk1SLWo2ODdjOXhSVGpxOWpGOUtiM0tGYXc4dUVWanE3SWh5NXlRLXk4Skc4cklyN2dFaFdwQzVVNmxiMzAtMkRXZmRNNlVBYmZPM2JGaV9qcS10aGF1M1E?oc=5"
-          },
-          {
-            "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots - The Decoder",
-            "source": "The Decoder",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2lqQlhlRHFGbHdncGpUY1dpaGZtMmNWQlhiT2hrWFF6WXEyd252NVVaOVJaejc2WHJ4c3RIVVJDWHFrT1ZsaWpKX3R0S1liRkZoWjcyQkdjQUcyck9CcDZxSzV5MmNBc2VIX2I5cnFzY2pCckZQZ1UwRTRYN0luNGtDb0lqeXdwaWxWMXhJYlRhaXM3RU8xTnVFUWJIRmJXSmhERkp2d1RPNzZxQV9BM25CSG9LZGc?oc=5"
-          },
-          {
-            "title": "2026 Deep Tech Founders & Investors Summit | Robotics, World Models, & AI Infrastructure - Superpower Daily",
-            "source": "Superpower Daily",
-            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUmlmd2gtd21sVnhSMDFKYTIydHpjUS1EYk8tdzNBZV9uczF0UEFTMkZQNW1adkREOXlhSUpkcll3b2pFVmhrekRQM0hDNGlkVHF5UUUxU2FmTEhVa1RzWFJtM3FFRHVzdENaVGMwa2F3NHVOQ29Ud3cySm5xWlotUGdIdVZWQjFLdW0yVlROSUdJamhrdHJ6Nm5pc2FHQzlIR3pFSWh4Q1Y0S0xSYWpVQlRJZUlvY2Jwc2diSXBEUXBKTDl5V0RuT0J4cFFOS2taYUhqZEdTV0JMdTVTN2dNNno0cFZ0YjQ?oc=5"
-          },
-          {
-            "title": "Embo Develops AI for Everyday Robots - Brief IA",
-            "source": "Brief IA",
-            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CYzV6OGhlNXdydHhZc25QVE1icUtjRVVkZW10RWJrV1ZTekpKSVRfNXpadTRBTVpMTnRzdW1lWDBBSF9ORVZIWF9YVG10OHVDb1ZRMmRGbkxHRm16SlNQOGdQaUlYWTNGakd6VEoweUlTSDllakVqaU13?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       }
     },
     "AI": {
       "city": {
-        "summary": "Recent local events in Kolkata featured artificial intelligence taking center stage at educational and industrial exhibitions. Infocom 2026 showcased diverse innovations ranging from puchka to AI-powered drones by local startups. Additionally, a regional science festival drawing 125 students highlighted AI as a core focus of modern study and application.",
-        "articles": [
-          {
-            "title": "From puchka to AI-powered drones, six startups showcase diverse ideas at Infocom 2026 - Telegraph India",
-            "source": "Telegraph India",
-            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObms5TzdZS1hHcmRkMzBXeXR0VThNV0E5TnVpR3JhS0gtUGNjNWJJTEZ5UmhhM19EXzZYTG9fRDVEaEdWQzdzZlpMVlp6amtYcDNlclVYRE5jUUNDTmNPQVRiejduMVNOTk1OaHotOFQ3ZmdNZlpieHMzQS1aaWhyU0k3VlgyMzN6eWNteFZqMGVEV2M4bkhmdFV6c1g2NUlfR3dNWlc4eG1yUG1vNG1QRElrT0ZfN0R4c1p4Qy1jUTJEdVp0aHdBa1EzWTdYV1ZBT19raUQzU3JMUXhDcFNaUzBQejhzSUnSAewBQVVfeXFMT040ZElBWW05c3Y1THZLZHZMZkJ4YVk5RzNGRG5OeUw3eW5oSmlBM253N1F0cTdWSVRKTWc5Q19xekZaMl9SNXVHcHV0UEVRdTZQeHlPM1lLZmJkbkxRSFZTUDBFSVZab1dXdmN4TzRscEtZSm5MS3hsamp4Yk96aFFJc1d3Q3BycnJGc0J4YU1nTnR4V1dUcnBkaWllU0ZjS2ItekFJNzRqT01RdUR2aTh4ejM3NTRmU2IxbG5nUW43NzZCZFZTVWtwencxV1hCMktUdTRrS2RlNkhNSnJCNWpGU0JVR0pmQkpVcTA?oc=5"
-          },
-          {
-            "title": "Kolkata cop slaps a doctor, a lawyer and 2 officers in drunken rampage - The Indian Express",
-            "source": "The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaGFmS3QxQlR4YjlWTUx6MVJ4QXQyU0h0cjRFZGZXRl9jSzZwOEdpRnpwR00xWVFjR2ZCeVQ3Y29tM05Na3hUWjIzbDI2OEd3em9FaElwM0hqUXNFS2ltaTlxZUU4RHhfNXV2b2h4MWVoMkM5cFdKQkYyd1pRSmlRdjZWY3c5QXJCdlJXUktuWUR3Q3R1ZklBQTVuTjZpT0pvWjhnV0d1bFVmMVJ3R0JyVVhFc3pfWTJCV3R5ZnNCTHdvdUgxZ3phQWlLcTJnLUN1a0lWaFhfa0dJTFhtNzNxTNIB5wFBVV95cUxPN0ctaWh3OWNJS190YThGV3BTc0p5ejVKX3JyUGRGOEtXOWlJanhUTFlycllQUEtYekRJemc1c2Fwalg3OFl3UWZLMFNWdXBDZWZmS05yaEVjUllvS1dFX1RROFJ6c0VhYnJId0xqRDNOTi1Zck1SNVNCSzZqNWNTczVXb0FsbFFrbTAwTHRMRk5GaVdlUks5RFhyQ0FpRWRiMkhhV3RRMHN4OWdJTUVkam9WYUZfVHcweWxrVXZFWk1KaE9OcDFvZ183b1hqdmk2UzV0Q1N4cFg1M1N4NzlrUjBtWVhidWs?oc=5"
-          },
-          {
-            "title": "Science fest draws 125 students, AI takes centre stage - The Times of India",
-            "source": "The Times of India",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNUVhYTBLSF8zSWROZHN3STFGRzc3Mm85Qk9yOEZUQW5YSlVOdXR1T3dVd2dsbUFlVzdMcm42TU9YZDQ1Z2Uyd1MxblZSbUpEZVd3M2FpSnNjOEVhdU16aVpzY2c3eXA0ek1YUnlGMG5hZ3N2QzlYN281TElBNVgwWlBJVzF2NVpXYmpkY0xHSXhFVzZ2X3hieHhaT0hQcHpyZU5nVWw1cUZ4amx3cWJPbDU4SXVybmJSNTRPMUJtVHE4dmx6YTZJ0gHMAUFVX3lxTE5lSWxHRk9NWWVnbjAweDFJZkdqWGgzVFRiNi01UUljbVdJVUktZnlSV0h6YV9laEFISVp0SmlHLVU1VlhzNXpYc3hQcjNCSjJKRG9CYkZSUndCMjZtMUlibXNJWlNQUTFKejBuYzRiQm85UF9NeTJ2OWliNmdHTDZLRFRzTjVfbm92RU5CcElYb05XNTUzcHJGMEdOdW1OUmU4YnlObDJwbFp2enVmdVNici1ld1o3T3VISWk0SVlodEFXemdkZkdJeEtBeg?oc=5"
-          },
-          {
-            "title": "Gold, silver prices today, 29 November: Check retail rates of 24K, 22K, 18K gold, 999 silver—Chennai, Mumbai, Bangalore - Livemint",
-            "source": "Livemint",
-            "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTFg4Skhxa1hlR1ZHeHpER2hEbjNYQXJtQUN5YkdvNktwSzFNVmNKbDAtQlc3amNQbzVlRkk4NG1KZmhhMW4tMjJoMVN4dVdEd0NGdjFiSWR2NXp5dnJWOTMzTUR3OVlVcmRRTG81N0NrOTJHSkprcHhFMUFzNVIwbDdVZzR6MmVDM1JGZHNiM0NTRURsVjR1VlVUNkNpaDhuN2tfd2ZUWjRybld3ZzN2bHUwLVlCRVhUM203OHUzRnRKR1BhYldWNExKTHRMdm1jN1VDVnJuMGpfM2lLTFJ2NFBsalh3LURqMVFEMTEtNTFKbl9oRzBFOWROSlEyZ1JqOGtMaNIBhAJBVV95cUxPTFg4Skhxa1hlR1ZHeHpER2hEbjNYQXJtQUN5YkdvNktwSzFNVmNKbDAtQlc3amNQbzVlRkk4NG1KZmhhMW4tMjJoMVN4dVdEd0NGdjFiSWR2NXp5dnJWOTMzTUR3OVlVcmRRTG81N0NrOTJHSkprcHhFMUFzNVIwbDdVZzR6MmVDM1JGZHNiM0NTRURsVjR1VlVUNkNpaDhuN2tfd2ZUWjRybld3ZzN2bHUwLVlCRVhUM203OHUzRnRKR1BhYldWNExKTHRMdm1jN1VDVnJuMGpfM2lLTFJ2NFBsalh3LURqMVFEMTEtNTFKbl9oRzBFOWROSlEyZ1JqOGtMaA?oc=5"
-          },
-          {
-            "title": "Kumbhkaran actor Faisal Malik hits back at Ramayana's VFX critics, explains why it is being mistaken for AI - IndulgExpress",
-            "source": "IndulgExpress",
-            "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNy1zUFNncnZyMlU2Tzd3NTdMclNjeldGSFZLa2h5alVZQ1poOEg0SlQtTXJUUDI1UlZ4QjU5YldQZXhPcUZhdmJKMzdpWEJ2RWZCSHc0RkJNRzdCbXlDNXp6ZEI5QjNvOHgyZU5MbXl3Z0JjNHdaQ0h1WjdSeXE3YXZKaUpCUzRuYWtLblJ0OEJiWm4wbF9iaHFkSWVTel8wcUVZV3ZjYkw0MnV2QndjMFZtZ0x3S0g2eHp0U19GYVlIejU0OVAxai1MZGFTVGFRc2NOazFJeUZXQzZDNHVFd0lSUzlWM3VGNWNUX1h5ZnFFcWZhc2tQS1liZXPSAYoCQVVfeXFMTkE5MTEzS0FWamYzYlU3ZGNfbTFEeEV1TXgyVFJFV1MzY3JBSEtmR2IxdC1jU2tfMTh4VG45Sms1NlBwSE56THpLaTI3bFdqOVhnSjB5aGhUWXl1YWJYb2NVaGs2aHNEbDlHcjlMVE81MUFGX1RBdzR3eUFqcnpQV1ozanJiTFJ6dVdGTGxtS2o4MVpzUUtFaFZXV3dBa1JCb05HdVl3dGFvcDFkY3Q5dzlySFBSeHVOakxOYkRTVy1SRmdpTElkNFd0WjhCRHFiakpWRV8xNmtHTHoycWF3OF9Nelh4WFF6aEMtaGRCdEpUV0hqTUFhMGlBUmVCWk5lUXBjSk9zejdpS0E?oc=5"
-          },
-          {
-            "title": "I Feel Rinku Singh Is Going To Become KKR's New Skipper: Irfan Pathan - Deccan Chronicle",
-            "source": "Deccan Chronicle",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONGREN0JWS2NVMW1ha3pnWmx5WWJCckRoeS1GdTRsTmFBZ1VwY19RLVphSDFnUFhJT290UUl2SEs1c0ZEb1RKdW4wTUZhUDRkS3J0QnltaEZvR2Fqd2dKZG5Id29ONTdPNUxvRVlrYjI5bk9aSVR6VTNqZ2VuUjl6V3lPMlFVVlFrV3A4aFY4ZkgycWtWcUtKdnV1M0Z3RGNYa1JjbDV5ODVBMlVoYXIzVE9VbEZ0TlZmelVsejFMb9IBxAFBVV95cUxNRnkzYmtVTUo3SmNlSXVGTUhndXhUUmNQNElleG1OUkFlYzgzeFZia0xnWWFmNmpvaW14MThiR2hMUjJ4LWV2UDcxckZXcVNLTU82U2FHaWhNbS1RRWMzRmxiTzNzbWxscUh6anJ5d1hXdkxzTUlzZFBMWXk0V3FWWDBNbXBjcW1odDNEQTgyOGt1VXQzVHJJTFdULTZySzJtOFpiZFd6eDZ5U1I3bkswbnFrQmtPVnNvODFXTXY0ODcxSllT?oc=5"
-          },
-          {
-            "title": "Mumbai Dominates India's Data Centre Pipeline With 34 Of 80 Projects As Hyderabad Climbs To Second Spot - Swarajya",
-            "source": "Swarajya",
-            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRU1fVW5ZNXkycUtHTXN5ZGJlWG94SGd0bUszQnFFNHlvWW1tdzF4M3E4Y21GN0ZZVU5wN2J2TXZPTmdEYzc3T1ROWkNwcmdiWmltVlo1bXRrRExYS2I0WmR6TTVMMkRyVVlOdnlFV1h4NUIwcnpSb3JpbW5fU1FxUkVCOW9CV2k4cHNQcEdxRGVSbkg0eXlYTTJOVE82SUFOQm9Zb05TUThGb3NOUjJZSW9KNkR4R092b2tVaVJrbXlhTjdpY0Z6SzA1M3hHdERsVGlj0gHjAUFVX3lxTE9kSXpsV3dXcFNudXY1c01nZWZLVUF2VEFSTmJZVnIwaGtCa0tOUFVOT1ItRkgwM2VDUHhiUXVvaVdzWVNlTGxtS2o1dmw3MHRRa1dJeHVCZmlEREU2eHVtb0plNzBqeUhWemtGb1dodzR3dDlCUFU2cnBlMnBaMElidGw4OWRQU25HMjBEV1llYTFiZkhtT2lqeWVWRTVsdWlVUS1vQXRtOUgwemVMOU9MN2pkX3NrUXRTZEllWDZTU2d4a0dTaVZYSkJFcWRUME95aFFYTzdGUVQ3UHkyMUFjdzV3?oc=5"
-          },
-          {
-            "title": "CapitalNumbers Infotech Limited Reports H1 FY27 Results - Business Standard",
-            "source": "Business Standard",
-            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZDgxSlFwSEtOTGhmSTBrZXhJRkpiLW9qcHFjWXQ4R1M4cmpfTnhKbDZqMTllUnZXV2dxdjRvZWY1SVRhbnpfamVBb1p0MkRWVF9TcFhfVmlZcE43b0RhakJRcEdjMVh6eW1kRHpNcW50ZnFDZUdUV1BIeDFBTVdHaTMweHM0bmFiWk5icGxkSjhRMEd4Nm03TW5sbnctazhtYUF3SUp6U2UxOG4xOVhQMmpSZEFEbUdqT2dXLW1LZTVkR19aYWFRbEtzWElsVTNRaTlGQ29ab9IB1wFBVV95cUxPZDgxSlFwSEtOTGhmSTBrZXhJRkpiLW9qcHFjWXQ4R1M4cmpfTnhKbDZqMTllUnZXV2dxdjRvZWY1SVRhbnpfamVBb1p0MkRWVF9TcFhfVmlZcE43b0RhakJRcEdjMVh6eW1kRHpNcW50ZnFDZUdUV1BIeDFBTVdHaTMweHM0bmFiWk5icGxkSjhRMEd4Nm03TW5sbnctazhtYUF3SUp6U2UxOG4xOVhQMmpSZEFEbUdqT2dXLW1LZTVkR19aYWFRbEtzWElsVTNRaTlGQ29abw?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "state": {
-        "summary": "West Bengal's political and technological spheres engaged with artificial intelligence development over the past 24 hours. BJP leader Samik Bhattacharya actively sought ideas from IT professionals and entrepreneurs to shape the state's upcoming AI policy. Meanwhile, broader industry reports noted that India's AI hiring is projected to reach significant milestones, with sectors outside traditional IT showing rapid growth.",
-        "articles": [
-          {
-            "title": "Microsoft employees question Satya Nadella's AI strategy amid buyout offer to 60,000 staff - Storyboard18",
-            "source": "Storyboard18",
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMi1yUEM2aVVoYXg1bDByOUlvT0JNMHQwSjRXRTAwZUNOWnpUZkw3UkpzbXE2cVJka2I4dFNYbVJRdnJ1YzRYUzdldzlSMVVEdE4zNHF4RmJ0QXBwT2ZQOUJKWWlET0JzejhxVkdCS2g0elc2RHhLYXloNHRmQWE1U19JWmlQTlRNWVQxVnFHcnprYlpoSnNXY2RwUjhhaW91X0VIV29OOUhHcjRhaWtiTjZPSlFRZzhybDZtbkg3SFR2eTl4T3IwVC1UUURpOTM3bjBJRFlGZFI0WmlB0gHiAUFVX3lxTFBCS2hyOGNhRDQ2d05ITTlXUzJMeTdYZjZjQS1ERzhwVHBsdXVyakV6elEyTWNKS0N6S3pWVzJPbmJWeFRmNWpLZS1Ub2lSR1Z4cWhiQ1dUeFZ6T0diMzNIdWwwRVlUcTEzRWYyOEdqeGNIVlI1SW1WQ1Fza2g3T0JpWHRWdzQ1S1pDMElMN0lNd3kzQjJWQ2pIWGNiR0FVcGhfNzNrNm4zMVNkb19CRnlfNmo0aUhVWjVZby1SamQwMlllQ01aZXR5aGNNWnp6YnRJNUNEOHh1ZndadDY5eXJSeEE?oc=5"
-          },
-          {
-            "title": "Samik Bhattacharya seeks ideas from IT professionals, entrepreneurs for Bengal's AI policy - Telegraph India",
-            "source": "Telegraph India",
-            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbnIySEdDWnVoVGRqbXl2c09uRkVIWlJXb0M2Tmp5dFRfR3NDbG9XalY3eEhpeXRkYTdFbVk5STJacTg1X1JXVzhWLTN2MWF1Q0pKSXgxd3NwTXlUbU9HTm14TzJ5VV9KUjNJUTR0ZTY1aUlBZGdKUGdGZktkaUZDSS1RNjAtZzhMSmRuN1N3SWVRcmtjVzZpTHZicW51TjFSdWZzckFlQnJFVFRrSVQwU0s1cFoxREZibFpNZUFad2ZINE5MVC1QUTkyNm01QTgyUDYtbzZGa2FuRTBUSjk3N3Zn0gHnAUFVX3lxTFByZGE3cGRmd1N3a1g4X19DRVhDU3h6bXlSb1gzZnFqdUpwTjJzbnp5XzRKcEVSaGp0bG5Rd1Fmd0RzZWtSMlZCMDNpYVoyRXh4MUI3QjUwNmp5aW00MmNMcGFaUnpPZWdSbFdmemlKbmhwRmVXaklhcncwUVV5QjlaeDFtLUxNQUpXcndzc0UzTDlISlhnQ0tvV1FjcGJVUVB1MHZHaWJ0UXFYVE5Ldjg0Wm5fQmJpWjRoUGpmdXB4dmpQNUE1ZGNnY3UtbGVyeVdvZFZUa1E0amdtelFEajhnUHZ0MnE0OA?oc=5"
-          },
-          {
-            "title": "ICICI Bank Receives ₹36.8 Crore West Bengal GST Demand Order - The Globe and Mail",
-            "source": "The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQld0Qjlzbzlib1VtakNvV2Nlc0lnbDlPTDhwUDh5S3UyVHhPeUhUQnBZdlVEXzN0eDNhbUN0Y1ludlV2VFNOanJuQzltUnlkQWVyRWt4TUpBeWMxYW5idEFtY2pMclRZQW9xMGh0dWVKcHFwbkhMV0JXbVN0Y2Q4T2ctN2JLSkdVYVVtZkhvVVZFbU91LXJpdUJVVl9acFpkUVhFR0xwME5jaEdKcVI1ejVqTUtCSmNobU9uOTZqbThoeWJJLUhQeXJNVGhzVE1ZdTJaTUJiNmpiZw?oc=5"
-          },
-          {
-            "title": "India’s AI hiring set to hit 3.8 lakh roles in 2026, BFSI outpaces IT in growth - Storyboard18",
-            "source": "Storyboard18",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSHRjZ3ZwZVk5TXBUZE1aNHVNTFNXZFItdUI4dzR2RHFkajBhTXJPRldqRzVqSFJYbjAxYWp5VG1SZm4wVDZ1UDlTUUtObHRlTzBuZThpeWFNSGZ4ZWtRMV9wcjFXYWVzSFhSajNoOG4zU3poV1Fpa3Rud19qOWtnNGVTVENmZmZCbFI1YmNMcWdqNElDV2lwWDg3TTBSc1QxT01GNnlTWXV4eHh4Sl9vU25zSHhMSFR5b3htQzNNaHNWb2diRjd6d2ZB0gHPAUFVX3lxTE9Va0JhVUd4VWM4LVVQZVNDSDFhbFhZaG5sVEFEVGN2THFNdklrR0w2SU1BdGUzMExQcGROUVdTUWZhTzlFQ0pId3RMRWYweEx4RS14LXRCVm85eDdDeldvRGdDVG1acERxT1NpQnlIM1ZyTmZBcDBoQXR1eWc0eG5MMThycm1NUU1kMVVFZ3l1dVUxZkVReXRQNVBSVEZLYnB6Wng2ZW1MNnpGZXZzVnAwZEg1SnBja3ROV3lUdVhmYlllYW1PdlRMWFhyREJWVQ?oc=5"
-          },
-          {
-            "title": "NFR saves 255 elephants from train collisions through wildlife protection measures - DD News",
-            "source": "DD News",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVFpqYWNuc2EtSi0wV0NGRTZQQi1KNGFsSUtGNHAwNUNXRTUxYTJUNmk3cG44WnlTQ3RUU1JWdUh0akctLUJnMVplcFBEOEpMaS02dllmUWl3ZU1VbnFqR1hKdWhzOEdjZWFudEFIbGZMTDdVMHNkVWpQU0I4c09DekQwRm5FVWN6V21HU28wSnZKLWNTVEdiZHo5OTV2bDlqZGFhMXFpbkI0WGda?oc=5"
-          },
-          {
-            "title": "Sundar Pichai Surpasses Satya Nadella to Lead HSBC Hurun Global Indians List 2026 - INDIA New England News",
-            "source": "INDIA New England News",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1BuSFBla2RRY3VKQ1VLejNkUFlpUzdoZ1g2cW5nZ3JqamQ2b1A2OElTc3UwYlZaRERSdkxCeWdxUTRBOFFLeUdhc1MwdVFGYVpuQUFrN0pCMVdhTmlPWVlnejBVeFFuWHZncUZrc2lmcFZ3Y0x4WUdaczFkeWdJaHVYZGRCbmtjX0QzTDk0YS0xbzJsXzU4dndRY2dTUUs4b05PTmR1ejBIdWFNaFVn?oc=5"
-          },
-          {
-            "title": "AI hardware war: OpenAI accuses Apple of bullying suppliers, trapping employees - The Week",
-            "source": "The Week",
-            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdHVUWkthYU9MTWxCbHB4ejA0Uk42YnlpWFBBeVEyaUdHS2JJX2x1Q2swU2VMVGFMMWxvb1NIaFMyekJ0QnR0QWd1UWt6V1hrR1k1dU4xc09Bb1F2OGpNZjRSVVB5UkdrdFVrZURwQ3I3WWhsRFQ3eHdxRTU0dmdDNzVpYkdweFpQSU5YNEsySmgyVUtsNkh4TjZFekpLal9MSjVjZW5oY0x2dC1udDhXQTBhQU5zYTV3QXJpTUlKT0MxdndvMlR4Ny1lU1MyOGvSAdQBQVVfeXFMUFVXX0h3ZUotOEREN1drclB3TjB0QW1lNmo3S0hYVEljbHZaRlRMRG01UktLVjZwUmpVaE1sS1dqVDJYT0N0a1BVSmRDcDU5dTRvcEpIODg1VU9RWFZwVU9Pb0YwVDNmdTFCX3c3RjRmdUNkZ21iNGVGWUtRZi1uaUVFXzdrZ0JyYlhDN2hZMDg2YTlkdFRyRzRfOHZ6NG13OXVzQ2JTR0FOa05UYy03MVhad1A0NFlENlFjdHNxSzZlbkZHcXkzNWo5ODVXZk1fVWw0a1Y?oc=5"
-          },
-          {
-            "title": "Will camp in Delhi to ensure Bengal MPs vote for Delimitation, women’s quota Bills: Suvendu Adhikari - The Indian Express",
-            "source": "The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV1NSVGc3VjZYa2Y2OHBfdzNFeUZoUnNIV2piQ2FmRXhqa0ExcWI4M3lCWlJlYnliVUN3UzQ2MXVmZkM0Zzl5OVJvVklDM3lJVm5qWGFvSWlsUDRlTnp6cmZUc2dRMHNyQ1cxQ0c2b1NDN1lpMF9OOUFsMFF1Y01tQk4tYWR6VjFNSnRHci11MFdJcTJFeGRaRGpJY0FXTlJQRWUzdGs4b0U5SXhrVGpzTEFXNnJ4cHFOUEJTYUM1eG1ESTZEb083ddIBzwFBVV95cUxQQ1g2XzQtWGpVd2pUNkRxS1dacWRUMF9IYkhWRTRKa0V3VmhJZHpFVWhvaXRVNHBjdWdNQjdkVXZDYnVMaGJUUjFBYmMwVWdrZUJVZ0JMM0JEZEJEaFV1TmdCZkdDXzFlVVZGNVlhNWJabHc4Q09RUzlWQ1V3M1VYUmxzT0Q5Vk9JdDdxMkFHQ3I1VE43em91N3ZGTHB3RFBJRGJWUUhqTUY0Vzg2OGJpYTk4VWl0ZlNzcklVeGlRNnNBZ3UyMWRXZ0RyYkRfcWM?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "country": {
-        "summary": "Nationwide updates on artificial intelligence highlighted workforce projections, corporate developments, and educational metrics. Reports indicated that India's AI hiring is set to hit 3.8 lakh roles in 2026, with the BFSI sector outpacing IT in growth. Additionally, new data showed a significant surge in generative AI learning enrollments and security training across the country.",
-        "articles": [
-          {
-            "title": "Elon Musk is not happy with father of AI Yann LeCun; says: I hate to say this, but Yann is … - The Times of India",
-            "source": "The Times of India",
-            "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPXzFPdXZHYkFxRkgxSTBFSDJMUkhyNFdUQVJMM3FmRExYSXpmRndLY3ZCNkdOcnhnTVQ2ckI4OGtFLW5YRXEtbGJibldoZWluYzk5NDZXV0w2aFRnUUYyVlRpZGR2Ym80X2ZzQWFzUXppZGxieV9abkdGVnltNkhCWnZxS2xYLVVNYXZwSUJkUVdiYmtNZnk5TENGZnhCUkN6Skk2dF9qbjZ6TllacmduOHhUQlFZVjJQWlA3bE5tQW5DSmtiM1BXeDBEcEE1UC1SMzNtNHJUQWVFeFhPYU5MckRKMDBrOUo4dXBfRlFraGR3SVRtX3ZtV2lIcDRVanlR0gGGAkFVX3lxTE1HTUk3X3lpRzlYalpQay1ES0lHX1VJYzNOMGRreGdoY3UzbWZKTlhFUFg3X1ZVZmJybHhBc0I3S1dja1RzMWZVem5iRUo0TTNyNTRrRDdXY202UTg4dHFsQlhCSEo0MVhseG5tZi1mNGdQRnhuQV9RTGE1OGgzbmVoWDdLWWpfZmx0Y2Z1cnJiT2pUcW1ReGNCdnE1empUQVlRaW41bWc3R0JEUU5KOFFweDdEdGp5bDAxMXdSUGU1NUw4Z1BxbExDdXNjNkNrLTh1UlF5M1ZyVjY1bm93ak92dnJYa1FtMWJReUtoci1kWThyc0xCWml3dHF1WVZnNG41MjlWM2c?oc=5"
-          },
-          {
-            "title": "AIR INDIA EXPANDS PARTNERSHIP WITH KM MALTA AIRLINES - Breaking Travel News",
-            "source": "Breaking Travel News",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVWNFZ3B5LU5Nbm1aUjQzcWlGUzFyNDZjTHVzbE1taHRiSTlxZzZYZ1lwdFE3MWpfaUdKYlpnLTA0aVBocGtfWW9STFVTTG1BRzZjOUt3cXROODBfa2JaQnpzeHVjN0FFak5sdV85ei12eFRWR0x1Nm02OGxxWG9uOWdxaEtIRTJRNVFYc1J6Q29sSHQzb1ZJYTVRQVI3WUlGeHBj?oc=5"
-          },
-          {
-            "title": "Russian AI model fills void in unfinished Gogol novel. Not everyone is happy - The Indian Express",
-            "source": "The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeGJQNFBqbWV2STRkamV0SW5MWmltazhwNkU5MFV5b0pkSjlTMHF4QlBxT0dzN09icEdxVzB0U3FXR2JUY3BkYXJpd0pTVnBiY0JLQTBjcjJWNGljTTk2akFkYldlOVJmRUExdjMxSjBZSEMybHkxY2hJaldaUEp5TVNPdDhoLXJMeUk0WW5TMTJNSTJWVEpKdktpcnBqaWdMTTBwaEhhbHFXbU84OXJxVWdvYWNWNWJjWUI2MThKVUxKNkZCUDZTVjgwU3FIYlpwdTR0aWY4eGV3c0JCMU40VE9wY091U05KaFHSAfABQVVfeXFMT1Z3Tms1NDJ3blNNRzJlWVBHeDh6cms4RTRlSlJSZFpZOEFtX3NwSm45b3JZbHVMTWFtMXhZRU5qNEQyci1RMnZCUGliUGQ5QURSRGVscUlvWDNyaVVTM3BpYTBlUW1yRXZidVlyNkNHVmRzQThpYUVlSDBhOVBrVlRIWFpyV0tac3Bsb2ptTi00LXJrME9mMHlJOExqSGxER1N4UF9TbWNSX3lzdWVUdGRyLTdGdWQ2Q3BnTm5VZFNBR3ZyaHd2RmptSnBTTm5yU3JwdzEtSUZGbFNsUFpsSjhJcXBBQWYzX1JUdzFvY29W?oc=5"
-          },
-          {
-            "title": "OPPO and OnePlus beat Samsung to charging for AI features on their phones - PhoneArena",
-            "source": "PhoneArena",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVNfemZ0UGJWZ2YwUUJnaGZkZkJvLWp5WEhjNG1jakt4NkoteHBoQnBhVmtJOC1GczdSVTU3WTBXYk0xTUhkVXlmd21PZFZGaHY5dVAwdEktLWNpV3hleUl0NlFySVlobTZaUWx6RGlBLUZHcW81cGwxeGYtMGx4dE1aSFJwcFNhb2ZPeVlucFlYY3JnR1BzNGRLRkwyMnlqclRaaUk1MzVMXzJicWplQXozb08?oc=5"
-          },
-          {
-            "title": "India’s AI hiring set to hit 3.8 lakh roles in 2026, BFSI outpaces IT in growth - Storyboard18",
-            "source": "Storyboard18",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSHRjZ3ZwZVk5TXBUZE1aNHVNTFNXZFItdUI4dzR2RHFkajBhTXJPRldqRzVqSFJYbjAxYWp5VG1SZm4wVDZ1UDlTUUtObHRlTzBuZThpeWFNSGZ4ZWtRMV9wcjFXYWVzSFhSajNoOG4zU3poV1Fpa3Rud19qOWtnNGVTVENmZmZCbFI1YmNMcWdqNElDV2lwWDg3TTBSc1QxT01GNnlTWXV4eHh4Sl9vU25zSHhMSFR5b3htQzNNaHNWb2diRjd6d2ZB0gHPAUFVX3lxTE9Va0JhVUd4VWM4LVVQZVNDSDFhbFhZaG5sVEFEVGN2THFNdklrR0w2SU1BdGUzMExQcGROUVdTUWZhTzlFQ0pId3RMRWYweEx4RS14LXRCVm85eDdDeldvRGdDVG1acERxT1NpQnlIM1ZyTmZBcDBoQXR1eWc0eG5MMThycm1NUU1kMVVFZ3l1dVUxZkVReXRQNVBSVEZLYnB6Wng2ZW1MNnpGZXZzVnAwZEg1SnBja3ROV3lUdVhmYlllYW1PdlRMWFhyREJWVQ?oc=5"
-          },
-          {
-            "title": "Understanding The Impact Of AI On The Job Market - BusinessToday Malaysia",
-            "source": "BusinessToday Malaysia",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQVBCZEg1cmJFQlZacVhsTW1BdnNTRWxJNjdoN2dGZ3FkMUJ6dVJDNFYzQVJBTGZ2RU9aM1BQdEpMam5CM3JXUGpWdGxaQWFqVWZQbXQxLUVxMkNHNFA4dUM2Yy1FendGd1ZBTnBEaFk5YjJQZ0lBOENWNEoyVUNfMUdvWWJkbXo3ZllIbU91Q1F3VVhEMnVIMA?oc=5"
-          },
-          {
-            "title": "Nasscom Says Indian IT Firms Can Raise Revenue Without Hiring at the Same Pace as AI Changes Jobs - Kotak Neo",
-            "source": "Kotak Neo",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVM0c0Y2NHNfTWdpOWtoS2tRTm9jaVFCQzM2OEpiRzhSTmpPZC0wOTNDaENGSnlzYnVhOGxkNlRFbWpIYWJITDZycXROYlFWQlQ0b0wtS25BdVJRaUxsVENxSzd0Nm5hTUhsRXBURzM2el9kRFpRejVHYy1kY2dLclFORXQ3a21KRW5fWVZTRkYzVXdRWDVRdm9XN2l4NVhKX3RHQjRtS0xySmlGWnN3?oc=5"
-          },
-          {
-            "title": "India doubles GenAI learning to 12 enrolments a minute, AI security up 296%: Report - India Today",
-            "source": "India Today",
-            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb05sb2pQRk9zWmQwb2dMUDJ2YnUwVC03WnZ0WGVxRFNVLVZ0bjNkY3Bvb3dRcWxlOWpWZzN5cHlPUURKMl9DanJKWTlsY3V5NWRVZDFJbHBjZEdCQlYtSW1DYXFyd0Jud1FQcjh4V2pvejh2RDcweHBzUmp4S1NJUWRiRVhaX3lrU2dPZVh3MUI1WFZJX2tjRlhWQWg5ZkpmYlBCWm1TOXN4el9FOGhjdWptaG5qMEEtYVdWT2cwRGVudlJKdW5kLWJzM3pvWExl0gHWAUFVX3lxTE1kX3ZQbU5MSk8zVXQyUVdQWXE5LVpLNElrSWNEMzdqeDNEM3JvUHhETTA4R2J2VXhwazZ1YkRUekpzRDBHTVFCYU9EODdGRGx5dGh5SGlrUk1FS2N6OUV1cFNaM0FPbFpIUmYyMGNHZmdCN01PVHNWVmxHS2xuRGpXSHVMcnBzdU1oWV9VZVlWY0VtX201RzllN3pwOVRHZzlGWFU0dHB4OTJYTHZIajJuMmNLZmFQSzVGbnRMaGJnX1FGY1VMcHJYZ0ZpcVZnNFNXX21BRmc?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "world": {
-        "summary": "Global artificial intelligence developments centered on technological breakthroughs, infrastructure debates, and institutional governance. Google DeepMind's chief attributed recent leaps in AI capabilities to self-improvement mechanisms, while discussions intensified around healthcare applications and data center demands. Organizations like UNESCO also addressed the intersection of artificial intelligence and human rights to protect human dignity.",
-        "articles": [
-          {
-            "title": "Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI - UNESCO",
-            "source": "UNESCO",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkNaQVc5dl80NUF0OE9TU0lIZ3ZGU19ZdGN6UHNTMW9mXy1PVVVKMzV5anZ3bTg3TDcyNE9qajRTOWxUaVl1TDZGazI2VGhFM2dZSkNJWHdhN3JKaE5DS1BVME02MDJlbmIwT0VqT1ZDVk5RaTg4M3U2TEFkTWlmeTVXTjQtVFpycWtXeUpxVUtXcG9nSHVFVTM4S1JsZUJUQmFTbDJaSFBQWGM?oc=5"
-          },
-          {
-            "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement - Financial Times",
-            "source": "Financial Times",
-            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb19GLUViamFBNkd0MDliWUJqWmpsUUVWQzdVVTc0T2gyYS0zck53dGQycE1lZEFoVXF4TEdTZzNBOHJoNnZma2owWTFUeXhCQjR4N1ZxZnJiZXNrZmRnck1sUmpZNUdHRWFpNDhWNUV5U24xWDcyWVdQZ1dHeVg0dVIwMDI?oc=5"
-          },
-          {
-            "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota - CNBC",
-            "source": "CNBC",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOG42R3VBTC16R2l1ZkNRd0RIS1dtbllmeG9yRHB3SGpTZFpZaGVHamJ3QVdOck9IN1JkSTJuMDh6LVdaSUxyV0NuZ256ZGJ4YnlSaFVwdF9yZGpZeXpaYkZJWlhZLThLTFZFNDkxeEpIRGExeWVOOFl5enMyOHRTYtIBhgFBVV95cUxQaXhGU1FlaHgyTnlTZnAwbk5DRnZhdzNMRmdrbkxidEMtWFFvVXpwOE9xX3dZMEIxQm9TdklqWUx2QThtUHh2a2JnOUFDRHI5bElySm5XN052WmxUVHpKM2RzWW85QVFIeE1DUFQ1ZTBhdHpCWU1mOHJ0RFlOOUZpcmhVQzhZUQ?oc=5"
-          },
-          {
-            "title": "What Your C-Staff Should Know About The AI Data Center Debate - Forbes",
-            "source": "Forbes",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQy0wb0x3SWE1VzZxNGNfRkRNUTFwc2tNR0c1SnFpRnUwUFI2WEhSTDZPOUlrOHVfTUlCUjFaU1FDRkJTbGZlRnE2eUFxNEtwT0dWOTNGTlZPNjdvdFVOOFMydkZHV1NZM21iemRTMklyYnVnU1RHZXRFdkJqcUc0TS0wY3pDT2lJUVpqcDVZOGhrdng3SkItc0NHclk1R0NsZDNxVUctS21FYk9mSjNURG5zaUp4SGc?oc=5"
-          },
-          {
-            "title": "Rumors swirl that AI models have already cracked math secrets too dangerous to publish - Axios",
-            "source": "Axios",
-            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zZ1Y5Nm5TQ212MHAzajNjbE5vQ2htLVlxd1FnQmhkbG92SFRZVVVMdVVyczRrZ0ExeTctZkhwR0cxYVd6MGJSMmNoS3NMZ2xPR3cwSWpXRWpFb09MNS1ybVIzMlJFX1lwYkY4QjZLcXcya1FuUy1icFhtZ0pJZw?oc=5"
-          },
-          {
-            "title": "Amazon Stock And AI Infrastructure Names Investors Should Watch Now - Yahoo Finance",
-            "source": "Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcHBVcmpEUm9XQjZNbVhXOW1ZTzZfLU5Kc3RqS0J0N3RTUFQzczYzZ0MxYkFoWFRFVFRTbkhEbkFMSUhlN2Q0SUY0Y3VHMDJKQXhpbkpraWlicjNSMG5IT1lOZ3V5c1FNZUdHNGRJWi13Ums5c2VVSE90UFFUc01FeC1EWC1tb2U3YmFOUnMtdndHaG16VktQV0JJcFFiX2pyVWc?oc=5"
-          },
-          {
-            "title": "Box CEO Aaron Levie Says AI Could Soon Make Researchers 100X More Productive, Accelerating Its Own Evolut - Benzinga",
-            "source": "Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3EtTG9ueVRmdXRBancxNUpkcXNJdEpwa1hsOHNoMlJBNlpMSzRuY0NpMmVkcEY5cjljYlJ4Vi10SHZSQTJCVzNQV3d5U1ZObnZMb21VMVdXS0t0TFRZVldDOVVDZldGbHNIbk9tZE81eWNVOUQwbktDQlprNExkSlFiNWs1ZDJlTDJPU2pKSVIwMDZyQ3RrSld5eVpQY0hIbDhmVzZIYTVoZFFpYWc?oc=5"
-          },
-          {
-            "title": "College Board says it is investigating possible AI hack - The Washington Post",
-            "source": "The Washington Post",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc29rcV93MEhNb0NCeVZiUVViUXJubmY2dkdneDB4VG9YV1ZBeG1rQ3kyVW1IdVVJcXJicVJ3Rl9PU3kzNW11S01wa3BNV1VOb2F4ZmIxUnN0eFR5bDBHcTBtd3BIWnoxWGQ5amF1Q1VHemFTQWdrb0lEUFh0VHhDN2VRdVptZFVHQWZKa2VKX016Y05CR3BzSVV3X0ltVXFMVHdiTkUxVnI?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       }
     },
     "Politics": {
       "city": {
-        "summary": "Political discussions in Kolkata centered heavily on proposed delimitation exercises and their potential impact on regional boundaries. Meanwhile, legal actions and controversies emerged involving prominent political figures, including TMC leader Abhishek Banerjee. Other local reports touched on general infrastructure developments and unrelated civic incidents.",
-        "articles": [
-          {
-            "title": "Politic: Delimitation, Deceit and Modi’s Crisis of Credibility - TheWire.in",
-            "source": "TheWire.in",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaXBpRGo2NmloLXlpUTNzaUl0Q1NhQnlqQm5WdjNvTXdfRjJidXBxeVFKbW9kZ2FIOWVjRWhIUUlaQ3VNZmZuQ19tYTNhUkNDLTFLaTdJVTZIRDF2OUQzTEZTV0JwLU5mTHF0LUwtZ1AxZmN3NzVCbzZrYkFrVjlsTlh1YU9HNmF5YVJRVC0yX09TWVV3WGd1MkNZX1dRd9IBowFBVV95cUxPYXNqSS1MWC1LSUVudG1BcVk1UDFjTlBNQjZSdmphclF0ZGNPRzNkOVd6cWpNMFlCdjVUQ1BzLWNpMHljWGpIMzZBMThWMXh3R19OelkzdWtoRzkwNlo3cklQLTNLb0lCTmdLMEpuMVhWVTYwekVlQ01pSHRvcVhGZDVscVZENUZNXzlVbTcwcmxuZUQzUkRmQ1pSbmZ5SXd0QWh3?oc=5"
-          },
-          {
-            "title": "Case filed against Abhishek Banerjee for allegedly publishing fake videos of West Bengal police - The Hindu",
-            "source": "The Hindu",
-            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOckhFZzBwc1ZfWnpVbXZMbFR5X2p0Tkh5YnNFOUJwZzdHLVlVY0ZWeldoM1RUdy13dXRoZ0ZjV0RHRnY1TmdFUDRlV2hSS1JkRzhBel84OGZ0LVJXSXN3eEtoaDJrWjhmMWhKSmJTLU5hYnY0X1BwT3NJdml3U3VYaEtNMjFUMXA4cTlLTWx2bHRzQXZhTS1xbE1WTG5fS0R3UkJKUGR5UldfMnY1dmoxRFFtTXktR0FXRnRvdzVYbjhxQmQyMnQzT29ncTdnU2JuSGJHMHhCMklxMzd3NFRwcDBWWWF6UGUtY0FXQzFiVnFiM3dRNGlJdl93Y9IB-wFBVV95cUxOckhFZzBwc1ZfWnpVbXZMbFR5X2p0Tkh5YnNFOUJwZzdHLVlVY0ZWeldoM1RUdy13dXRoZ0ZjV0RHRnY1TmdFUDRlV2hSS1JkRzhBel84OGZ0LVJXSXN3eEtoaDJrWjhmMWhKSmJTLU5hYnY0X1BwT3NJdml3U3VYaEtNMjFUMXA4cTlLTWx2bHRzQXZhTS1xbE1WTG5fS0R3UkJKUGR5UldfMnY1dmoxRFFtTXktR0FXRnRvdzVYbjhxQmQyMnQzT29ncTdnU2JuSGJHMHhCMklxMzd3NFRwcDBWWWF6UGUtY0FXQzFiVnFiM3dRNGlJdl93Yw?oc=5"
-          },
-          {
-            "title": "Kolkata cop slaps a doctor, a lawyer and 2 officers in drunken rampage - The Indian Express",
-            "source": "The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaGFmS3QxQlR4YjlWTUx6MVJ4QXQyU0h0cjRFZGZXRl9jSzZwOEdpRnpwR00xWVFjR2ZCeVQ3Y29tM05Na3hUWjIzbDI2OEd3em9FaElwM0hqUXNFS2ltaTlxZUU4RHhfNXV2b2h4MWVoMkM5cFdKQkYyd1pRSmlRdjZWY3c5QXJCdlJXUktuWUR3Q3R1ZklBQTVuTjZpT0pvWjhnV0d1bFVmMVJ3R0JyVVhFc3pfWTJCV3R5ZnNCTHdvdUgxZ3phQWlLcTJnLUN1a0lWaFhfa0dJTFhtNzNxTNIB5wFBVV95cUxPN0ctaWh3OWNJS190YThGV3BTc0p5ejVKX3JyUGRGOEtXOWlJanhUTFlycllQUEtYekRJemc1c2Fwalg3OFl3UWZLMFNWdXBDZWZmS05yaEVjUllvS1dFX1RROFJ6c0VhYnJId0xqRDNOTi1Zck1SNVNCSzZqNWNTczVXb0FsbFFrbTAwTHRMRk5GaVdlUks5RFhyQ0FpRWRiMkhhV3RRMHN4OWdJTUVkam9WYUZfVHcweWxrVXZFWk1KaE9OcDFvZ183b1hqdmk2UzV0Q1N4cFg1M1N4NzlrUjBtWVhidWs?oc=5"
-          },
-          {
-            "title": "Former business partner attacks woman - The Times of India",
-            "source": "The Times of India",
-            "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYWY0Z3o2Smp4TEtnSUZsV2hvaElBaTNxNTNoa3JTb1FVaHNfZGl2YVdobXB6cnV3RUdackNYajNYZjFMVVhCYTltR3BUb3czb3JPeUp1RlNRRmhXY2tFOFlVWlZSV1JOUzlNNFp4ckVQYzBlUEQ2dXZBcnl2WXVpTFZjUzdybUU3T0FOLThDM19vS1VZbXNuMl9fLXF5VTNkYkVGX3pRQ2J5bXROYkFXUkJQQ2xDdUxFYl9UME1JR095RUw4LUFuR3phem1iR1hMMzBQbkdEYTd1SWdEdV9kaVBxWDB3ejBtZWliWGpBWHZJUVNNekFDd1o1VjZ4aEZKa0HSAbcBQVVfeXFMTmpkaGpfOEdSLUhHUl9YQmR4ek5zdWJjbUlGZjFraVFSMjl1cUJMS1pvdEhOMnFDQm5VaTlDc0lVN05EaXFXSTJOYzNkNWZ6WEsxSEduUEtoQ052RnpLTEJHYnpNMXJYanYyNTBxcGhzWUE0dEpOR3hfNXNTWDBZMnNZUzNFZU9SbkszbHMxYWZfMTJNb2lBZE1XM01wcDY5a3hDUmpoeVVZLU04Tl9zYkU3MEFQTUdz?oc=5"
-          },
-          {
-            "title": "Realty players welcome proposed Kolkata ring road, say it will open new growth corridors - ThePrint",
-            "source": "ThePrint",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUlQ3dEJGVUJLalV6THkwWWNCTnB2ZmotZzVFbjBMMlZyVmZPdFB1UkwzeXRrcU0wcVpYWUVQQ042U0hUUlQzcFVlMkthN3VWMlphSTF5bEszdjM5VGFpLXhGa3ByUHNuUi1IWjdBazZMNE5jWUd3TExMbkt4LVZKeWhNR0ZyanN2S3N6YkJSY29JOVZmOHQxMjVIZ1pqZVIyVEliQVJ5em5BWXFxdkFUcmJjQll6QmxtSlN2UVBpTExMQdIBxwFBVV95cUxOSmpZRU5WampxUGNVUFVMWGFEd2lnVnNRWkZDZmV6UkJJbkhmaHV6MXdrZVJjS0s4d3g1NUxvSHZKSk5Pak1OR3dTcFdmZXdWLS1JdmplOTR4blJuLTBLVXN4NE9iakNDNmZRUXZSLXFFOGpHVjN3SHd0alA5akEtbTRFVERNa19Md1U1X0FKZUthOGJud1czeDFEWDBRQjdPOFc4LWNBN3VGRzEyYU1rOXFJMjdDcm9LME5KX3Q1SWdGMmRPMU9N?oc=5"
-          },
-          {
-            "title": "Can Gen Z Protests Bring About Sustainable Change? Intense Arguments For and Against Mark Lively Debate in Agartala - TRIPURAINFO",
-            "source": "TRIPURAINFO",
-            "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOS2Vld2xwN3p0cm5mYU4wdnJYQmNXVHlRRW1qQUV3MjZaN0M3MDNVR1h6M09zQU5Dd1dwWEtmS3ZkVG5JTUtrdXpNMjdhOFN0dTlUN0J1Y3FSQmVNNkZ4M2JEZnFxdGQtclNlaFpzR1lOeUtFUjI5SDZQdU9XWVQ0RHhCb0hsWXNUU1l4TFYwZ0kyRGxVOTBhMUNFdVd0cGdnWTBDZHJfNjJLVFBpOG5fNDAta0lNam0tV0RkZzIwTmg3VURsZkxHSGdKOVJaYjJiYllGWVFtUWdLakJxMXZVRkNxcVlIY3VpMG1oeUo3TjBxX0hyaG1CbTZsbXFFVU5ZN2ZB?oc=5"
-          },
-          {
-            "title": "The Climate Plot Thickens - The New Indian Express",
-            "source": "The New Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeDNDMWxtUWowck5QSGVmSW5EZlE5YjhIckc4Y2tNRHFtVlpKbmhlZlJ4NVNza0JrS0FRMV9INllRMmd5WTdwcUlRTkFzRlpoclhLdkNtTmk5V2NqWmJ3TWEzNmdJdDh0SWpxSHBDVUtwQkV6MFlSaEFFS2ZCZXgzcEFEWUxud1dl0gGWAUFVX3lxTFBJdThteTlHX2I0Vl9oRE5fTkl0ZWJjbWUtanhjOFRXMXZXY1JDZzlySVRUVEJjR3pFR2hLUlFPNTJhcjNSZmRLOGx1WER5eEpTbE13bi1fZVFrWnJhaUdRaHhURVMyekZ2dnBYNnJ0QmUwaWN3RU9lTjVkak1YSzdGVnhGVWxEb19kMG9PNUdsQW5TSUJrdw?oc=5"
-          },
-          {
-            "title": "Delimitation: Why Bengal is more worried about political boundaries, than numbers - The Federal",
-            "source": "The Federal",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQXd1c0l1Yi1VRmw3WHB0OGNKbkZCTWJyNUhpeW5FMWFSUjI3NWxRU0g3MkJqN0tzbmtwM1FDOUtISHVtVWVFREVNVGJFTzZ2NTgwTjZoUkNMMU40YmdrNVNrMjg3aFFWZ1JlUjdicUwxbmRCN2l1UkFOUnRyYVQ1XzFZVzNiU3hHYUxPX0R5aUtGTklhcTRnZFNmSUI5RGR1VVpEakkzNWdhT3FLdU5mVThaTkpRSTNWVkFqRkdlQW1XZDN5?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "state": {
-        "summary": "West Bengal politics were dominated by the fallout from a police case filed against TMC leader Abhishek Banerjee over alleged fake videos, drawing sharp reactions from state ministers. Chief Minister Mamata Banerjee and national opposition leaders engaged in diplomatic efforts regarding the controversial delimitation issue. Additionally, the state government announced plans to move a resolution officially retaining the state name as Paschim Banga.",
-        "articles": [
-          {
-            "title": "Case filed against Abhishek Banerjee for allegedly publishing fake videos of West Bengal police - The Hindu",
-            "source": "The Hindu",
-            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOckhFZzBwc1ZfWnpVbXZMbFR5X2p0Tkh5YnNFOUJwZzdHLVlVY0ZWeldoM1RUdy13dXRoZ0ZjV0RHRnY1TmdFUDRlV2hSS1JkRzhBel84OGZ0LVJXSXN3eEtoaDJrWjhmMWhKSmJTLU5hYnY0X1BwT3NJdml3U3VYaEtNMjFUMXA4cTlLTWx2bHRzQXZhTS1xbE1WTG5fS0R3UkJKUGR5UldfMnY1dmoxRFFtTXktR0FXRnRvdzVYbjhxQmQyMnQzT29ncTdnU2JuSGJHMHhCMklxMzd3NFRwcDBWWWF6UGUtY0FXQzFiVnFiM3dRNGlJdl93Y9IB-wFBVV95cUxOckhFZzBwc1ZfWnpVbXZMbFR5X2p0Tkh5YnNFOUJwZzdHLVlVY0ZWeldoM1RUdy13dXRoZ0ZjV0RHRnY1TmdFUDRlV2hSS1JkRzhBel84OGZ0LVJXSXN3eEtoaDJrWjhmMWhKSmJTLU5hYnY0X1BwT3NJdml3U3VYaEtNMjFUMXA4cTlLTWx2bHRzQXZhTS1xbE1WTG5fS0R3UkJKUGR5UldfMnY1dmoxRFFtTXktR0FXRnRvdzVYbjhxQmQyMnQzT29ncTdnU2JuSGJHMHhCMklxMzd3NFRwcDBWWWF6UGUtY0FXQzFiVnFiM3dRNGlJdl93Yw?oc=5"
-          },
-          {
-            "title": "West Bengal Minister Tapas Roy seeks strict action against Abhishek Banerjee over alleged fake videos - ANI News",
-            "source": "ANI News",
-            "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOE9rakItcWN4TXUwWGpSd2VLMU1RUFlfdDhBZUNZcGdfODN6cjdmN0NidWdtNGZUcTlKMnZkd0RROG5lLWQyeGJxemdCLVBCTzRaR3B1VTAxc0J6MmZPSURCWG9LNjJseFZaTE1pRTBQVXIxcnZPY0VfVjNsZ1d0Ml96dGR0V0pYLU1GY2FBeXlWU2hWaWxNbWROZEVEV28ybnJNN21lSGI5cnJSeC1rNTRkcDBzX01YY0oxRXBZeGItbzVMVGZNSVpOUEZfX2dvWnQ5VEhWWlZ3XzFXRXFvMmE0SHI4X05mUHI3R0lROTlTa1E?oc=5"
-          },
-          {
-            "title": "Last-ditch attempt to dissuade Stalin, Pawar on delimitation: Mamata, Gandhis fly to Chennai, Mumbai - The Indian Express",
-            "source": "The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOTzFXaG01a0RrYVpyR1p2dEFvcE4zZ0VxaGprX0hwbksyMnBfQncxMnFVSXdUeDBMUDA4NEN0LU54TkcyME5PXzZBa051MU5HcTA1V19aOXhhNWlRNVFkVk9hZ2hqbkJ6V3RDNFBDOEtTYjlCbl9NdWhGUGJFTHBWMGpqd0V3b1Zna0tXdmVsVVlLMDloTlhoclNEQ0RUcng2eUdEQ1dsZ0FGMjZhT0pWdUItTjgzRmxRUmF6aUktTnF2cEhrTi1TLW1NMnA3amNrVkZfam9OVUx4ZnRONW9YX2NzcG8xUkltV2p6Z2ZRNUR6SVk2Vmp3UFdMUnl2cUUxNVF4dHVLUU4yTS03WVdMeFg5a3AtMDdyeEJB0gGiAkFVX3lxTE83V2V0R3lBbFc3dHBKRTlJbEs5NVJFMWlhZ0l0ak55azU0Q2MzU2ZIN0RDWktyLWZEcmx5RldITnJiazdKNmp1WFRnbnA3WGRhb1NQMUVIMUp2ZXdBM0lrR1QtVGNFbWFfYUtqclQ0V3lFU3EzS0JMOFZJMk5zdWNwU04wZDBLeTFLOTg3c1FZdUZGZnZFUTdCVThBWVc5Skk4OUdNb0lva000ZDczektVSHFDQTgzTkVJcWRJYjVJRTVBNEFBcE5MTi1vSGp1SGIyVkUxeWlwMnhDamZWeE43NkpjWjR0TlplYVRyNnFnUjRvWWw0M1FLQlJCQ1ZmM05HcGxITFIzb01ILThfLWVPd0xNU0dPU0RhSTY1OEZ0NEln?oc=5"
-          },
-          {
-            "title": "Opinion: An Investment Wave That Could Reshape West Bengal - NDTV",
-            "source": "NDTV",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOEpJbEpFRlhDSDRibk1IVDNkbG5ZWEx3a0Jjdmp6cWpzMktkNDhseG0xaldkYURMcnltY2FjNjVKT050MGp1NmVyMnRURzlnZm1zWVZTcTZlSmdaS2xXSXBKZ29XYzhDVTVBNkNMV1VtQl81VWFYX2NreExFdWRDbzBuZVZPZUJ1bFdPdkdIdEfSAZgBQVVfeXFMT09aekJiU3dqZG1ETVp0aFVBaktUVVFZWGRWRmtDcVVvMnFKOW9yWFRadWFYZkFzRWpBMmItOEl6LTl3UFpoZnFWY1JJNUliMzRkZnBKV09VM1VpcTA2blh5dHhpNGo1dVFZWFNOM3B0Qi1heGdsZlBqbm5QdGpRVUc3MTRBLXlFOXVMZVhMSDF6Z2xaZ3dIZHk?oc=5"
-          },
-          {
-            "title": "Delimitation: Why Bengal is more worried about political boundaries, than numbers - The Federal",
-            "source": "The Federal",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQXd1c0l1Yi1VRmw3WHB0OGNKbkZCTWJyNUhpeW5FMWFSUjI3NWxRU0g3MkJqN0tzbmtwM1FDOUtISHVtVWVFREVNVGJFTzZ2NTgwTjZoUkNMMU40YmdrNVNrMjg3aFFWZ1JlUjdicUwxbmRCN2l1UkFOUnRyYVQ1XzFZVzNiU3hHYUxPX0R5aUtGTklhcTRnZFNmSUI5RGR1VVpEakkzNWdhT3FLdU5mVThaTkpRSTNWVkFqRkdlQW1XZDN5?oc=5"
-          },
-          {
-            "title": "West Bengal government to move resolution to retain state’s name as ‘Paschim Banga’ - News On AIR",
-            "source": "News On AIR",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdUM3Q0s4blk2bnhDQ052ZFFMYi1lMGlRX3Etc0V0dm50ZVBsNF84UTN4NmItNFFRUGpEei1tU3NfR1ozdVc3cVEwc1k2WnVUUTRZT1NjbUdERlo2TUJiZ3ltMFhSQ29rdFhRVmR0WE9FcHhyeE9UeF9sNmI1eTVSa0lMZDJjNk54OXhqQ2ZEOFZEbnRTYTJvY1lHM191eFYySG9NLXZRVTFPQQ?oc=5"
-          },
-          {
-            "title": "Abhishek claims ‘Bengal cops filed forged affidavits for rival TMC camp’; police book him for showing ‘fake video’ - The Indian Express",
-            "source": "The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX3BpNlNZckE3MDZRSUlJMk1VcUhEc3JvOFRvbVJkN3diejJBWXh6SzY4RUU3dTMyTlJ0S2ozZENTc1VQMmRWRFJlVVQ4LVBzUEZFY3UwekYxZExVM1VaNW5TcjhQMlp3VTh6a1lYcVprei1SSTV5aDFQcF83TUVUUzVYZUx1WktsWWx4UHVTeXBSNGxLNU5ZMzM5U1FYdlNTZWRiODNCOHpGbkhDMk5LMVp6eG9SMG9pWnptaWxVaEl1djTSAcoBQVVfeXFMTVVGcUgxQzEzMzhXY2FFZ19LRlE1OThCWmhIeTRIelFNQXJJSEo3UDE3QXZyc2ZjRDluU1dBWDFJc01KVjdsMk1HUk9LaWZ3Wng0b05Vc2psdnNtRWRHTzd5SGUwejBNTTZ1QkZpQkJ1eV9lbEJXNFltaEY0bDNOUUtsSkktbU5qeWxoRmVFQzFvcTN4UnFOREZUeDY2OXhFR2p0NFh2VVNYUHBfcU00U1hvUVRMSEhkQ3d1ZVVkVm1GUjF4ZDFIYzN0UQ?oc=5"
-          },
-          {
-            "title": "\"Everyone should support Delimitation\": West Bengal Minister Tapas Roy on DMK's support for Bill, targets Mamata Banerjee - ANI News",
-            "source": "ANI News",
-            "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTGg3Y3dlWFNyRGw5TWJYOGNjS3JPTmR1d1BFcl9HR1dkeWlnS0I2VlVrem1RSEtxU0FyeDFza0p2ZVVmenBSajRLTFl5Y1ptZ0hHT0phMzF5WDVwWlkwaVZIMU03SU1CWmJ1S0pmbUZJTEYzRms0OUp2MWVTT292YUtZbm5zVFZCaktpM1pOZ0tWOUwydVVDVVBNMDhXcEY2R0R3NW5KUFdmSF9GZjhOcHNqTXZTRjFtbWFaYjJjQm85U2NzaGg4dFpWTnN3bjA0Sk9KTVUzQnpjOTFOMlhWUXBzeGtFSlc1RXVEc2tLM2lHRlNJaWkzUHpoSTM5TUd0Nm1FTmw5X1lFZ28?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "country": {
-        "summary": "National political discourse across India was heavily driven by debates surrounding the upcoming delimitation process, caste censuses, and affirmative action policies. The ruling BJP's strategic positioning on parliamentary numbers sparked intense scrutiny and opposition reactions. Concurrently, police dispersed protests outside Meta offices over alleged political censorship, while international engagements saw India and Denmark adopt a new green partnership action plan.",
-        "articles": [
-          {
-            "title": "India’s Caste Census Spurs Political Reckoning Over Affirmative Action - WSJ",
-            "source": "WSJ",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLVBwczNyR1FoYzRhS29ESkoxZlVfb2huRlBDYTBOekx5VUZzRFlsdTFCOUYxTEE1X0pNaGlnRXYtQWdMNExKbmpxWGlnWFRhNzVvWFdpNHA5OTlFdFAzbmtadHBERzVnOUJWWngzR0diVEZjeUpIelRRQnVyWDMyU0tvWEZramlWU3dvZFlaYTN1V1k2YlBSMXgzR0J0R3hScXp4dmNvLUZBX2cxT0VN?oc=5"
-          },
-          {
-            "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled. - The New York Times",
-            "source": "The New York Times",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQREpYQWlHcG1CQjFjVVI3dVEyY3hqc2hZOV9YWWtqSzVjbTZjbW9DRFhZWlJRYktFTkFZSVg4S21BTlgzanRSUWk0Sk93SmJmQnhUQS1fQUZDZWJBU0llRGdPUzNpY2dDRl92eWhBQjlHeVpkQWJaQ0owV05xTER6UkVwWTl6blFjd1hVcE4yUE9IWVR3Umdz?oc=5"
-          },
-          {
-            "title": "India, Denmark adopt five-year action plan to boost ties, focus on elevating Green partnership - DW.com",
-            "source": "DW.com",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeWpKRGxFcWVRWFBldVlUckFRc29tMS1qYW12THRfenZ0SVJBNEdWa25LenItUUlEZ3BlbG1oTzFQa3FCOXhKenRwOFEzWnNwemNrSEFFa1MtWThmdlpHZzFCMklzNUY1SlhmZHRla3VEZEMtbGlnbXRSSUJCY2ZhX0RzRkRUYk5MZzlqaDRtWkJYSktjMm40U0pKdjNwSy00VlpDVzIwdFN2amFmSVdzOFhVME54X0xVY211U21WMEZaRzhYdlFv?oc=5"
-          },
-          {
-            "title": "Delimitation, Women’s Reservation and the Politics of Parliamentary Numbers - Countercurrents",
-            "source": "Countercurrents",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGluS2dPVGNCOUkxVkRNd0FxbjEwbGJtbjNHQlQwVGtMdHAzNERtTHAxR2NlWXl2TGdMLU1wY2dZMDJSWExKWHNVcDBncFZBcDQ0Sk9Mbjg4aGlOU2tieVIta1ZLNWNYM3cxYUU2cnhSR29FOHZZTGt5bXR3bVVTWVVWdTFzaGlqUDZ0WUNRUDJPUVBwOXBRSlptZ0FtVmxYOENsOWpWa0tLcDRoczJZ?oc=5"
-          },
-          {
-            "title": "Indian police disperse protest outside Meta offices amid concern the company is censoring political opposition - CBC",
-            "source": "CBC",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oVmttMHo3ODA1T3haVlJtcWQxUWNEdUF1SmFKYkdsejBfTEtyTlRFX05xRTN5V0VCUjhlVDlWYzM2Q0RQalNEZzdCV0NPR0J0OTBGRHdZRnZYUEpzSnJzUWJHdjV0WVUyMXkxelVZYkE?oc=5"
-          },
-          {
-            "title": "India Urged to Strengthen Ties With Trump and Democratic Leaders Following U.S. Midterm Elections - INDIA New England News",
-            "source": "INDIA New England News",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY0piMzN0NmFqN1RESXM2bEVwMTdGbXNSQTJTWjJyRXhBNGlNUEtFeXoyQi00T0wwWU5tdHZSZ1FNZnZiNVRtSElLeVk3bTE0YUZPWnZVWTJQeFRLbDF4UDBWTDJxVzc0N1pKTzFCZ0tOWXZ6T1ZLLVlSQ19XaTVPWEQ3dXowNm41MmF6aWZYcjZJSk4xUlZRSWdNcVFuRnJHNzhxWXN6Yk9wU2FwbElvdm0wMXRXNFdtZzhuVDFaNzBsZTg?oc=5"
-          },
-          {
-            "title": "With Delimitation 2.0, BJP resets politics - The Indian Express",
-            "source": "The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZDc5SDZUQXVxZjRySXVCdURjdTFsSjIxSWhaaFJpT2NzdWpGRF9Zc1lZbUlYNjkxR0t0TUhKSVM2d3pfWFF2WFZ2NURxVWpLM01xa3V1bVhMS2FxMXgwWjFxdHk2OTNNWVhOOFdwZk5OLURUNl9leG1weFh0enJheWcyNDdpTmY0Y2pBVlFBOVRHY2lTRVlCQWlJUlZPTW5wMG9JS2NvWkVCMUR6ZUHSAbQBQVVfeXFMTlJ1U0xhQUptR2FLRDhoY3ZWcC1XZTd2c3J1WjFUVWRtRDRFY2pEX3BmZk5GVlh4NE03Z05Cc2tpQmZoN0VTN3E1Umh4ZzNuMmd2RUR5OTM0emdTNllmWnRoN0dXd0U5dlc5eVo5RXJfRUNxT1c0YTdBaHNtU0hXOGZUdWdyeDNDTlFWRXNzbjM4c0t6YmtZRlo3MkI3MVRYXzZuVTdqSVZCcWhzNmk3NTB4eW51?oc=5"
-          },
-          {
-            "title": "'What Sharad Pawar Does, Only Sharad Pawar Knows!' - Rediff.com",
-            "source": "Rediff.com",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHJxcF9uc3lvdFBLMDVVaFlxWWlhVnpyYUF3b295OXJhbENPMlJYQk1HVDhKajBqcUJuSkRTU2xSRENRdWQwc09xQmtUVlM2dVdnemdEek5maW9YcmRLMENHRGx6NW9YblRGanZENTdIeG5Ba2pGa01QUFdxVG1IR3JEZXlkWEtlSVZyc3JkRXVwdlNPT2FxOXpZT1VTdDhlYk5lczlMZ3Mwc2Rma1ZKNlRwVG9DS0E?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "world": {
-        "summary": "Global political developments over the past 24 hours highlighted various regional elections and domestic transitions. Spain prepared for potential shifts as the far-right emerged as a significant factor in upcoming elections, while U.S. political circles focused on post-midterm agendas and holiday messaging. Local and state-level election certifications and analyses also featured prominently in international reporting across regions like Iowa, Texas, and Victoria.",
-        "articles": [
-          {
-            "title": "Spain's election could bring the far-right to power for the 1st time since Franco - CBS News",
-            "source": "CBS News",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUd0ckxXUkhUNnM4enQ2VENNYW9iT1BCNGtOaUxsY0tHNHhQRW9kemVnaUlOY1E3dEdmbkFvb3k1YlFOdjNEdVBCWTJzbzhZckY3cmNudEc3YjFQaFJvYUpBWFltTlV6QmJRSmZNRkxoSHNmUjV5ZktLRWRaYXBxbXpsNA?oc=5"
-          },
-          {
-            "title": "Politics: Iowa Canvassers certify 2026 election results - TelegraphHerald.com",
-            "source": "TelegraphHerald.com",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZnRRZ3ZiWVAtYUVQd2NkaXFrRElYZHZ0UkRWMVZKdUJoRllBY0pyeU5fWGRRSnVKUXdFSk5oQl94WGdrazRGY05LMXJqTkpMYWFWRnZsOTRhX1BYeTFJelR2TTJCTlZOMmMwQV9CeDBXVDZ5UTN2N3ZGRU5fa0xGOExVMTZvSERxNUFnWDk1YmNJdlAzVk5mRzRIbw?oc=5"
-          },
-          {
-            "title": "Voters delivered a rebuke. But Trump is sticking to his agenda - PBS",
-            "source": "PBS",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVy1vaEtRaG1hUWJvZGhOaWVNT0NJaFZxbDh0R1JvblNveURSTGxLbWxmdGtkLWJzS2NqXzJwck5Mam1PYmtUQ1pDUHIxdTB2c3FUU2t6c0ktU3h4Y21vM1ROUzI0T2RTRTM5d2Q5SDdUTFYyOEtYbVI2WWZYeG0zcjhueW9ueXZUcVBoQ2paUHFGblBpelh2NkM5dUVYVEFh0gGmAUFVX3lxTFAtRlhPQnVZd3ZjU0VDaVlteEVNQ3diMXZhRlFka2llMkNzclYtTzhWdEE3QW9venl1cnFBQ1JEcFJIYm1oWDBaRzVmemthbzd0R1M4bFZ5Tjd0V2JtbUlJcGw5Z0JQZ0p5YjBTTkFlV3ZxaU1yUTJGYV80REhzOGJ4Y0VxX1RkUnZNQ0Rab3hzVzlUbjg3VmFqZktMVWhGeHViTFBTeFE?oc=5"
-          },
-          {
-            "title": "Politics as the Engineering of Possibilities - Tricontinental: Institute for Social Research",
-            "source": "Tricontinental: Institute for Social Research",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Nek9LNHMtUVZmWVVwMWk0d0Z4MXo2a2hENVlpSWU3TGg3NU96Zk51ZGlXV1JRX2tZTXltNDA3dVF0MG9UNXJiU2t2Ylc5anhzcTdUX3hRYkpxcWVLdlNlODk3YmZvV25Jdm00UExGUlZuc0ZHLXlZMVdoWlg?oc=5"
-          },
-          {
-            "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list - NPR",
-            "source": "NPR",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQVJnR2tYV0ptbDZBR2hDX0RIbUZ4aGx6bUlKM1J6dVZWTE1tSjlHSXlHbmhteUtmZHo2d2FLTnVtdUdXQWNMRnJKUUVsOXUwZ2xDZXowQjlkcmFJMlpTMkwzSzBqRUtGYmYySEpKbGVmTkRWMVRmaTNiU25vTzhNOE5fZXpxMEZQcUJrUG9BSjBvZk5UWlhlOHc4dGp3a0lqMll3VXJlQWhKcjZ1OHJiVV93ck4xbXRwaHV6bmpIR1U?oc=5"
-          },
-          {
-            "title": "What does Victoria's election mean for politics in the state – video - The Guardian",
-            "source": "The Guardian",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMXdBNEYyc3BWZUt2bnlIVnp2TnE4RkJiRDVLMHpQdWRIbVd5SGtqZTNhemtoTkFiMnBrM0M3VjV6XzZqd2d2d2dGYWhiVng2Z0tweXlnR25qbkR3QXZrdVlrRk4ydzJQSXJOU2tmU3VuSlhMbjZBQVlPSHRIN1dRaTFiNm14UVJGRkdUWGl2YTBXaUxvSnVZSFR4SXVkekxnT2hmdllHeWlhQlAzQ2d0dUlveXZHMDdmZkE?oc=5"
-          },
-          {
-            "title": "Why local government elections matter and why national politicians fear them: lessons from Angola - The Conversation",
-            "source": "The Conversation",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRG1EY1FaWGNIR2NKSjdhWms0TXdzT1F6WmpTeXVxaFl1a0ZUTS1NbEs0ckxJZ1hMWmZCVDlSeE5IOHhnVk5LZHZiaUpRUlZ1cTVaT1ZaTnlNWXpldkpQUVN1VjRpVWhEZmloSEhOS0hqeGRHbzIwTHRWNEstdDFYOFZyZGlTMGZfTkRMOHBFV25YLVR3ZWs0STE5S210MVV4Q2ppMUVGOGVDS0RYQ1dMWkdjWUgwMC03TldsR3kwTWpWUWlHUnFueGpYcw?oc=5"
-          },
-          {
-            "title": "Inside Texas Politics: What was happening inside Texas Democratic Party leading up to midterms - WFAA",
-            "source": "WFAA",
-            "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQczBJS1RIQzExV0tsRUpCWTBUNTVzRUE1S2ZvWkNvTGdBM0Fock4zd01ManZrLXhSdzVfVzlPQ1VyNXZCQkVFZWtEX0dDQlQyek8wSGxaak1yLVlCWGVlNjNlamdqMlJmazZnLVZoYU5uNzVoUnhuNnJjN25faW1LV014d3puNGs1eDNURkh2d0wwcFF3V3U3M1Y5elc0dXZPNjJqUlJpUjc0MUVSS2pGRno4TGhGQTZUZmF2ZlR0dUszcFQyX1gwRDRxT2l5NzU4aF9zbElLeDB0cFMtMF9VVnlidWppamdsUHhBcVl5d3dMbjdvLV84aDNBY1JjZjdBUTE3TVNGS20wX19udERSQjl0cHNXRk9fSFpDMGtZY1d5SHRkWlZCbTFPSV9pajQ?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       }
     },
     "Economics": {
       "city": {
-        "summary": "Recent headlines for Kolkata lack substantive economic news, focusing instead on academic schedules and general college rankings. There is no significant local economic activity or data reported for the past 24 hours.",
-        "articles": [
-          {
-            "title": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines - Shiksha.com",
-            "source": "Shiksha.com",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbGg0XzNrX3RoX0w2NGpZd1IyN0xuaGlZQ0c5WkhDREJza0dOSkFrTnc1MGstN244Ulh0YU9pX0NMSUdzVFU2Um1PSUhmWEcwa0hNcTBhY2RPRk9IVzNEbFgtU3M4SFhBNDlIOHM0QUlaeHBMWWh0cVgwUktjQnVyOEtSR0VMM0hJYldTVTNscDQ2NTV5NXllekZqbDgzekpXeUNTZ2pXWWQ?oc=5"
-          },
-          {
-            "title": "WBCHSE 4th Semester Routine 2027; Check WBCHSE HS Sem 4 Exam Dates & Schedule - Shiksha.com",
-            "source": "Shiksha.com",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT0o0WS1ubnphM0lZaU5UaV9nV19UM3EyekJYN2tWN19JcG85NmVjbjd5ZzNoQXZ1a21NWG4zNmRHbUt3aXpiMVpyamhKSWtJR0F6RHRrdEtOeWM0Wkg1MEhRTDlvWTRwd3N1RzJCbGxhRW5FVVJwUWFOdEM4eWlTTG5GbEJLV0h1ajQteHpZZV9MSE1iU1h1TjhBdHM5S0dZTVYwdk5tRHVKWGFlLWhiVHBmNm9KNWpTbXdJN1J6S0dJODl0bWxB?oc=5"
-          },
-          {
-            "title": "WBCHSE 3rd Semester Result 2026 Toppers List; Check Toppers Name, Rank & Percentage - Shiksha.com",
-            "source": "Shiksha.com",
-            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPakxTNjRZMkxkeTZBY2U0aHk4RWVDMXJBRkVCLWxEUXZWSGhVVVMwQXlMWWFnSUlFY19RS1RzVTVnMk9qWjY5RVR6Zk1QR0p6V2NoSjNLa3hBNW1la2ZESDJXODZJREVBM1V5bkZUT2YwamtIWkVBTFpSQ0xBUmZwNHhsblpIci1iWU5ZaGltWHNhaG5keDczc0RwS1VJVDdIRDdLaEc3NFdoUGlxeGs3RzBLamJGOGJqYW9LOTZCa0dkOTFmOEJ6NEV1TXFBZw?oc=5"
-          },
-          {
-            "title": "Top 10 Best Economics Colleges In India In 2027 - Inventiva",
-            "source": "Inventiva",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTlcxcEpVZHNTMXlUSWFEN2hycGdUSHJPUC1HZUQwWVhWUWxWTEhVUjQtUFM4R3N6bVhiOEMzbm0xaHk1NzNadFFjODVWOFBQdkpQMDUya0NNR1duTlRkY2xJNFZLZ3pYY2xEX0R6Qld4RFpTSDB6Q09FT0t3dmZZSUY2eVN1Q29BYTVz?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "state": {
-        "summary": "Economic news for West Bengal remains thin over the past 24 hours, with available headlines primarily concerning academic exam dates and national college lists rather than state-level economic developments.",
-        "articles": [
-          {
-            "title": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines - Shiksha.com",
-            "source": "Shiksha.com",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbGg0XzNrX3RoX0w2NGpZd1IyN0xuaGlZQ0c5WkhDREJza0dOSkFrTnc1MGstN244Ulh0YU9pX0NMSUdzVFU2Um1PSUhmWEcwa0hNcTBhY2RPRk9IVzNEbFgtU3M4SFhBNDlIOHM0QUlaeHBMWWh0cVgwUktjQnVyOEtSR0VMM0hJYldTVTNscDQ2NTV5NXllekZqbDgzekpXeUNTZ2pXWWQ?oc=5"
-          },
-          {
-            "title": "WBCHSE 3rd Semester Result 2026 Toppers List; Check Toppers Name, Rank & Percentage - Shiksha.com",
-            "source": "Shiksha.com",
-            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPakxTNjRZMkxkeTZBY2U0aHk4RWVDMXJBRkVCLWxEUXZWSGhVVVMwQXlMWWFnSUlFY19RS1RzVTVnMk9qWjY5RVR6Zk1QR0p6V2NoSjNLa3hBNW1la2ZESDJXODZJREVBM1V5bkZUT2YwamtIWkVBTFpSQ0xBUmZwNHhsblpIci1iWU5ZaGltWHNhaG5keDczc0RwS1VJVDdIRDdLaEc3NFdoUGlxeGs3RzBLamJGOGJqYW9LOTZCa0dkOTFmOEJ6NEV1TXFBZw?oc=5"
-          },
-          {
-            "title": "Karnataka PU Lecturer Recruitment 2026 OUT, Apply for 778 Posts, Eligibility and Last Date - Adda247",
-            "source": "Adda247",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVU0VXJXdDJLMnBMYTdmTEh4cFdpVks4aWw1ei1acVQtdjdpRFRtYmM1QUdUSGpMVEdLbi1WN2x3bGFJZExPMm9pMzZKaElZMFdlTThfQ2pKUWFqQjJIVjlHclpsSE1tWXk5NU9sdy1LaUxjRGVnRTJZTU02dXNtMzFBV3NVbndJa1E?oc=5"
-          },
-          {
-            "title": "Top 10 Best Economics Colleges In India In 2027 - Inventiva",
-            "source": "Inventiva",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTlcxcEpVZHNTMXlUSWFEN2hycGdUSHJPUC1HZUQwWVhWUWxWTEhVUjQtUFM4R3N6bVhiOEMzbm0xaHk1NzNadFFjODVWOFBQdkpQMDUya0NNR1duTlRkY2xJNFZLZ3pYY2xEX0R6Qld4RFpTSDB6Q09FT0t3dmZZSUY2eVN1Q29BYTVz?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "country": {
-        "summary": "India's economic outlook shows robust growth momentum with expectations reaching 8 percent, though policymakers continue to monitor risks such as inflation, El Nino, and Middle East tensions. In energy markets, Indian refiners are diversifying their crude sourcing by reducing Russian oil imports. Meanwhile, analysts are evaluating broader geopolitical trade dynamics and long-term global economic forecasts involving the nation.",
-        "articles": [
-          {
-            "title": "Adam Smith's Simple Formula Explains Argentina's Rise, Fall, and Comeback - Reason Magazine",
-            "source": "Reason Magazine",
-            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uYjZZNDA0UWFOUlUzR2FZSzItX3NPLUQtVHBhRlM5QlZXdTJIME1uOWcwSFNzb3dpbmRYODRBbGF2YlNiSW5mU0x1NHlkWEUtZnh6d3NSYjJWTkhkSGE3WlB2dTJMLUpiNUY4X2x2RjRrWkJQdHZTVWhB?oc=5"
-          },
-          {
-            "title": "USTR’s Sec 301 report isn’t about trade, it’s geopolitics - The New Indian Express",
-            "source": "The New Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX3g1alFiNldtZnZ5TndpMXcxSmJRT2cweGt0OTFwTFdibElYV1J1eVkwX1hTU1hWbW5NZUVUNG8zNlUtZUVHVjhleHdwcHpPeUFsV0FRREgzNkk0TVBIUTAyamswR2pwMklHMktpVUVYTTM2MFItTkFnNnE0WHcxQlZFQmVmT2JzRnFzZjhYekg1eU9aRjJTQ2lJVUtvTndKNXkxcmRXVzYzV03SAbgBQVVfeXFMTmNwSVo2VlBpelc2MXppTGhjR0RzUEQzUzhQdUNXQ3JGNEJBZVpudkZKNUFzSkpZUTZxNVJnZEpZUGJfSEdmX19fUkdaZGU1VVJ0VkJ1SDNpMnFMOXotU202MTFnS0xNVWtpa2Y1b0ZjSEYtbmpqSHZBQjg5VmxOSGpKUEt2RUZuaU45d181RDUzNE9qcUI0MjI5RVVLNnNFM0cxLTlsUElvNzF6Vmt6UFdSQzlNRWsxZg?oc=5"
-          },
-          {
-            "title": "India Sees Robust Growth Momentum, Flags El Nino, Mideast Risks - Bloomberg",
-            "source": "Bloomberg",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemlGRGxTS3c1QldBelJuVGhUOXBleWRfRDlFcm1kejFORmJPc08zdHlTNVZVekJvZWk1VjFpc0lNMjhYMUZMUnFXZnFtTkczWVR6eEszRXBxWW8xQzdNVlg1YkNmSmZyRHp2aVFkMWdxUDl2cUJBWjN0UU5qSTh3M0tMaHNpM1MyTXQ2OEh1YVZ4OXIyWmNUbGEwaVUyaGFlRmFmNFZNcjF4QlE0RDlFaEJR?oc=5"
-          },
-          {
-            "title": "I invented the ‘Brics’. Here are my new predictions for 2050 - The Times",
-            "source": "The Times",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU013MjF4RGI2VUhObWtFb3VGRjBlMHZiX1VEQ1VwUjRUa1U2SGRBVFc5OFI5S19JdnRmcDdRcFE1Wll6QUN2OV9UaUhsR2phSHBuRGtOMkxTMHV5bElTOU51akp6NlJKaWk2SjBaWWs1cHJzdjE4LS1hanJlcWZKaDY4SW9VY21ZaFZVZWdpN0Jtakxz?oc=5"
-          },
-          {
-            "title": "[Inquiry & Insights] What India's Household Health Surveys Reveal, and What They Leave Unanswered - The Policy Edge",
-            "source": "The Policy Edge",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVDZDYzlERVpQLUZRVkQwNFQ0VU03S2FUMy1VTE1TT3FfcHE1NUM1YUloTFlDSEpaNVJuMTRyWjhCMWdxZnlQclpfZ1FyXzdIT3JSelQyOEp1Q2pNbGJJeWdVZUR3dVZEZ3l0VGo2eWJKcXB3ZkFMSW9nZ0d6WkpzOFJGbDFsbHVfX3ljZ0xLTDRjOUYwOFdCci1oWWVFRm5sZXZRdUtUaUEwbWF3Y29XYVBVYmZCU0h5UlVz?oc=5"
-          },
-          {
-            "title": "India cuts Russian oil imports as refiners diversify crude oil sourcing - Business Standard",
-            "source": "Business Standard",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUk5MY3prNTJLVEZtTXdpOXl0dUlJZzNXWHNDVC12Y0p5WXpnQ1VIdXNhdDRmM0VHc2FuZzU1aTFIX1pMSGcyalF5UFhXSDhGblF6VUJ2dDNzMUxNS0ljMVVzallnbUx1LW1GRGF5SUFHMWtheHRlWE1rYkdIby1TejdGUnlzME9OQXRRZ0p5clhHRG9GQldsam9IWW9rWjFzb05oUThBdWg4ejl2aTNFanc5S0Z2eG9HeWZ5aC1Tc3pxTUFOY2dKcklMRUN0YXdEejFMcdIB2gFBVV95cUxOQVFiX2dtTVJWM0hhVW9mMnh2NGNUWGMwOTdhRkdhdi1xaVlZeDJsM1lxTXd1MHVPS2pKSjRuXzhMVWRNSVhrclVoTzFsbHFuOUUxek5pZGhkUU5zcXNmQ2pNMWlYdzhLeEh5MUFIY0syMHZOdzZuTGtUamVuZHM2UzZ2UkhLTVpRYTBfSFpIcWZxaDlLZG1fMkRNZExZUGhjUFJ3LXJYdlZRQ0pQTEg4X2NJOER6YjR6aF9Ua1daQ1ppVHMxQ3dhSmRrdTNfQUVMZy0xQTNxX3JhZw?oc=5"
-          },
-          {
-            "title": "Why everyone wants to do business with India | The Dip Podcast - DW.com",
-            "source": "DW.com",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdkU3bjhCRnpiMW1TS0ItUFJoREhxNGhNTVZGZjhnazViVmJ3SzBOaWM1Z3N6d0RLVXQyTDZXTGFvUW9KbTAxS041VVMtRW9BTkpoTk1laGtuYkNvcVVwNkdxQ1lBNnBWTnptN18wbTN3MVpTMTRadHAzTWVsdnpTdDRrWWRnbENlTFdDV3Z2ejBZMUxrV1dXTEdrUVplZw?oc=5"
-          },
-          {
-            "title": "India expects 8% economic growth amid inflation and geopolitical risks - Traders Union",
-            "source": "Traders Union",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU0RINWNNWTRKc2g2MnB2eVhlUWw1enpxVWZqcU9UU1JMWGZzemhrbGV4Y29tRTFrbEhtMFpHTFZKM3h2ejd0Z1hyNUpmUHhmQUd2R2NhaExvUDNKSWd2cmxsbkwwNnlieFdtQl90Z0ZQaFI3LXo4aXphNUpqUkZXZ05zbm9yOFM1S3c?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       },
       "world": {
-        "summary": "Global economic discussions over the last 24 hours have focused heavily on specialized research, inequality, and systemic data collection. Organizations like Equitable Growth highlighted seminars and conferences addressing stratification economics, racial equity in data infrastructure, and supply chain transformations. Additional commentary also explored the broader economic impacts and revenue models of major international events like the World Cup.",
-        "articles": [
-          {
-            "title": "Seminar Series: Stratification Economics—A General Theory of Intergroup Inequality (Invitation only) - Equitable Growth",
-            "source": "Equitable Growth",
-            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR3N2cFBsNVI4cHFiY2JDYW1aUUtmbDB0MjhuckNLcDZUNlROeUxjLXhwaGlBZWU3Y1RhQ3dwQjVzdnQ4aUhLME1BeU9BTGpNdktlSG03cnBIN1dtUGpFQXh4ZTJ2bVVjS0hLQVdVRkRYMS01M3M3MUdndjhPVjlGVG9YeVltOWgtYnExNXZWbTBsTGxDY0hIcEluVGxxZTNCVExhMGgtNFRJcjQ2YWxjeHVQVzVPdUlROTZRWlR3?oc=5"
-          },
-          {
-            "title": "Economics of the World Cup | Ticket Prices, Revenue, Costs, & Social Impact - Britannica",
-            "source": "Britannica",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HNmJ3clJKQTExMFBrYTBIeWM5SkZFd1BiZlJicjhuOEZSa2wwMjlUbU0zX3RfT3hzSDl1QUJSUnBabGRaTHlVaFBBREZnWHkySDJNdVZaS1hRS20zcU9OdDVQVlA0c3A1c0ZNS2g0TkFqdw?oc=5"
-          },
-          {
-            "title": "LGBTQ+ Economic Data and Disparities: What We Still Need to Know - Equitable Growth",
-            "source": "Equitable Growth",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNEhwZ1MxRkJPMFBzOEJMQVhQSmJoQTNscHQ5eDU2emk3ZUJvLTkwZTE1YUlzN3NZLXY0N09MZXlDYzMwTGJVSHMtSVNaa3hjbFJrM2k2cTZlUEticUpETTZ3S0xLelZWRC1sZnJJMzdwbVV6U0dOOWFxeks1TS1kZzFPWlJCb3lRcTdMaGhja3NKc3hpRm81WVpJUEVUblFDaVlxdQ?oc=5"
-          },
-          {
-            "title": "Equitable Growth Grantee Conference 2018 - Equitable Growth",
-            "source": "Equitable Growth",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObzUzT0JSQ0V2RVhUSTlkRmxVdHZlQm5pN3dNbUZsMmFjT0FWWVdROF9oZ21qRWVPQ0FaRWZYN0xPamlicmVxempJRFNhRVRzZE1MRkEwNDhGWDRXQVNRQl9nY1NfSDluSzk2OFJmdFFaYzJySm1XOFc0a1p3MWdDTE8zSkNnS0k?oc=5"
-          },
-          {
-            "title": "Equitable Growth Presents: Opportunities and challenges of real-time economic measurement - Equitable Growth",
-            "source": "Equitable Growth",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHBhd0dYc0ttOEx4Qll6U1k3MXVUVnFNMTFCbDBSNjRHRjN4X1VGOWdNSWxJdGVQUjUxLXhnYl9SUjY5dGt2aEpXUFB2dEMxZy1uaGlvaFg5eUVFcjdwMEdOTnF1TVRhVTBGYjJCYTZudi1zU204N3J3UWVRbEdFNWFkRGVvWmNlOEFKelB5QVEtNnk5QllKOUdZNy0wd0ZndW11b2NHLTduZ20teDhzdm5jRV9lb1lqTHRLc0U0Z1FmMngzVlpN?oc=5"
-          },
-          {
-            "title": "Webinar: Transforming U.S. supply chains to create good jobs - Equitable Growth",
-            "source": "Equitable Growth",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNzV5czV1bF9KZDBsQVR4RVpESlozWjhVb2NiLWhVUmZZMmk1ckhaQXB2WUpIRE51Ty1tZGgyOFNMN3dvYmFsWXdBQVh3am9PaUMzVDVkY1FJVEluQkVfaFltS2hYRE43aXBiSXdCQnhPLWVPZHVlcDhDaGFycGdfNHdscXZSVkdjWVdYb2U5c2pqN3licGFQeTJqR2dUQlE?oc=5"
-          },
-          {
-            "title": "Data Infrastructure for the 21st Century: A Focus on Racial Equity - Equitable Growth",
-            "source": "Equitable Growth",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQano1WV9ldWs4SGpXcDBWQ2I2cVRTNzZOajYybE5XMWt3OUlKaFEwSU9rQlQ3TWJWNWFvU09kNXM4S0NMazdyNlQ5cTh2MzN6Z1FVTTJiV3BnQ0stLTQyRXJmT0FFdGxvdklCNGswbWphTkhRNmp5VFlCN291SHAzNlM5cDhzdWpRak5PM3F6U2Z5QlJsbnhlR3U5dS12QmRJa0cwcGNOOTA?oc=5"
-          },
-          {
-            "title": "Research on Tap: Economic mobility—The impact of race and place - Equitable Growth",
-            "source": "Equitable Growth",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNnhnaVlYaC13QkI1TXVkeTJUZ01ERFVocERmelg1OTJmejdmZHlHUE8xN0pVOTFZc0p3bFplaW5lX0JYNk95T1RnRDV3bDRNX2IzdFJMQUhWX083aEctMVB4QWZWVEt6bkh1aU4tSUhOZjBjLUtLX2FmLUVRdWRDNVhRZlE0Z0lPZkR5blhwQ19yNDllQTBmUkF2UlJmLVJfLURrbA?oc=5"
-          }
-        ]
+        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "articles": []
       }
     }
   }
