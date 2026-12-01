@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:12:37.337326+00:00",
+  "generated_at": "2026-12-01T17:46:10.986801+00:00",
   "location": {
     "city": "Kolkata",
     "state": "West Bengal",
@@ -8,146 +8,1147 @@
   "topics": {
     "Healthcare": {
       "city": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Recent developments in the city highlight both national policy discussions and technological advancements in medical care. Officials discussed sweeping healthcare initiatives and affordable access during recent meetings, while new studies suggest that portable ultrasound devices operated by non-radiologist clinicians could significantly improve breast cancer detection.",
+        "articles": [
+          {
+            "title": "IIM Calcutta professor Somdeep Chatterjee wins Mahalanobis Medal - The Times of India",
+            "source": "The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTTEyMGdrV2VJcGtTTTc3Q1ZEZlIzVHJJZk1qcjNreVdtd0UxM3BtNHJscTd2LTBPemJoY1FuS0hVa2xVOEwySGxWdU5GREQtdGhfWE1jTHZHX0VoVjRZc0FNMHZGZ05jVGVjSnYxb0pOM2NNNUdOTHVDWG9uZktoRGFVc2h6U0hIN3F3NTRpYkktckNaWjVpNFNSSXEwUkFCTWxoWHA5TjJkcG5KWXlWbjM3c1F1Tjh5aXpMRnN0aGwtQ0NHeXFTcjdaV0FDTEpBUUdLanpn0gHbAUFVX3lxTE5xdXZZWkZtakFxVC1PYWsyNE9hSzVoQl9aQ3lZM2tid0Z4TTFKSDdWUHNlcTV6cE5ZV2NNcWZILXdMak5kRzFDblNNUFBlTFVqVmdLNU1neWtYN1hzYllYX2NaRVJMTnVpMTl1a3h0ckpMaGNQQVBxbklqOWl3bjllb01KeS1xQkREUVdCQ3VhbVhWa2Q0ME43Rld3cl9ISWM3cHRJWFBrUzB5Y2xsT0pzT3VoMjNuRHFjUW42Um1FNERPVExVeTFZMXZvTjAzNVNZYmlyRDQtOXQ5TQ?oc=5"
+          },
+          {
+            "title": "OST Changemakers Program Builds Global Partnerships Through Collaboration with TCG Crest and IIT in Kolkata - The Korea Post",
+            "source": "The Korea Post",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zcVVsb0E3WG14WFNyZ3RhZ3Z2c010aExLZEJ4SjJ6N1ZXTERxS0ZvZnR6VmYza041eHNDYk5ENld4a1oyTVc2YjZXa3Y4dGhObXpqY293UFVwVVV0TmJtVXpQUDhyZnllQmJGNVB30gFuQVVfeXFMT3NxVWxvQTdYbXhYU3JndGFndnZzTXRoTEtkQnhKMno3VldMRHFLRm9mdHpWZjNrTjV4c0NiTkQ2V3hrWjJNVzZiNldrdjh0aE5tempjb3dQVXBVVXROYm1VelBQOHJmeWVCYkY1UHc?oc=5"
+          },
+          {
+            "title": "Affordable and Accessible Healthcare for All - www.pib.gov.in",
+            "source": "www.pib.gov.in",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nTXhSdnNMLWUtUGFZMnZiVFEwcWIxSUxwTzYzM09vMExvRi04NXZFdUJrbThBQWwwMUlqVzZUSTdFeVNxTTdRd1d2LTZKX3ZZNnl3eXNNUV9odjRuRG9YbXpyV21mbk5xLVlBUjhlYWlfbkgzQ1dR?oc=5"
+          },
+          {
+            "title": "Portable ultrasound devices operated by trained non-radiologist clinicians can improve breast cancer detection, says study - The Hindu",
+            "source": "The Hindu",
+            "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNY1FPQmRZR3NJY1Z4dW9XbjF2SF9sZFhhdmkxNUd5TmZZb2g3QjVnbTRMZUVFZS1BZTNoczNSdGFOU0ZEUUVtOEFGdzJJUF94S3hpZmk4YmhibjM0dXBfRDdTUUxHYmV1TWVVMHpjc1doY0k2S0FVUU8yTTRQZUpXTVhFcWR5b0pjZnlnbm5FV3BDV1otU210SndEZHYtcDhwejBGNzBhUFN2WVd3Y21taXp0VGZXXzhZdGVUTGhwVi1McmtuN3htUmhzdUJBeTc2MnJ6c2M3cUZZTzFneEtxWFJOMThTR2JkMXZLR1RSTWt0S0EwUHlNeXozcWlsZlhZd0hVNjNpV3ZNNHEwR2ZrLUVhLXB6VUpndHV5YtIBnAJBVV95cUxNY1FPQmRZR3NJY1Z4dW9XbjF2SF9sZFhhdmkxNUd5TmZZb2g3QjVnbTRMZUVFZS1BZTNoczNSdGFOU0ZEUUVtOEFGdzJJUF94S3hpZmk4YmhibjM0dXBfRDdTUUxHYmV1TWVVMHpjc1doY0k2S0FVUU8yTTRQZUpXTVhFcWR5b0pjZnlnbm5FV3BDV1otU210SndEZHYtcDhwejBGNzBhUFN2WVd3Y21taXp0VGZXXzhZdGVUTGhwVi1McmtuN3htUmhzdUJBeTc2MnJ6c2M3cUZZTzFneEtxWFJOMThTR2JkMXZLR1RSTWt0S0EwUHlNeXozcWlsZlhZd0hVNjNpV3ZNNHEwR2ZrLUVhLXB6VUpndHV5Yg?oc=5"
+          },
+          {
+            "title": "490 doctors at KGH, Andhra Medical College served show-cause notices - Medical Dialogues",
+            "source": "Medical Dialogues",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHQ1cE5jU0lHWkxYdndrM0hrYWZmdUVQRnVYdUczdkgtTGtjSEw5NUJzbFdJLWZnTkJkNktzZlhaNmhBY0VkNjIyeHk3U1VSQzJIT2VEd29zYWo3eEx4V2VGYXpBMWZ0MGpzQ09Jb195akVudlBMZl9wVHVmNjlKQjVuVVFZdWhzeGE0MWVRbHZtUlZKRzFSeUtxMk9TMjJHa3RXcVZPNWx0SWwxVkEzZk1PTGZ2enhYazJpV0Y2THBqbTFq0gHEAUFVX3lxTE5MdDVwTmNTSUdaTFh2d2szSGthZmZ1RVBGdVh1RzN2SC1Ma2NITDk1QnNsV0ktZmdOQmQ2S3NmWFo2aEFjRWQ2MjJ4eTdTVVJDMkhPZUR3b3Nhajd4THhXZUZhekExZnQwanNDT0lvX3lqRW52UExmX3BUdWY2OUpCNW5VUVl1aHN4YTQxZVFsdm1SVkpHMVJ5S3EyT1MyMkdrdFdxVk81bHRJbDFWQTNmTU9MZnZ6eFhrMmlXRjZMcGptMWo?oc=5"
+          },
+          {
+            "title": "BJP MP Abhijit Gangopadhyay Passes away after Collapsing in Parliament Corridor - Revoi.in",
+            "source": "Revoi.in",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVHc0U09hYk55SEFyanFYQmtLTkN1T1ozVjBjcmFaZzhhMzJTTU5IOTNVZHJKSE1ZT0Q3ZnhYV3ZMYXJDWlIxckl6MjFFdHhmdGloTjA3eW1zNmlsaWt2ekNRSHhoVmhlOW01TWJMWnc4T2kzcUhldG5xeHhvb2Q1Tms5T3BQRzBjbTF2dzhZR0t0amF5dG9iTF9rWVpscnRqQUlDaWZ4Z18?oc=5"
+          },
+          {
+            "title": "Mandaviya chairs 198th ESIC meeting; Corporation approves sweeping healthcare initiatives - DD News",
+            "source": "DD News",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcVlRLVlubGZkMnFNX0hlc0xsQnhuXzN0LVpSZk1ZRmhBWG9RemFob29SdzRVak9LV0tLTExUbWJmSkYwdldHYVlwTGt3M0hyeEFNcDJRQ0ZxTE9Oa1UyNDktVEQ2UENiR0hDVlFFemtFVklPenk0SFpBblA3NXIyQzRBSVZib0prV3otSklBM2paMUFPcG9vcm54Y3BXZkZkY2hHRXZsSEppb2hHZEdBLUVHLUQ?oc=5"
+          },
+          {
+            "title": "Radisson Hotel Group signs 10 hotels with 1,493 keys across India, Nepal - Business Standard",
+            "source": "Business Standard",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd3hXU0duQkNjRVRNQnVEV280R0RwRFRKZkwtLUpCYlZSV0t1c0dnVTdLbkNPSC1Kc24xd1VYa2dMcFVRSXNoQm5lRGdVVjdOc3dSRjlwMWs2QWdXU0c4Uk5qaUYxYzJudXpBRGZNS0E2bjNYbkNnYTVFc2RvSDlJeU5DeUVSWnZCSjFkU1dfOUhNUjNCaE90QmlGczZES3pkVXJINjRTQkdJNHV6eW83SjJzVXNLWndlWmZFWTM2aG1KNExDRXd5WlZWVnlYaVpDQ08td3M0QdIB3AFBVV95cUxPS0Q2bTJqN2J3eU5PU041ZWh5Qll2S2NzWkhFckdVU2xWV0lnRDlmVEVDdkxvaHU2QTNGcmxkUlJvZFlTdE9hZ3F2YkNfdE4yYVFFS3A1SVZPNmgyMDNIUFNIWDdVTC1mdWowejlXY2xnaWpraTBrUTc0ekRnbEp4Nk1oSFBCQzl1SV9WX2R5Und2QjBkQ3k5blhMY21LRTgzMmtuX0pGR2JNd3dmdWxpNGMtMkZucFE1QXFMai03RVoxV0didnJSa1NTTndMQ2sxX2RoX1I5V1RaREt4?oc=5"
+          }
+        ]
       },
       "state": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "The provided headlines for West Bengal do not contain a sufficient concentration of specific healthcare stories within the last 24 hours to construct a comprehensive summary, as most items pertain to unrelated political events, national financial markets, or legal matters outside the state.",
+        "articles": [
+          {
+            "title": "MBBS graduates' stipend cannot be arbitrarily reduced midway through compulsory service: Karnataka HC - Medical Dialogues",
+            "source": "Medical Dialogues",
+            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVlYzOUhlUlkyTGV2MXNSRmdQdEVOTmVuUV9KUUtHWDdIczRYclZiMXN5U1NQbmxfWXAtMXByVVdXNVBOOGJtMUpOZU9FSzV5QkZadkRZS0dPa2VSRFJCUkR5ZHMwTG9Qc184NFF3QTF1NXpWNzJIaXBWTFhxSjJ1UEs3aFZvNEg2RGlQcDNMVk9FeXVEOWVtSFNTemw4WE83aHdxcmZXeG9ibGF6cWkwbXJBb2Q1YlRkTmdJQUxwM0UtZmlvT1lvbzVCbkh1SFMxWEd1dTNMenZzS1UzUnJ4OWFQSURndTZ6RzhSaDMwa9IB7wFBVV95cUxOVlYzOUhlUlkyTGV2MXNSRmdQdEVOTmVuUV9KUUtHWDdIczRYclZiMXN5U1NQbmxfWXAtMXByVVdXNVBOOGJtMUpOZU9FSzV5QkZadkRZS0dPa2VSRFJCUkR5ZHMwTG9Qc184NFF3QTF1NXpWNzJIaXBWTFhxSjJ1UEs3aFZvNEg2RGlQcDNMVk9FeXVEOWVtSFNTemw4WE83aHdxcmZXeG9ibGF6cWkwbXJBb2Q1YlRkTmdJQUxwM0UtZmlvT1lvbzVCbkh1SFMxWEd1dTNMenZzS1UzUnJ4OWFQSURndTZ6RzhSaDMwaw?oc=5"
+          },
+          {
+            "title": "HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November - The Economic Times",
+            "source": "The Economic Times",
+            "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNOC03YVhqYXcxN2kwWm1iTUg2N1VKcFlnbVdoRVdaV3FZWW1rQWh3UmQ2aVJDUEEwTmxndHNQUEtZQkRmMS1ITzl4dXB2OVpxc2w3OF9NWE5rSTRveGd5WWlSWE9SMXNWZDg1eTZLMURiMmpKelNLRnRYZlZOQjM0akRFTHg3aEFLdTdfQnd0N2FiWUtUR3pSd1JqX2I2SWpuRGd4UFRCal84WnlWb21RLVBQUkV5WGZOenhvWVppQ1A2V1V6c1NNdy0weXNHWlBTaGJGTnZaTzlpU1ZmUVlSaFhTb21tMmNYb1pRZzBwaklOUmNKd3k0V3oyaFhqTDBZa3h4Q25kTXRUaE42cDdpSnk5TjdyUGNPTEpGdWhVZVhMMTNLRnc?oc=5"
+          },
+          {
+            "title": "Education, skills key to growth: NITI Aayog vice-chairman Lahiri - The New Indian Express",
+            "source": "The New Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMUJZNjd6ZjgzVjRzd2lQbmtNWGFpZFZjVkdPZV90dlpkZWlMRXhOa0UtcUY2TDNMQmZKRFZ4bTdmWjFsUHhxS3NlVl83TUptNEg0VHpDbldaQkhzVUxRb0Q1dzBBMXVoLU8xdGR0bC1EYk0yTGFpTmtYMU4tU0RlWHkxbHFyS2R1b3BNMHU5blRaWnVXR3hEb2x0NThsOFlsbmp0LVFvaHZQZWpTQjI3N204T3hxNXJGSkNSSklYVmowUdIBzwFBVV95cUxNV2pndXBxTFNiNU16a0g5WkdKTmw0aEsyY2lWRnMwQzY4SGNNVUpzdEszdi1PNDVvZDNDME4wQjkyN2Q3Nmd6N0JZWGJub0hTajhZNW1ZVnE2T1FCbkpwUVlWVENCVDZfRTJrdFBWREJQdDlQbEdhbEl6QlE3Mkh0OUs3Y2luRlU5cDIwMmVfWjdIci16bl9pNENlY3ViMl9MOThzcFpWTmFiYmlWTU9GTEZxcUdpZElPMDVaWGg3Q1g1YzduanVTUElTOC1vdjg?oc=5"
+          },
+          {
+            "title": "QDoctor brings digital booking and live queues to neighbourhood doctor visits - First India",
+            "source": "First India",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTENnRFZYczMxd1JfQjVXampLdk9iVXhBVGhLNkdYZkxrdzJaS3hTZEVWTE9iOGd4M180eDJLNFlVR1F1MVpVRUIxeU40M054Z3h5bkxRMmtYWlU1U2Y5WTR2cTF1bE5UdzlxLUkxd3MwZEtOZ0lWaHB4Smw5cHNUYmFSeW83endsX1VGeG8tMEp6ekljX1dDSXdfWGRLdFJVekxTMzBkUHZ3VGtzMGp4UEx0QTZRUWJZb3ZucU5QQQ?oc=5"
+          },
+          {
+            "title": "NEET PG counselling 2026: Doctors' body moves Delhi HC over 9,198 alleged excess seat holdings, seeks... - Medical Dialogues",
+            "source": "Medical Dialogues",
+            "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOZ1dBSDBkX3dib19YNmpuM182SVJMbVhMaTgwV1RVRHVVVzBQRUJUN1FTQzV6WFJELVkwOG9TUWtkYzZOczFfN3JXbFVNaVFqc1pVSUZRWXJtOEt0OEEtQ0hlTDhGMDJkSXhZQVBFemttZExKOHIzMHluMkxmWmR3eUxJVXRzQXJpRXd6ei1XaFh5UW5id2FmVWtmdzJEeWNKcDV4bkF6WWtySXl3cFdwVXdmYUx5azdSdFR1WTRuOHpDTm96bUNnTkdSLUR3SndBdHZDRDkyMGc0YzRVS1BrbHJUdDFVbUpnS2RUajZpRThDVmYzY09nUkhWNndIdTR0MC1DZVNYZ1FQeDl4ZDNwdXVvUTRfRldNNmfSAZoCQVVfeXFMTmdXQUgwZF93Ym9fWDZqbjNfNklSTG1YTGk4MFdUVUR1VVcwUEVCVDdRU0M1elhSRC1ZMDhvU1FrZGM2TnMxXzdyV2xVTWlRanNaVUlGUVlybThLdDhBLUNIZUw4RjAyZEl4WUFQRXprbWRMSjhyMzB5bjJMZlpkd3lMSVV0c0FyaUV3enotV2hYeVFuYndhZlVrZncyRHljSnA1eG5Bellrckl5d3BXcFV3ZmFMeWs3UnRUdVk0bjh6Q05vem1DZ05HUi1Ed0p3QXR2Q0Q5MjBnNGM0VUtQa2xyVHQxVW1KZ0tkVGo2aUU4Q1ZmM2NPZ1JIVjZ3SHU0dDAtQ2VTWGdRUHg5eGQzcHV1b1E0X0ZXTTZn?oc=5"
+          },
+          {
+            "title": "Tamil Nadu, Maharashtra, Karnataka account for 46% of 10,382 vacant PG medical seats - The Times of India",
+            "source": "The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRnJVbFNoZTJBa2VtMFJiMTJOSHR6WF9Sb1hpRHdQQ2dPRUxxeHU4WXdyb3ppSHRUaXFfY0htQjVEcExrVWVpV01iMm9VNXNrdzFYdXY5UGwxNHdCT2VmclEyNEUxX2xDU1dsOG5sZzFza2RDRTFQb1g3ZVhWaWVteWQ0NW8wMUt3eWVfUDVpT3ZaUTVnTHNtajlCOEVLazdod2lmTzhraEYtRmlRTm9EZGNwVnlEdHJCX1Q5T2E5TlYzSXMzX3pkamJidVpydE13YXI0VWpQYzNiRW1DcVRDU01n0gHnAUFVX3lxTFB2T1pCcU1Od1lCemJWNlFkSDVON21OcVo0cVphNU1oUFJyRy1YZUVGanlYazBzUi1RZkhyVTYxYjJEejRvRWt5d3ZsU0tRRW9ibHZScElCaUlPQXJLMUFOb0xOQ0lOTVBYem9maXYzTFJ5clNsRGZmRkFxNUx5SW9UczZRNVAyQnhRR1B5QVFybHYxWkVGTkpybWFFd1R1cGFzYkhZSVFqbjZUVFVPakMyZGNNbjJSTGI1ZnZJSEVpa0I3Nms2aVFIQlU4ek1sU2J4OFpfN3B4QUJFMjNfcjYxRlI3MFVxbw?oc=5"
+          },
+          {
+            "title": "BJP Tamluk MP Abhijit Gangopadhyay Dies at 64; PM Modi, Suvendu Adhikari Pay Tribute - ENewsTime",
+            "source": "ENewsTime",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZW1NdmZ4ZFNaTDI2UmM0djFKZWVGdXNMdkVyUVlsRlFUeGNlcVNJdkY0bnh5dXZnVGctaVVrb19QNWhXN1E0UlpmOFY0eEJvMTF1bG1RSlNTTlY0dTllWkJJTHR6Z1Btdm1iSmFNdkVQQWtTeUhBTE1EYmVWSXc5Y2xVU3hpMlZ6VHZGcFZlYWNFVzVyRFhndjVCT3dxbjRmLVZUWncyUk1vZXc?oc=5"
+          },
+          {
+            "title": "Cancel round 2 NEET PG 2026 counselling allotment: Doctors' body urges MCC - Medical Dialogues",
+            "source": "Medical Dialogues",
+            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUlU3WHg1b3dWT0NOWlRDNDZ6Rld3Y04waWozYkdmRXIzTWRVZGZIa3VSa2dJeHRUV0x1d3E4TzRXTGpMbHZVSlZDTUpzYlAyNnBBUFA2TnRyU01Jb2JkTHBJLS10SGs2VXF4NkxmUXhmVFMyYlBTeW5EbjVUM2Q2YmtHRUZNVUIyUEk0alZiQU4tcnhYUHVQa216akJyaWhiMkNpdlRzTkdTRUxUTlNMYTBtRUs0Ti1BWXVneFZ6S19vUDk4bXdnOVhBa0xaN091dzZkNVdXM2p2OTlXbnfSAd4BQVVfeXFMT1JVN1h4NW93Vk9DTlpUQzQ2ekZXd2NOMGlqM2JHZkVyM01kVWRmSGt1UmtnSXh0VFdMdXdxOE80V0xqTGx2VUpWQ01Kc2JQMjZwQVBQNk50clNNSW9iZExwSS0tdEhrNlVxeDZMZlF4ZlRTMmJQU3luRG41VDNkNmJrR0VGTVVCMlBJNGpWYkFOLXJ4WFB1UGttempCcmloYjJDaXZUc05HU0VMVE5TTGEwbUVLNE4tQVl1Z3hWektfb1A5OG13ZzlYQWtMWjdPdXc2ZDVXVzNqdjk5V253?oc=5"
+          }
+        ]
       },
       "country": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "India's healthcare sector saw significant investments and strategic expansions over the past 24 hours. Intuitive committed nearly $88 million to establish its first manufacturing site in the country, while institutional stakeholders adjusted financial positions in major health enterprises. Concurrently, initiatives bridging engineering with medicine and expanding the allied health workforce are driving broader structural innovation.",
+        "articles": [
+          {
+            "title": "Intuitive outlays $88.2m to establish first manufacturing site in India - Medical Device Network",
+            "source": "Medical Device Network",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUmRCSEY1bzJNQzNmZWYtSnl1RkRiSFUxMGlvZjNNckhaT045cG5JX1BINm9NSDJmTXV6X2l4V2pwdkVOS0NjWFZaVlBHVWYyc3p0UG5yQ0xzNjJmWi1ySnFST1ZLMjF6ZjFwUDdlakRDbWkwWllHTl81VzE2S2ctSnVCUkdQNFJIMGxobFY3cWxiTFRSRGxjVWlnd0dQMHYyWUpxOS1LVEExem1YUi14S093?oc=5"
+          },
+          {
+            "title": "IITs Bridge Medicine and Engineering to Drive Healthcare Innovation in India - The Indian Practitioner",
+            "source": "The Indian Practitioner",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa1NOWDREVzQ1VnRSYnpYaXVkTGRRY0Vfb3FRdnhrOThQMUc4bHRQTE04QWNvRmFwcjZFRjZlNmtMdldneThQNlk0Y1NTNmlpS1BnZVo3bmpCZFFHVjRXVGhGSEFtX0FlUjhlRXZkQzh0bTE5Z0lkQ1Fjemx3UTVhNTJKM2ZEdGdXR05ZV1F5ZFRMdXc1Y0NQbkVhbTdOZUFDVUhHbEx4cUhjejVWTTNMMA?oc=5"
+          },
+          {
+            "title": "Why India must care for its family caregivers - India Development Review",
+            "source": "India Development Review",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbkt3NXVFM2xpcHA5SjB1ckZBTjFEUmRXQTdSa1pDbGJBcFdreGpqc2cxazdQNUU0VjNEMXNpNV9HWS03MXR0ajZWdERlb3cwbHhENjNnZlo4LU8ydzRRellLZ2R5ZEwxUXFGX1J2ajZDYl9yY0pTQUk0VGR2YlBxNEpxdVhRMjV5elRn?oc=5"
+          },
+          {
+            "title": "India expands medical, nursing and allied health workforce to boost equitable access to specialised care - DD News",
+            "source": "DD News",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR2E3czZLWjNGSzhYczhQYTd0NXBDWGxhblQzemdCY09VZWNXakxMTVZVWTBwbFRhWHo3cnQxT3VCVklvaURlNDd6SEpJRHhTUm9lLTZnSTFiSk13MEJJTXVlX21ReEo5bmdmRzM2VV9HLWY4ZVhfcm1lYi05NElKZUJNd2tqX1hJbXo5TXZHN0VOYnVfbEppMlNlVm5RMl9yamlkR2lGd0tFTXlxcV9PZ0gxYk9PUmExWG1kME1HQUVHNHFHYU5KVA?oc=5"
+          },
+          {
+            "title": "English Releases - pib.gov.in",
+            "source": "pib.gov.in",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoR0o1ZmJZTzFvM3RfWk1ySjF0TC1rakxVUlN1M1EzYkZJb2F4UW1PSERjeUJKNEdzYUJ2eDlWcUhwaFdGS29STVB3VTZ0X2tULXVBRHF5dmhrR3NPSlY0cTU5WTAtWG1PTjlwQUczWmc?oc=5"
+          },
+          {
+            "title": "Sanofi Consumer Healthcare India: Nippon Fund Reports 5.0458% Stake - Multibagg AI",
+            "source": "Multibagg AI",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb05zT0tjdzA1NU53TWlMcDkzTGlhbjRQaHVBWXFtQjFzTzFjWW40bHItMzBSN2lwVVg2bUtCWVhPUVBIS3o4d3ZXQ0x5Rmc2TlBQbG9FZC1hc1ZLWDZTaFdmblY0cGVtR01JQUVWVzc4V2dycjhYZUQyNEhyM3MxS3RXaUpOd3JVX1gyVmxnZ1lEa2gtRlVLV0l0XzE0R3ZHckpIMjZB?oc=5"
+          },
+          {
+            "title": "“Open, interoperable AV solutions will help partners win healthcare projects,” says Solitaire’s CEO Ramya Chatterjee - CRN Asia",
+            "source": "CRN Asia",
+            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQXzByVFAwYTh4WUNRYTM2eXhDRHl0Y2tBTEoxRU15SHBWNU13ZldzN2tsWEQ0NnRkMVRIUUVnZXJoSndKZzMzRkl5OU0zVEQxcmdtbXZFVmJpQ3Vwb1JIaXZPb1Z6ci1CWjhJZkxJX19HRG9RNFVIT0JMN2hWTjNITUlkTEdnOGsyYWFwVkxWRzlGdFVYSDFqaXBNZklwUmJBOGtyc0ZRTnpraHhkVWpLQmNpMGl4V3p1SEt4amxRRjRibnBxVkwtVlFtVXRvaC1vVWZhc3hXRjJ5MkptQ053Sm44R29LZVU?oc=5"
+          },
+          {
+            "title": "Nippon India Mutual Fund raises Sanofi Consumer Healthcare stake to 7.21% - scanx.trade",
+            "source": "scanx.trade",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQm1jeTdmVmRJbGNYN192SEUxUUFfWlFQbVNMdnFkWEF2MHAzRUxzWHpqM2ZfRDliTGRvWThoNWh6Tzk5ZEZ1M3RwS096cHZJWTM3MmFxZC1ybjRqWWlhMkRSMGZJemk3SmE3cWtIUzBpbU9kUlAzNlFibXJreVNpbk90Z0J0ZmNXbWlucFJpVDlyTEtfM3pNZkJrRzBKc18xUzU3ZEZVMEFhU1B0V05FSFhxWV83MFk5Y0ZWQVZneVY2UXJ6?oc=5"
+          }
+        ]
       },
       "world": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Global healthcare developments over the past day center on structural reforms, digital infrastructure, and systemic workforce pressures. Mexico announced plans to introduce universal health coverage through an integrated public system, while regional networks in the United States grapple with primary care shortages and chronic disease burdens in rural areas. Additionally, organizations are increasingly addressing technology integration, cost transparency, and cybersecurity vulnerabilities following recent ransomware insights.",
+        "articles": [
+          {
+            "title": "Mexico to introduce universal health coverage through integrated public healthcare system - Lockton",
+            "source": "Lockton",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTDJzZmE0bzQ3N3R1aE5hT3hZaGwxRzBDX09Nc2t1aUhTNTNNLUVUeXRPcW9rZ3Z4X284bmp0LVpISW1LVllycHBPNjhzZDlVc2w4QllDdVppQm5VTjFwclhtNDlDR2pHRm0wSy1SYk1DX0xTaHQtNThCVWMwSG82VklZWEFPUUl6NVB4VEttN05jRktqT2wxUHlxOFRDcElMdkFnSjFnLTVnVEdtUnJ2ZXdRd1dOSEhzdm4zYS01YThuSGtGdXJRQzg4Qmd0QjREUlE?oc=5"
+          },
+          {
+            "title": "VillageMD to sell last of healthcare operations - Healthcare Finance News",
+            "source": "Healthcare Finance News",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYzRXcV9aUmRfa1EwSGE5dHd3OGFUTjItNk16UlVQSWE0eFBKZFpnU0RJRVUzbEx5NTZCWXZJQTlsWExjMlRLeGxOQUtucEppMkZTYlNnXzN3QmdTT0lsbUtPNzFKaVBPanJFZFdlTENILTh4LXNkMUhONkNuRFVQR2RFYTJ6aWlvSGxKXw?oc=5"
+          },
+          {
+            "title": "Mass. healthcare system is facing a shortage of primary care providers - WGBH",
+            "source": "WGBH",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEN0QVhFZ0ZUNXRiWGJKMUFtSFZiVXBxaTdXeWI3YlNCVnBWbkpwcHEyb19EOXhtTEtMVXlqQzhzVnFzekhXbUdYMzZzaHpRQ2lDTjRmMTJjNmNQZ2dYcndxUDJaa2I2SExPdDZWcFd1ZXFLXzhmcXNpQ0V5TTI2LVQtbXBjNHhJMDFpdFZmSkRkZktSZ3VoQkNERExGamNVMXBlZDdLMXU3YmtxbVlUeHp3?oc=5"
+          },
+          {
+            "title": "Healthcare Technology Needs Trained Staff to Deliver Better Care | Opinion - Newsweek",
+            "source": "Newsweek",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTVBqc2JBUktqU25RUENCdUNoQ1N3ci1OUGdzd3N3RFAyZ2s2SzVHMml2UXFCSW1YRHRwUGx1VWwxMWR4ZnpjakZFTVhiNktQZWZqYTZ2RTQyTlc4bTJzV3VKVUlqM0xCaWxkbXRVYlBQTjBwWVl1T05oYjZmbm5uZTZNUW1nRHZiMHZfbnROT3dfbHk0SGZ0MUZFaVRrWjQ?oc=5"
+          },
+          {
+            "title": "With AI getting smarter, healthcare networks need to get more useful - Healthcare IT News",
+            "source": "Healthcare IT News",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTk1JUnlia1lLSms4YUpNNlFQVXFKWnYweFI2d2puMkl0WTlUR0FKVW5oMzJOM1pfN3RRMFpJZkM0VElrNnlKcG14YWxqelNlREkwa20wWVFLSnRsdmVheEkxVkY1YzJVeEJCckxYQlFvSHpCeVdTZU5TdlBYYzFmMVJQVS1ENjFNYlhaODJUYm1KNHIwUDlZSXFwTjMxQQ?oc=5"
+          },
+          {
+            "title": "Colorado Starts an Effort to Provide Health Care Cost Transparency - The New York Times",
+            "source": "The New York Times",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWtwaVhuMWtfODFQdThYMzFpVWlxbWtQcGxwSFY1UFlLb3hsX1B1TXBobWFxQk9YcmI3cVRDWEFYa3NlTk4zdk15bHlTTGx5WTE2R083bW9ISmowd1FpZ2R3OTUxbWt1dVh2YnZCRFplcHJ2dmxEaEhUd0F6VkZIM1U0YTV3UDR1aU56ZzB3?oc=5"
+          },
+          {
+            "title": "Exposed Rhysida Server Provides Detailed Insights into Healthcare Ransomware Attacks - The HIPAA Journal",
+            "source": "The HIPAA Journal",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVA2dHcwdTY0NTgwMjVBMVEwYnhKRFZwLU1mYW5xemRlUHBjZUFGM21vZ2hNZkJobUNIYVB1OWc2UzlUNVBET25VVEQyRU9YcnpJejFNSzdnU2xhaEJyQ2J3VjY5QnBPNWVILUZ1aWlROVM2dHR6V0h6UlVJdHNBU2E3ai0xcVl0ZlRlTkJMcHJPMHZEa2c?oc=5"
+          },
+          {
+            "title": "Rural communities face heavier chronic disease burden, increasing pressure on PCPs: athenaInstitute - Fierce Healthcare",
+            "source": "Fierce Healthcare",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSjlXeHo5cml0V2JPLUVEWXdrOHJ0T0JZYU4tZlQyOUNQemc3Y3NhSDc2eld6YURZd2Nacjk3X2tWcG5fclc3Slowblp3djFfV0xwS1JuNlhRSlkxOGdQajBiWjd6SUJUeklyNUlHTWROYVBSX2lsM2tCTlJndUEzNFItMktpMlUwaF9leHJlM0s1LWRaeFlCSVprZjNlSmZKanN0SnRfeC0zWUZFXzZBX2x1S3dlWVZUcTFZYkNR?oc=5"
+          }
+        ]
       }
     },
     "Technology": {
       "city": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Recent developments in Kolkata highlight advancements in localized technology and transport sectors, alongside preparations for major upcoming industry events. Notably, electric vehicle maker Motovolt launched its URBN X model featuring a removable LFP battery at an introductory price. Additionally, industrial announcements included Fujifilm introducing new production printing innovations in the city. Broader discussions also centered around upcoming events like India Energy Week 2027.",
+        "articles": [
+          {
+            "title": "Motovolt Launches URBN X at Rs. 57,999 Introductory Price With Removable LFP Battery and VESC Tech - Telugu Times",
+            "source": "Telugu Times",
+            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdjgxZnlHU0N5VG10UHJ2SWkyLUZVdWZtYXVUa0NWYVBxTWlwRWg4U1I3ckE5a0V3SjNsdG9TSG9RQnFNY3NrT2FFcEdpY1duMkRjdDNISUdOeFlkLVh1YmNaOGRFNGJNYjRwX0ppeHAxUlZjbWxCSEZvTWRqUDE5TDdwSEdGd0dnaEhhejgxMHVNUFlJNmpyZFBmTW1KekV3ZUVfY3JBSnMwU0lZS3R5RFd1dFRlZk42dkQ2TXh0Ri1VMW9oY20yODloaEhXTm42UXZkNEJhQlZiNEtheWc?oc=5"
+          },
+          {
+            "title": "India Energy Week 2027 Set To Attract 75,000+ Energy Professionals & 700+ Exhibitors To Kolkata - Everything Experiential",
+            "source": "Everything Experiential",
+            "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUJ4UDJEYXVNTmVTSkg5bHhaRUNuc01HbXdMVmxaaVA2RTRLU0FtVGpQWmxuYzdUT19wN3ptTy0yYVpYQXVNY1dCMGE1dVM1Uk9zMWZoUVNCb1VXdVBxYmhUT1hVTVNkeUd4LWNqNll4Z3FFWnZzR0VKdWJOZVNtMnh3LThsbEtwcFVuTGNBUi01Ym10bUphRGZibmhPTEktWXZhRlNnVXpINmdpYjNvUmd6TEJVWTBwMEtNNDdtQVhwX2pRczNBZ1llNHQ2a2N0Yk82QUZFRGE?oc=5"
+          },
+          {
+            "title": "Semiconductor and AI Revolution - www.pib.gov.in",
+            "source": "www.pib.gov.in",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03SS1wZUdJOUt4dlpfa0pSWGJ4a0RSUEstVmRiRmYwYUYtSV9qWFNnZFZhR1ZwN0dqcEw5NEFnb1lxclBGOFI3V1dQMmxKZURwOWw0dk85TWlWWnRFdW91YW90Ujhudm4zSkdramxiVDd0akJfSV80?oc=5"
+          },
+          {
+            "title": "Avengers: Doomsday In Infinity Vision: What It Means And Where To Watch It In Delhi, Mumbai, Bengaluru And More - Esquire India",
+            "source": "Esquire India",
+            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONVQxMVoxSkswTE4zN0RkZGxmRzJ0ckZzcUZoeDUyajZrMFJfZ1JUd1dNeVBVUlVHOVc4RXNEamhXX19Jb1lhQTZsSFByUExWTVFwTERzN0Y5OHJ1TEZnVm5xMzlHanpBU0xCaEh3NWg1QWlmcVNjaExEWjRIQmY2bjBYTlpMcklsWlpUQldTQm5VeDN6TkhWVlBuZW1VTjRrdFZ1NWhlSXdMVmswRzNPUV9MTXFyekUtVGZuWWExMDVuOWg5a3Y0MTBSdFhkYzQ0V1NvT2hTUk5MNDZEUW1wMm9jSGV3dzdRLUUycXNZb3ExN1EzY1NjZVlDVdIBiAJBVV95cUxNSG03eUpkMll1WVg5UV8zVnUxV1I4eEJSUE9oWHNZOGhlTGJsUGRZT3lJeWhfU1FLNmFVRngxSy1vdDFvRUU1bnVOdTN1RUpselM0ZkN0Ymlvd0stUDg4eVF5dml6eER6ODdwV0tKSUJkczZad3kwNkFGeGRwaTIwQlJrVnQxUHVSZlk3UHl0QjJRejJRaUNuT1o2bjI0Vlh4a1ppd28waWtDRlJmbThvQmhobzd5eU9IcHNjSTk4Skp6TzdGcGstVlhCOWI2R3drZTYzM1Nsbk5qalZUUjF2ZnhETFFEZTJfTWt4OUMyLW1TYWM0TjlZN2M1dlFpV1drb2x0aF9kc04?oc=5"
+          },
+          {
+            "title": "FUJIFILM India Brings Breakthrough Production Printing Innovations to Eastern Print and Pack Kolkata - Odisha Diary",
+            "source": "Odisha Diary",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHhZQXU2d2llQVhjcmZmS1pfNTZsUi11S2YyUzVlWGhrZE5xeV80LTdMR3FTVkVjcEhQcnFpQ2JBQ29IWTZ2QmhCTWZVdnpfOVl1ekljeVpnWWFtTU1rWHlNdnlsS1Z6dGdBX1FHRFl2VU14UXZPZm93YnNJaUJMQzVCOTUtZzBFSnI4ZDVzOVp2TnhuenhFZU9uMkQ2ek94N0ZkWlB3ajJsNnJ3NXVwMjBGQ3dHSG96ZXIyaEtxV0tGRHprblE?oc=5"
+          },
+          {
+            "title": "Pre-Covid smart system returns, set to cut flight departure delays - The Times of India",
+            "source": "The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNXJzZnpyalNXMTliVHJ2Q0d4V0dBdGtDSEVRSExkV2pCcXM1b3lzOXVWb3piclFNZGJtYnMtbFZfRDlieEVkdHU5QTRFc2dUZFAzMXZWN3ptRGxUcDVnQURQT3FUYUdmUklfVmY4NG11S0RlZmZvS2RsRWtZUk83YURFYWhqYWFwanlzcWgwYWR6SW1BSE1VRHliaXhDdXpIdmpYMnZ4SERGUmEwUmxRWFdNQzBhNVJBdDREbUd3MUloV0JfdWRPcmxuZWdLU2swanphc2lwUWlXNkhY0gHcAUFVX3lxTE81cnNmenJqU1cxOWJUcnZDR3hXR0F0a0NIRVFITGRXakJxczVveXM5dVZvemJyUU1kYm1icy1sVl9EOWJ4RWR0dTlBNEVzZ1RkUDMxdlY3em1EbFRwNWdBRFBPcVRhR2ZSSV9WZjg0bXVLRGVmZm9LZGxFa1lSTzdhREVhaGphYXBqeXNxaDBhZHpJbUFITVVEeWJpeEN1ekh2algydnhIREZSYTBSbFFYV01DMGE1UkF0NERtR3cxSWhXQl91ZE9ybG5lZ0tTazBqemFzaXBRaVc2SFg?oc=5"
+          },
+          {
+            "title": "7th Global Fintech Fest 2026 - www.pib.gov.in",
+            "source": "www.pib.gov.in",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94eThFdHJQVUdLWGRGUEtvajlnb0lCR0U0cnNwRkV4Qzk1RlF6NXQwVDg0YjZvVG1id0xHanE0d01oUVA2SXB5N09ycDU2SlY2N1QzREtURDhaeV9BRXFINkE0Z1B6LUFzUDhadDNHRHg4al8zREVN?oc=5"
+          },
+          {
+            "title": "PM Modi set important tone for India-ASEAN technology cooperation during Manila visit: Philippines envoy Ignacio - Big News Network.com",
+            "source": "Big News Network.com",
+            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTU1jZTJVRnFPSnZkWkp4OWRpODFiZWM1ZFFXaS1HRUpnRXp1NUFzRnVURURkaTBTNWtGVWxCLVUwWU50SXprYzVPaHJMeUxJSzVEWUNzTDFIT2x1OHBsYWlzblowaHE2ZjJmVXNVU3Q4YkhWQWRvLUl5QWtaU04yckJnb2QyX3FFRklkOVhwT0YtVnRNQlBSZUpJd0ZmY0dHdjBwY3B2VGZ3YmN2eWN3SnNuYW1hdnpMRkxpOG9SRVNKMjFRaHJXX1Jzei1wVEtVa1YxclpTODJ6QjRTa1ItQWptRnZFOHpvOTQ0am9R?oc=5"
+          }
+        ]
       },
       "state": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "West Bengal's technological landscape over the past day featured agricultural innovation and grassroots empowerment initiatives. Reports highlighted how the state is increasingly utilizing drones to revolutionize farming practices. Furthermore, academic institutions like IIT Kharagpur advanced social technology efforts through projects aimed at grassroots women's leadership.",
+        "articles": [
+          {
+            "title": "How West Bengal Is Revolutionising Farming With Drones - Rediff.com",
+            "source": "Rediff.com",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcThKYmdDc2JXc0ZCZW81TEc0SWxVYnJoWl9WTzZHajJ1RXBHN25JeTdQVFhXeUNBZU9hV1lJcGhTdWlZMHI3UnRvckhBSFQtQTkxSlBxZ3lBdTZoTnp3ZXo5cUI3REtFR1BCNkkyNVFaLUNMamlibDVDX2c0OXpka0N5RkVwbFdXV3hnZjdkTXpxOWVzbVA3RlduUzlrM0RwMHlmZ2JzWUnSAasBQVVfeXFMTml5NDVndWhEWUtTSU5OSXR4VzA2dDg1dXU5RFlxV1ZHMUtVMWJvajU1bXdaY19wMnQzNlFpU01Ia0lVc1JNbU5zaHdjQzR0WVY2M3FmeXRJOWktWXV2SUU3bHRRWVNXcUN2SXJVd3REaUN6RUQ5THR2SXI4QlhYZ1B6bG9ObmdRMU5UOXBsVkc0bGZESG45QW9VbjJnTy13LVVSREVqMnpGbzk4?oc=5"
+          },
+          {
+            "title": "Geopolitics and Business: Building Resilience in an Era of Global Fragmentation - orfonline.org",
+            "source": "orfonline.org",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmdIcDZYcHlBS2FHVWdyM0dSZE94TGFjUnZ1c04xRExDQm42MHRuMVAzRHBLc2dMVHB2ejB4VVIwWUtINWw3S01BUnNmZDFZaG5qcXNLNUhfRlhNT0lyWHhkVmUzMUFuY19DWElsM1RBVm53eVR4NTFZbldxSEM2dkJydjc3dUpLX0Ywd1h1R01lcGEyT3RkbUFaMFJBeGRadm9NZFlPNVMzTlpIV0pR?oc=5"
+          },
+          {
+            "title": "IIT Kharagpur’s ‘Project Matangini’ envisions Empowering 1 million Women through Grassroots Leadership - www.pib.gov.in",
+            "source": "www.pib.gov.in",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XV2t5UW9ZWmxGZVh2RW1CUGR5cjI0QnBfdklsM3FENDFTd0swQkxHbDY5UmFBNjhKekh5UTZSdlE0RVpDZ1FiNURTOERtQU9STHk5aVpsMkR0eDVaTGQ2OVQxMHNOVURW?oc=5"
+          },
+          {
+            "title": "Match terrain with technology - Telegraph India",
+            "source": "Telegraph India",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX1lGenNqSlNlMHVCZmtPMVRrcV9ZanlWWFBJOEpOZXcyV0ZXWEFUTXZ3MTZyVFdNakIyVU5xLWpEN2V0QzFMekpiMUNVM3ZQbzdfS2Z6djhxRDFsZ25UOXpPRnZPQTY2T2ItZk56YlpmUy04NTdWVVZRN2JTajBGQ1d1bzZyUFdHdjZURjFXZEVjWUNqODJLQzVmUGRiR2hKeS00U25UVlo5YVdici1FeHhUc0cxaW1udGlCamx2T1dCNGZTQjJVMmRn0gHKAUFVX3lxTE9fWUZ6c2pKU2UwdUJma08xVGtxX1lqeVZYUEk4Sk5ldzJXRldYQVRNdncxNnJUV01qQjJVTnEtakQ3ZXRDMUx6SmIxQ1UzdlBvN19LZnp2OHFEMWxnblQ5ek9Gdk9BNjZPYi1mTnpiWmZTLTg1N1ZVVlE3YlNqMEZDV3VvNnJQV0d2NlRGMVdkRWNZQ2o4MktDNWZQZGJHaEp5LTRTblRWWjlhV2JyLUV4eFRzRzFpbW50aUJqbHZPV0I0ZlNCMlUyZGc?oc=5"
+          },
+          {
+            "title": "Best IIITs for ECE at 90 to 95 Percentile in JEE Main 2027: Institute-Wise Opening and Closing Ranks - Shiksha.com",
+            "source": "Shiksha.com",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS0V4UnhRRTBVQU96VkhNRGtwMmVVMTRVTEl6LVN6TXpPV1VyUkQySlVrbUFuZXFPOTNSSmtEMU5zbnhKVDZqaUdZN04yNGs2TmF6N0pQNk1HcWVzeUdtSjZYd0JmVzRlM3BEZU15YmxZRXB2Ml9OV0dwWmJkNG5TWm1VYWFQZmZGNG96NmRKdDJKR1FhcEdFUEg2MzdhaTk4NWNkUEcxX1BPTHQycEpvcWp3QnJtS2Jz?oc=5"
+          },
+          {
+            "title": "CMFRI Secures Patent for Offshore Seaweed-Farming Technology - GK Today",
+            "source": "GK Today",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNldWTWlpZWhPek50TmQxaUhqal9IZFRCcnBfWGF0eG1DOUE3MDhqQ2MtbXdnaElLS2JVV3VMZk5HVkJSQTVIVWFFNmgxY0pFeG42aF83TTlkS3Q1MEY3MkU5NHRUZVFjRER3WW0xamYwS3FvMzNrVjBERXVTeXdQQXVIc0psTGxhYmhSQw?oc=5"
+          },
+          {
+            "title": "NIRF Ranking 2026 for Engineering Colleges in India - Release Date, Top Colleges - Careers360",
+            "source": "Careers360",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSndram1XMWE4TW4xOUM5ZEFkeE9lbEZIelVGZnVMY014cTVMR1NPUl9zc0pxcW84SXAwQjJKWkxDeDZ5ZkpBT1ZvVFl5UWtTb3poaXJQNUdjN3N5Z3ozeUREc1VfSTBNejB2ajFEZ3lnQ2kyMFpwaVhuTFdTbXdYUkF0YTdLY0J2?oc=5"
+          },
+          {
+            "title": "PM Modi set important tone for India-ASEAN technology cooperation during Manila visit: Philippines envoy Ignacio - Big News Network.com",
+            "source": "Big News Network.com",
+            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTU1jZTJVRnFPSnZkWkp4OWRpODFiZWM1ZFFXaS1HRUpnRXp1NUFzRnVURURkaTBTNWtGVWxCLVUwWU50SXprYzVPaHJMeUxJSzVEWUNzTDFIT2x1OHBsYWlzblowaHE2ZjJmVXNVU3Q4YkhWQWRvLUl5QWtaU04yckJnb2QyX3FFRklkOVhwT0YtVnRNQlBSZUpJd0ZmY0dHdjBwY3B2VGZ3YmN2eWN3SnNuYW1hdnpMRkxpOG9SRVNKMjFRaHJXX1Jzei1wVEtVa1YxclpTODJ6QjRTa1ItQWptRnZFOHpvOTQ0am9R?oc=5"
+          }
+        ]
       },
       "country": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "India's national technology sector saw significant activity spanning aerospace, artificial intelligence, and global labor shifts. Bloomberg reported that India is preparing for a new workhorse rocket launch following previous failures. In the private sector, Nokia secured a deal to boost Neysa's AI infrastructure, while tightening US visa curbs prompted tech firms to shift more work toward domestic operations.",
+        "articles": [
+          {
+            "title": "INFRAME Expo 2027: India’s International Exhibition for Architectural Glass, Glass Processing, Doors & Windows - glassonweb.com",
+            "source": "glassonweb.com",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcGhxZVJaaXJYaEsySzZubzYxSzlwVzJuaFpRV1A4bDhOVDR4T3VYR1h4Vms3SGdCU2h5MHdMNkFWUE1GallIdlVmcGZOUkZIM2pmaE5MbTZzb2ZNc2U5VDZqUGNlMzh1RGh4STRzM3FPVW5WZ0Q3UDloeFRMMF9IRXYwMDVQQzdiOWI0YkdyQm55RTNLN0ttVmVBbjhPYjNqb1RFQ3lPSjVSUlJjSzNibDFpbVpjRTZXeXlEaTJvVzRsdw?oc=5"
+          },
+          {
+            "title": "India Preparing for Workhorse Rocket Launch After Two Fails - Bloomberg.com",
+            "source": "Bloomberg.com",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSzRyYlNXeW9kZk9uQXA5a215MjZPZXhIZElJU3lVWjJuaVU2RVNucUFmNEtCdmdwOGpSQ3hDMTNlcGhCYnltRl9GLVl5azJQeTZRZmlObDBEZThsVkZQX00ybUF2WGpfdkxRakxCVFVRNkFzMWFMNHZManZKeWZLWlZoS2NzYnh2LVl2YTVXb01zN3hBNkpWWDBwdHkzTmxhMXRUSTdHTkVuTUl2MV83YkVYMDNUUQ?oc=5"
+          },
+          {
+            "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions - TechCrunch",
+            "source": "TechCrunch",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNldoQWR3ZUc1X185amtkYlBLYkJ1c2tFTFRJd1cwMGxGUjVCVEVDN2ttenZXdnFkeEphOEdGZEZqRmZXWjljYjFZNGsxcmxScVpYUFlQVkZ4R2dRWEc1R2x3ZXNGZzJYMkVrOXBuOVVXVXk4ZG1kaHQ0OG1hWXdieWI2VGRKSE11RGFLSnp0V1Mwa0NhU1RrYVZjR2RpZ1R3VjRQOWlHMA?oc=5"
+          },
+          {
+            "title": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin - The Times of India",
+            "source": "The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQVlZwTmVDejRKdkI5VzI3VGtaUVVvR096NnhZUTVId1lESkk3TlVaMkg5Qlc1YXNxWUgwaFFQSVlNclM0SjdFYVpkOUxhMTZ1ZGRkWVBNbkJDQm1OcGQtbmhBV3NuQ1ZTN1AzWGhlYTdkMVhTbGxVdnRzSWZkN2dNSWotWjJtTWpWRjNGZHpVR0I0Mm82SEZsdTZub1NrXzBkTTdiR0xjX0xuMjJUVUdxbVM2c2NNRVdtbE50ajZOcnNOdFIzYjhFdy15aXNBMHlxeG0xWnFrLWlwWnN4RlpWanZud0VkcWkxTElBNzdEN3g5Njl0R3VIV1RmY3dxZWMxbXdrX3NDLVppNmpGX1BFRFNSTXZnVjRVeUpvWTVNVnBkTDlTN1ZzM2d0RkFrQUdPZDU1OTREUjFfaFJQRkwyd1ozNGl0TENfTFJNREtad0hRQ2NXd2plOHF3U1JjcWJxSTU2OHBLZ2gwVHNENmZPRWM0akdNQUxmMHhfcXVSLUtsREc1ekFnQXNFckxRQdIBkwNBVV95cUxQY3lib1FzOXJKV0pzTkl2S2JRaUQ1SFZqSnBPS01YeHNSWWVCTVg4SExKbktFTUQ3OE9pWnJGUnpYSTVmNGpEQW42QWJPeGFQT2NXU29yRUdvZE50SHZ3MXlYcGh6b25BcXFTNDF2VHdYMi1EbnRZeXlJcVNwcVVENUQzZ0ZhRkZ3UWRPMWdmV241cnBwaGlXak9iRnhMUlN2MUI1QlBHTHIwb0lQbVhWTmxVZjdRUVptTms1ZjVuWWVLaHJrMzdrN29zbVhiUzBrQWVxa0FIMmtrb3RiNnpXd1VLXzNCdHdMRDk3elo4X3dPWERmWG1iNFJ6bnRyMkRTZ1pGYWFrSVRHdFRVQTlmVXhPZ0hvc0E0R3dDMGM3TC10VkxfdUduVG9kUGF2UjlkNGlmUTVydE1NamVEWGhCbWtBZ1VYQm5UMDVUR2hRWWp5OUxiZXBwcUlpeHZ2YWlJY1lqVmtaei1QZVdGRzV2TzhhV0xkTlUzQ2ZDa1FMaklEUE8xSXNhWXdfZHZJTzdJeUlr?oc=5"
+          },
+          {
+            "title": "Hensoldt's Bengaluru Centre To Boost India's Role In Global Defence Tech - NDTV",
+            "source": "NDTV",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeUp5NjBhM2N6MFhwNHRfcV9rSm9pOWhldTNHRkpuZ1F0QW5oRU1uOXdvQzlDTjVZZTlIV1B1Yk9jRXlaS0YxWktERW9JRi1reFpPOF9xelZYb19aYnBtUnhMQS1VWDAzV04tMDNzWHFZQXpBdHBaaTFPYVFlTkFxbnVEeWlXR3NhSEN6TGlKWksyNFR6djQwcDhRSlIwQ25nek9YdXJabnNQU3NzTzVVSNIBuAFBVV95cUxQeHNudmtZV3RTLVItYXdudWM0VWtGcHNFdEFHaThmRzZkUG1KR0xNbEFFOVNFM0p5ZXBwT1lLcm81dUFlcG4wejJMR1lKSktQMzBHem9aZnRzc1Jpb2hNbkczT09Zc2p3WHVLOFh2VHFCTmJkc3AzR1FoNUQyZ2FrcFQzREs2SGJpV2Z6Rm1aTUhLNVMwRTJrWkZPOEUzVmJraHNMSzJkVFA4X1dvZUR1R3hiSVdBMXdV?oc=5"
+          },
+          {
+            "title": "Nokia Secures Deal To Boost Neysa's AI Infrastructure In India - Rediff.com",
+            "source": "Rediff.com",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDdYdjZ0bGFZM1dtUkF0ZUFjWUczUzVoQVZsWW0xN0dNbTdoZVljNVBSUDllcDVhMWhHX1pIUEJMT0dOaGgtNG1jaDNVQzQ5dUVOTlJxODZDMkFTR1BKSmE0S0NZQXNWWVpzRE9kQkhwbkUzTGhRb2lXQ05VMUQtdkd2WWtabE0zaUsyQTc1UFFNME5SVjZzU2NwRnh6SmtVTTZGbtIBpwFBVV95cUxOeXc5LV93Q2Rxa3dET1M2T2ZRMTZudWxHcHpHN0RrUm9pREtYRVR0bFl3LS1CVVk0Nm1fdDVVNmVyWmw3bG9kSi1Gd0FwUDRGcnlnN0N6dElaY1hDQm5neTNOanY5TVE4ZHd0LVpPbjd2R29YTkF2NjdNYVFaVGkyUTlRbHB2NU5QVUJkU3VYR2VnSW1ybHJzQ0VLX1ZUeE5DMmN2UmFIdw?oc=5"
+          },
+          {
+            "title": "KPMG 2026 India CEO Outlook - kpmg.com",
+            "source": "kpmg.com",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NOVZ4b1BTblo2WWp1YmtzaDlYY19mamZXUlpVWjNLUlV1M1BjaVkzUGxHZmNJNi1xMkY3ZHA4djBsNzFraEN3cm83NldqRlRfdHVYVGxXR1FHQmJ5bmFpRjY3UW5Vc2QtM2xiMXRMUDduLWlSejJrc0REX0c?oc=5"
+          },
+          {
+            "title": "India's cyber budgets rise but AI security gaps persist: PwC - DQ",
+            "source": "DQ",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVZEVnZ2ZFl3UjQ3ZHVJUE5ORjlyaVpHUkhQZXFzNzFlUmcySDd4QldQSWRpRWRSWUIwQ1JoTG16U19pZUd5cHdURWFSU3RKeS10ZTRBZlVfNVpIdnB4UHg3ck53VlB2dllFMnQxRi0xOG9oR0Y0RC16Y0p0SnBoV0xLamtxQWFHbldKeV9UTVFhUnM3M284b1Z1NlZmOGp2SDVYRjMtMUHSAagBQVVfeXFMTllWRFZ2dmRZd1I0N2R1SVBOTkY5cmlaR1JIUGVxczcxZVJnMkg3eEJXUElkaUVkUllCMENSaExtelNfaWVHeXB3VEVhUlN0SnktdGU0QWZVXzVaSHZweFB4N3JOd1ZQdnZZRTJ0MUYtMThvaEdGNEQtemNKdEpwaFdMS2prcUFhR25XSnlfVE1RYVJzNzNvOG9WdTZWZjhqdkg1WEYzLTFB?oc=5"
+          }
+        ]
       },
       "world": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Global technology news focused primarily on artificial intelligence integration, corporate acquisitions, and healthcare sector advancements. Organizations are increasingly addressing AI readiness, compliance, and the organizational challenges of adopting new tools before infrastructure is fully prepared. Meanwhile, sector-specific applications included Cleveland Clinic integrating advanced technology into its new neurological institute.",
+        "articles": [
+          {
+            "title": "Tracking Technology Compliance - FTI Consulting",
+            "source": "FTI Consulting",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRDMtV0FHdl85SE5CdnZBT0QteUhDV3kwOW5DTXo2WE1Odm5SMlQtRThNN2M0dEVGN25DWGJnbXBTY2NlX0pGSzZMQTZJX3dEeUNKZ0VHOF9EQWVIc1Jta3dNSVVzcFVFWDRYS1JLNWJBLXBYbVJvQVBaZ0JVQXotWHVUa20?oc=5"
+          },
+          {
+            "title": "When Technology Arrives Before the Organization Is Ready - Demand Planning, S&OP",
+            "source": "Demand Planning, S&OP",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObG5rMnNlaW1qLUVlMThxRlpTZjVLX180T3RQN1NmTExpSEdKWU9TN2IzVlA0V3RVRGg2amhtVWlBaTc4T2dHSDZJcFVab2J2R280Tm1ZTkRNQ2hGZlNUNzJHRFQ4S0ZUcHBOc29JVmtMU0wwNDMxaGVnb0Z3Y3NYNHJOQWJNZnBWaEh4MUMyNjJsRTFNVEdYV0NQZjB3c0ZiaVllcUdmRzV5V09rMnA4?oc=5"
+          },
+          {
+            "title": "Bringing Legacy Motor Technology Back Home: Westinghouse’s Acquisition of Homewood Motors Reconnects Decades of Engineering Expertise - American Nuclear Society -- ANS",
+            "source": "American Nuclear Society -- ANS",
+            "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdTFMVlA1Z3ZpeG16Q19YQjVvejl4TXB5aXp2aUdVYk4zNWRMWVNQbjh4d25aM2tzM0RmNXBPUFFuM0pBYk1mcUZmMXdER0QySFo5UzRvMktiRFczZXRKVElQMmpwTFJteERZMHFuOU85Y0ViR0NJajU0emZRMnVDWDNEWlZTX3FCODkzQm82UU1zUVJyc3Zpb2F2VVFSeHhJYnU5TF9BX0NVQUoycHRqUmJlY3dReVhsZEV1Y09oa0ZqNGFOV3FNLTVNR1B5ZVhKRm5rdXV0eXZQdHpMbDFDM1NOUUlCdzNwUEdjdUZOMGZjNEJ6NjFzOXpINDVEbVZn?oc=5"
+          },
+          {
+            "title": "Cleveland Clinic puts technology at the heart of its new Neurological Institute - Healthcare IT News",
+            "source": "Healthcare IT News",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdEtDRXpENEZGLVV2QU5ReHB1TXV6VFJ2ZkFSNF9QYnlhenU4bDdlVnMxZ1dMMmpYTFF5MnhtOHRBdzhYQVBnQWpDdDh6Z3pBU2RHajY1OG91amVacHBzV0kzNk02alVhakxQNDI4dlZWLUdWUUljVmthNnpwVnpNNURMNXY3SG0zcEg0ZV9LZ05RVzhjeGJLSHFFSlVNMEpqSzEtRVI2Xy1tVGs?oc=5"
+          },
+          {
+            "title": "Everpure’s Don Poorman on why AI readiness goes beyond technology - FedScoop",
+            "source": "FedScoop",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWG5HMV9hWkRMYVZkS2Itd2VpYkJkMVFyWkp2c3NCalo3WXhONmhZYXVNbk1Ga2NEYWJlNVlKQ0MtQjlOWXhFaEJjczRmUVVfeXR4dGVDU3JLSE1YWnE1NmdIVjNwdTZVNWllTWNrR1gyOWd5c01WRW5hdU51WmxpeDVydlhReHBsMkJhS0FkZUt2VlRFbE1r?oc=5"
+          },
+          {
+            "title": "Healthcare Technology Needs Trained Staff to Deliver Better Care | Opinion - Newsweek",
+            "source": "Newsweek",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTVBqc2JBUktqU25RUENCdUNoQ1N3ci1OUGdzd3N3RFAyZ2s2SzVHMml2UXFCSW1YRHRwUGx1VWwxMWR4ZnpjakZFTVhiNktQZWZqYTZ2RTQyTlc4bTJzV3VKVUlqM0xCaWxkbXRVYlBQTjBwWVl1T05oYjZmbm5uZTZNUW1nRHZiMHZfbnROT3dfbHk0SGZ0MUZFaVRrWjQ?oc=5"
+          },
+          {
+            "title": "The Next Way to Talk to A.I. Might Be Not Talking at All - The New York Times",
+            "source": "The New York Times",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uVnJ1a1NMWjREUU9Kc016cmU0Q0Jsb01lZjUzWjQ0RkhheTJEa2FETEx5UVJ3RzF3emdPVnRLYmRUekhLUG9WS1dlWFhOTmUtZEtXRDJkRVBKNW5uRHh3WGVXRG9sYW1wTEFfelNOZEVRNmFnTnlGLQ?oc=5"
+          },
+          {
+            "title": "NTT Data Federal Hires JLF Political Consulting on Technology - Legis1",
+            "source": "Legis1",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1udFZzQ0hLVnprRnk2azJSTmlDcVdsTG9LVTRJZm4wXzZBaGUtSDBGSXBYbUtwU2dCRi1MMWRtQzBzLXhRVFVtWmdyUm4xX3BQRXFNeHR5UUpPeXFrRWFBcEdZMlNjc0ZwZFd1Unk1aV9qSnVNUmRuMnhJQQ?oc=5"
+          }
+        ]
       }
     },
     "Technology or Healthcare Conferences/ Summits": {
       "city": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "summary": "No headlines were found for technology or healthcare conferences in Kolkata over the past 24 hours.",
         "articles": []
       },
       "state": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "summary": "No headlines were found for technology or healthcare conferences in West Bengal over the past 24 hours.",
         "articles": []
       },
       "country": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "India's recent conference landscape featured prominent gatherings focused on healthcare advancements and workforce readiness. Events included the 33rd IAPSM Gujarat Conference hosted by Parul University, the Nextech Human Capital India Summit centered on AI-readiness, and a neurology summit hosted by Max Hospital in New Delhi. Additionally, preparations were announced for the 10th Global Technology Summit in New Delhi, alongside discussions on insurance sector growth and international telecommunication milestones.",
+        "articles": [
+          {
+            "title": "Parul University Hosts 33rd IAPSM Gujarat Conference - Voice of Healthcare",
+            "source": "Voice of Healthcare",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUzhkX05SZ0wtelBWMW4yQ1ZYWmd0UHd5dU1EZEJHVUNnY1NOSVZsejJqRExZaGRocmNHdk9BM1VkQ0s5QVpVVk5PUFRSOVR5QmJUS2syeXZDbzJjWGZfWlFRQUEyb3VmYXh6N2licW40M1M4a1BMQXFUdmo5b3BhMWotZnF1UkVJMzZSdkZ0Tjd1b1Y1MVBaemxR?oc=5"
+          },
+          {
+            "title": "Building an AI-Ready Workforce: Nextech Human Capital India Summit - ETHRWorld.com",
+            "source": "ETHRWorld.com",
+            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTVBNMVd5ZGE1QlJjTks1WnNqSnNDSGJSZ25ZUlJQWTgwdzdGUll4bUlLdHJQaFNIdXAtdGoza0lpTWRUQkctQnFucXFXaS1rZy1qeE9mWEtIZjZ6d2ItVW5wVXl2YlZYM2t2VnFtb01Jb1hPaUoyS2dNcHdjT2VXRkRUaUJRWlY2aDlhTnlmRkRNbGgyVndpUFJDdjBIVmN3QkQ2SVkyanBZR2plU0E1TGhLX3dXMW4ta1pqRXp4TUNKTHplUHI3QkRKSmJqd9IBzgFBVV95cUxQTVBNMVd5ZGE1QlJjTks1WnNqSnNDSGJSZ25ZUlJQWTgwdzdGUll4bUlLdHJQaFNIdXAtdGoza0lpTWRUQkctQnFucXFXaS1rZy1qeE9mWEtIZjZ6d2ItVW5wVXl2YlZYM2t2VnFtb01Jb1hPaUoyS2dNcHdjT2VXRkRUaUJRWlY2aDlhTnlmRkRNbGgyVndpUFJDdjBIVmN3QkQ2SVkyanBZR2plU0E1TGhLX3dXMW4ta1pqRXp4TUNKTHplUHI3QkRKSmJqdw?oc=5"
+          },
+          {
+            "title": "What Most People Miss About Technology Dialogue 2026 In Beng - ИФЗ РАН",
+            "source": "ИФЗ РАН",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14VDBDZUR2SVFYNXdneTNuUS04RWNvdHVjeEFCNEI1dXZTeTliX3hLcmVUa0tZcVpERXRUR0hUYVZtSW8xaWNtX1Y3VjZrQWFCQUl0ZzhTS2hGYmpUdy1BVEtINFlRakljandTSzFOYU1PMnM4eXlmeE1xdw?oc=5"
+          },
+          {
+            "title": "ITU PP-26 Concludes in Doha: India Re-elected, Hosts PP-30 - Utkarsh Classes",
+            "source": "Utkarsh Classes",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXppWHNDVGJYNkdqd0J1TUFyVGNaMTZkb09mM3ZGb3RnSVBUQ3pzTlRwMjNwMktUU2diVzRJVUwwbnozNTlWUXRSaWNCSWExS2h2bVdaS0d4b0R3YkhxRTRISHhENW9KaEU3QkxDSC1NM3JnbkMtSkZRVFllbU1Nb0Y3d3J3WEdjYkxUazJjOTZwN1lTb2lBSnFFVHNFUHVXNmRURlNFY0VkSW1UN09DSFdXYzhlX1JwRFQ2NXdDVHBZTWNCT2c5Qg?oc=5"
+          },
+          {
+            "title": "Approach Entertainment & Communications Named Official PR & Digital Partner for India’s Next MasterMind Awards & Summit 2026 - Odisha Diary",
+            "source": "Odisha Diary",
+            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQamk4NlVBaXhyb1NTcFZSS3k4YldPQTVvUGgyTVlHMTlwZzdTam90WGFDZm4zUjJYeUhCRW9wNFZTZVpwV0czeFFwQnZIQkhSbFFPOTJZY2V1UlQ1WENlZWdMYTFYNW5ETUIxWDRoMWNJVXF5TU5naXNBNWVZMUM3OTQzMllPNDBycEZxcnpSWHBld3VndzR6MGpjcmVFYURBbFdkN2hxXzExM3Y4bDl3eXgxUVltX1NXM0VGYXhBUWpJMk1tY2wzWnFQTWpBd0ZlMHN6ZzBad2dhZw?oc=5"
+          },
+          {
+            "title": "New Delhi to host 10th Global Technology Summit from December 2 to 4 - Lokmat Times",
+            "source": "Lokmat Times",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRzVIQ1F5WHJxR1BEWHBONnFfdGxQNXFOYmJya2JvQTJiRWJYalNsak1mWjdWamppMnB6czZMZjctVmpCTlQwa1BVRmtPX0hYenJKWHdyVmN1NzhXNmhaRUc3ODFMNjFfTXlrUW56ZkdVZXowOWlqSmV0WTRHY3M3LXJFOW1MR0tXRkZ5aFExWlludFhUX0xSeTdYMmJBSUd5VWdpUEFPcVdCcWJUdHV2dC1ZRldsaDJNR3RubNIBwgFBVV95cUxPbmdPcmFyczNjSDNFR2tlTi1YMkg1RVJOSFpXWDdiUjBCbXFKOWtZQkhTdDFGOEdKSlVzZm9POXpCYm11Q2xpYWhCQlRWTW9ULUx2QnBIQjRxcHhKTjlfQ1JuSC1qRkhVX2Q1Rld5ME1JU2xGT1NjTkF1YmktYWNmRmZQSGNIUTNSR0c4V2piTURnYjQ0Ul9hdXMzblVfZWxfWHZUMnpHckR6cG5mbmRuazhvNkpDR19pRG9TRC05eFE4QQ?oc=5"
+          },
+          {
+            "title": "Max Hospital, Patparganj, Hosts Neurology Summit 2026, Bringing Together Over 400 Healthcare Professionals - Passionate In Marketing",
+            "source": "Passionate In Marketing",
+            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbmZ5UEdXMFM1VWNwQkxYOFpyRDlpX19wa0Z1X0pobzFXcUswWVdoeW9Da1h1azJoRVRtUHVyWEJoZWItMHE2a3BwbHkxREFtTUh4eU5FVUdFYktRTENXSzdWQ0RBeWVxLWN1Vmkxdk5MLW50bFhBVVE5MzN6ZU0tOXZES25haWtuZURTcENfSXVTVGhRWDhheFFDbUFpa3BUTGZfMTJBMFNuR2lGSzQ2N3lPZTh3YU1ZcDk4aUpvX25kWk9SSzFOY2NsSnJDdktYc1FxM1Z5THNOQQ?oc=5"
+          },
+          {
+            "title": "ET Edge Insurance Summit & Awards 2026: Is India’s Insurance Industry Ready to Insure More People? - Newspatrolling.com",
+            "source": "Newspatrolling.com",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmJtNFdYMUtZeV9XV2pfVWc5MHBFdGd3X0hNdmlYME5UZUtoQ2JIaDNsNEpjTEdxVGM3WVdjZmR2enNVb05lUWFIWHdKeUNMNjdvdk5YdFNON193akVkNXp3VjA2NVF1TUNSVG5VemZ2dGN6eVJWMXEwbHY5NTB3dUhOSTlqXzNSeXUxNDNkMWJlcnplWV9lb19wOWh0M0wzRUFVRG5PSDlVOEEweWJnM2dUdkU5Sk0?oc=5"
+          }
+        ]
       },
       "world": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Global healthcare and technology summits over the past 24 hours highlighted major institutional presentations and collaborative health initiatives. Key events included the conclusion of Qatar Foundation's WISH8 Summit with new global health commitments, alongside upcoming pharmaceutical and medical technology presentations at the Piper Sandler and Citi Global Healthcare conferences. Regional health innovation and futurist keynotes on artificial intelligence further underscored ongoing international discussions in the sector.",
+        "articles": [
+          {
+            "title": "Building the Future of Health Innovation in Southeastern North Carolina by Heather McWhorter | Sponsored Insights - WilmingtonBiz",
+            "source": "WilmingtonBiz",
+            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdUFMUXhMbDZFOGsxc29OdFczTGNaWEVtWmJRWmV6MGhyTGhDWnREeUZ1c01SdFMtb3QwYWpuRTRsWHRCTHlLWmxJclFCWnY2cDdlM2dzZGpseGJROGVzU2RyTXc0Y3hOYlBwTXd0NS0wV0Y5Y291N3VERVhsM3d3Yk5KQ25wT0hCT29Xd0JBZGNNWGdzelZOQkdnN0o4MFhvTWZ4TWFNRDNzZWFTaVhfZlBRT0RUSnZvZTg5enF0TkpPWGdZVEdHX21qcEZZdw?oc=5"
+          },
+          {
+            "title": "Aclaris Therapeutics to Participate in the Piper Sandler 38th Annual Healthcare Conference - The Manila Times",
+            "source": "The Manila Times",
+            "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdTRfZkk3NDdkcXhOZDdZYjc1UkdobmdhcjRqYjZOR1lxbENrTWVBS2NIbEhhZFRpbFgyVjFNWnpubGRxOU12OFFoLWNaT3c3N2Z4NTJNT1VWNk0xU0c5NzZzcDllRTlsT3NRNWtDR2l5MTFDOHVIZ19jVXBWMzJLTGplNFIzdTQ0WXdXQnJHcUY5RXAzRlRid3FCOE9BQ0NzUUdla1J1NW81T0x3UDRwQjZ5Nmg4Z2hjcUhwaGxhWVV6Z2xnaC1HeXp1Z3hzZDlibHRoRVR6THZIbE9WRG00Tl9XNWVXUDJ4TFlFWHNMSW9oV2hRTUlJX0ItbWXSAfwBQVVfeXFMTXU0X2ZJNzQ3ZHF4TmQ3WWI3NVJHaG5nYXI0amI2TkdZcWxDa01lQUtjSGxIYWRUaWxYMlYxTVp6bmxkcTlNdjhRaC1jWk93NzdmeDUyTU9VVjZNMVNHOTc2c3A5ZUU5bE9zUTVrQ0dpeTExQzh1SGdfY1VwVjMyS0xqZTRSM3U0NFl3V0JyR3FGOUVwM0ZUYndxQjhPQUNDc1FHZWtSdTVvNU9Md1A0cEI2eTZoOGdoY3FIcGhsYVlVemdsZ2gtR3l6dWd4c2Q5Ymx0aEVUekx2SGxPVkRtNE5fVzVlV1AyeExZRVhzTElvaFdoUU1JSV9CLW1l?oc=5"
+          },
+          {
+            "title": "Keynote Speaker on AI in Healthcare Futurist Scott Steinberg - https://www.futuristsspeakers.com/",
+            "source": "https://www.futuristsspeakers.com/",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbWU2bHpCVnI2M011aVRkTGRQMUZKcGYyb3QzbUlBbGFNYUZLQ3RldzI2Y3ItQUJMYnc0Z1FoY0tmSTJpeFVkdXZPSW13dEc3R3VwREFPYnZJTzlyWTRCRG1SYW1SeVg5TXRLUWE2S3Z3UHp1X256WF80dllkOTlIME1yU0k4UQ?oc=5"
+          },
+          {
+            "title": "Summit Therapeutics at Citi 2026 Global Healthcare Conference: growth story By Investing.com - Investing.com India",
+            "source": "Investing.com India",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNblhsRm5DYnJLbnhuM3F2SFhvNnlSTGFsRVZwUWRESnEyTG1SSVlhOEU2MlV4RDJNTmdSblZiZUJTZkVYZ1RvQVh5eXBwMDM4b09IdkFPUzh4bHpFWnV3NEVCUHQtN1pqaElqbzlRelI5NFprVDJMcVRiWlgwUXlOMi1NOGplRGgyUHpkTGM2dnlWQ3R2OHFiN0lKa3ZSR2l3Wi1vM2NJbUstekpjNWF3M09fWEpuUHQ4QmR0RWNnRGFhejhWS2kzOGUzcE5XZ3Z4?oc=5"
+          },
+          {
+            "title": "Parul University Hosts 33rd IAPSM Gujarat Conference - Voice of Healthcare",
+            "source": "Voice of Healthcare",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUzhkX05SZ0wtelBWMW4yQ1ZYWmd0UHd5dU1EZEJHVUNnY1NOSVZsejJqRExZaGRocmNHdk9BM1VkQ0s5QVpVVk5PUFRSOVR5QmJUS2syeXZDbzJjWGZfWlFRQUEyb3VmYXh6N2licW40M1M4a1BMQXFUdmo5b3BhMWotZnF1UkVJMzZSdkZ0Tjd1b1Y1MVBaemxR?oc=5"
+          },
+          {
+            "title": "Qatar Foundation’s WISH8 Summit concludes with new commitments to global health collaboration - Times Kuwait",
+            "source": "Times Kuwait",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV1k5RVZ5MVpwdUlqVUVzLVRMQ2hjTThRUkVEYjB5OF84NEkwTkVSNmdYS1MyOHZCa3JLcHB3QTBoYTdGNlVJYmNhdFAyaXRwYVpqMDYxZGpCYmxhZVhNYkdiV2N1OWwwWmRWNkNid2phQzZLcXZSRGk3N2diQk5tS2hUa0Z5Q2lMS2FyR3gyUUdhaEIwMHJfS2g4OEoyV3c1ZnE5eEVBLThHd1k5OTNVeW5idnF2Z2pS?oc=5"
+          },
+          {
+            "title": "Integra LifeSciences to Present at the 2026 Citi Global Healthcare Conference - The Manila Times",
+            "source": "The Manila Times",
+            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdzY1Z0MtSGgtaXUyLVB2bE0xOHhMUTg0bUVaa0xSRUx5SGJ3RTBGblZ3V2E0UkZlRUdSQUtQZC1JalJIRVVjWjQ0OGlNdmVwTlVESW9lendUemxtbnNvUzV3Y2Y5SVZsYVpyQjNoRWx4Q0Zqbk1lU25JZktUQmV3MnpXNWdHNDY4eXNLNHNmOUVUME9YYzNEcmpwdGdvRE1ULWhlNHIwX0VGamRCNjVNeVVJbVAtTlBScG1YWUtuWW53TU9tTE9INXZNZE5XcldNaTRJNXBJakQwSGFhb2g4OXdlZzlDUVlZc0Jv0gHrAUFVX3lxTE53NjVnQy1IaC1pdTItUHZsTTE4eExRODRtRVprTFJFTHlIYndFMEZuVndXYTRSRmVFR1JBS1BkLUlqUkhFVWNaNDQ4aU12ZXBOVURJb2V6d1R6bG1uc29TNXdjZjlJVmxhWnJCM2hFbHhDRmpuTWVTbklmS1RCZXcyelc1Z0c0Njh5c0s0c2Y5RVQwT1hjM0RyanB0Z29ETVQtaGU0cjBfRUZqZEI2NU15VUltUC1OUFJwbVhZS25ZbndNT21MT0g1dk1kTldyV01pNEk1cElqRDBIYWFvaDg5d2VnOUNRWVlzQm8?oc=5"
+          }
+        ]
       }
     },
     "Spatial Computing": {
       "city": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "summary": "No headlines regarding spatial computing were found for Kolkata in the last 24 hours.",
         "articles": []
       },
       "state": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "summary": "No headlines regarding spatial computing were found for West Bengal in the last 24 hours.",
         "articles": []
       },
       "country": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Recent reports highlight the growth of immersive technologies in India, focusing on their applications in learning, cultural heritage, and urban planning. Additionally, industry partnerships are advancing spatial intelligence infrastructure, such as the deployment of 3D Gaussian Splatting solutions for urban digital twins.",
+        "articles": [
+          {
+            "title": "AI-assisted cyberattack steals over 50,000 digital credentials from 19,000 servers in 10 days - Gulf Business",
+            "source": "Gulf Business",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMjlPUkE0V0V1WWZJd3JXUERDZkExWndPWXhqaFV1WFlqV2dxeUxtM2Zhc3owZzdkZEtwUFB5SXFSbUhpVDBYZFNtMHZleUFQMzhzLWREQzRxVWkyUlR5SVdCRjVteU5lNW9odjNZTm5Hc2hUMnJXWU9pRkRjcTRBckt4TXRHN1dDUi1lRG54bEdSdkhFUm5xc3pLRU8xNk1TeWdTMkFUVVdtRjdiQk5Qa1lnc0pTS0dZNVVEWXJHNHpLSnppN0NuVF9yRDc3WUpQWlpPdg?oc=5"
+          },
+          {
+            "title": "Building Spatial Intelligence Infrastructure: How XGRIDS 3DGS Solutions Power BizzTech's Urban Digital Twin with Dell Computing - PR Newswire",
+            "source": "PR Newswire",
+            "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdGY3MWh0MWdjeGREOWF6SmFwUlJQUDhMVUxVVHZEaExJNEVxcTJERW1nSjVnQm9vMTlvU0w4RUlXbFJFazNjQ01hbnFGeFNfSnFWeHRHVDNnQnY4WGhGaVQyOTlXS0RCNVVkR0dXeVphVEdxcm0yWnpIVG1mMmw0N2lybnRjT1phd19VTjhmOExFUzExazhrc2FJaGR4QVRIX0x2NzY3dlMzRHBESlpsUnpZWW9IU1J1LUhLdG9hd0lPak9RRlZWWDJjYWc1YXV2eUlmdzJJaWQ0V290X011MDB0dE5iaDFRdXlUVFlKN3lwVWFLSDI4Wkx5NUItVWszZkhGSF8xMmEtd0hmOVE?oc=5"
+          },
+          {
+            "title": "Beyond the screen: How immersive technologies are reshaping learning, heritage and planning in India - DD News",
+            "source": "DD News",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcmpBWkRXNEs2MXZyQldkUUV0Z0VvS3RLZll5ZGF2NGxKa011M0szTDBsaW9zdEx4N0ZYcmZiZmVTM19mUV8wYmZhTFFZdmpLVXJsYlBzaGx3Q1FTRkNhTGxuN0hwQ2t3UVRTVUtFQW9WaDI0a1U5MWtuend3eGNHVmpOcHpEemtYTjM4VUVZVWdFOXRKSThiZ1c3SEtVUkwzM1hXb2hWVEdYSlVpWFNFZGNITFhXUnVVV2FXMDI5QUt3dw?oc=5"
+          },
+          {
+            "title": "Dubai announces three days of free parking for Eid Al Etihad - Gulf Business",
+            "source": "Gulf Business",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1N4NDczUEhGcC1RcER5eFRPa2lWWmdJU1haZVR6WlQ2M1I1VnpFUHIzSDdKN0s1MDhTRUtIZ0YtNnAtUVpOYjUzcVdHNnhPRGZadHdwdDJBeVRnekJTTzBFWV9BRF9MRlh0NS1sU20xOEFLcHFSY2RIUmZJd1dOY1JOd1JDOHpXWk5GV2xaT21BaFpHeVQwSWZZc2tMVUs1ZTJ5NUFMYw?oc=5"
+          }
+        ]
       },
       "world": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Global developments in spatial computing over the past 24 hours center on the advancement of spatial intelligence infrastructure, highlighted by collaborations utilizing 3D Gaussian Splatting and high-performance computing for urban digital twins. In academic research, studies on heterogeneous grid cells have provided new insights into how biological systems encode spatial distance. Meanwhile, early-stage hardware projects combining smart rings and spatial control continue to secure funding and commercial orders.",
+        "articles": [
+          {
+            "title": "Building Spatial Intelligence Infrastructure: How XGRIDS 3DGS Solutions Power BizzTech's Urban Digital Twin with Dell Computing - The Globe and Mail",
+            "source": "The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTVNDc3hmQWhTdEo1WDBXSVBHSXBvOUJNa1NyendmU2dWVTJBaHNZSTlyVlZ3UXpncWdBMjhLQlBJSks2a210eWdaN0hSUmF3cDZSckJheGttcjdVQ1B0bXdtWll0YUh6ZW02dktjaklqQXI2VWhpRmFhUHR2OGxpaFhEaUJqa3JWOXRkcDNQZ2pLdWpULWd1Nmw0QkFoWlh2ZV8zbE9ONHk1cDk0OXBVcU1TQzhUR29BcnBTenFqNklBejFlZVg4SnQ0MWVpUU5SZnRBWnBKcWNFNFV1eDBHOVQ3cjktejlINUtJOU5RWnBZN0k4UWVPNG81T3RYNnZ3MkhpQk5CeTlGalVpT3pDMk9ENEJ5YnVSdTlxZmktaWtHdTd6bWFNUWRwQWtJUjNEamtUZW5GOU8?oc=5"
+          },
+          {
+            "title": "Heterogeneous Grid Cells Can Encode Spatial Distance Through Activity De-Correlation - Bioengineer.org",
+            "source": "Bioengineer.org",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2hDV0pKdTdXUlpnVUJWN2hBUWFsSWRVOVlwYXNzcWxKaElUSndFb2paTWRsZVR6bHVsTWl0ZjJnaGcyem9yMkN5T3RqcVprZ0hTUnBlcV92RV9Rd0NlakpVWWlCRFR1N1ROVEtpSURKWWt4ZHJ1X2dfZ1oxVkp4YkE5VVhiN1NiZlhjNEY2b2V6a05QdUdJSWV1UV9TRE9fRHFvbFpiZlUzbHM2RFE?oc=5"
+          },
+          {
+            "title": "Smart Ring: Raised ¥5M Crowdfunding & Secured Geely Auto Orders – The Physical Universal Mouse Early-Stage Project - eu.36kr.com",
+            "source": "eu.36kr.com",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PYXFkXzR3dndKZWFoUG1QSk9jSHNDcTd6VmhVYjlzSFVNazRscXpjSmlmUFNtLXF4RlpFbkNhSDE0M3loVWhyNGZFdkNPQklLMkkw?oc=5"
+          },
+          {
+            "title": "Building Spatial Intelligence Infrastructure: How XGRIDS 3DGS Solutions Power BizzTech's Urban Digital Twin with Dell Computing - The Manila Times",
+            "source": "The Manila Times",
+            "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNak5GV1AtblF3T3JPUnRsM05sX0g3a2pzLWRnT3lnaHV6OXFTV2RHS0ZJRFlCUDcybWVhMWd6aXZUelVHcHU3dVFHUmJSdWpMeFVKaGdVWG9RUFFsX1gxRVN6R2pGTEtTbnVFcTFRVHk5MlM2VEJoYWk3R1JLTm5ObkMxa3ZZUnFQd1ZyT21QVnZjX0p2dHNHellCaDQ0enlzbUJNZU8zakRmQ1g0bktNcGpxZGp1VzdZQ3RBa1h1R1V2cDlmZ255WnVjaDNFeUthQVFBMW5oWTBVWEx0WnpCUUxOaU9udkZ0dERqcldxTV9QbHYzOXRvdUJTbU1mZ2VKRTRQYzBnWExzZHJ0amREZFl2NW9kMVdBY1VCWG9NYmZJV2xBNmZGZ9IBqAJBVV95cUxNak5GV1AtblF3T3JPUnRsM05sX0g3a2pzLWRnT3lnaHV6OXFTV2RHS0ZJRFlCUDcybWVhMWd6aXZUelVHcHU3dVFHUmJSdWpMeFVKaGdVWG9RUFFsX1gxRVN6R2pGTEtTbnVFcTFRVHk5MlM2VEJoYWk3R1JLTm5ObkMxa3ZZUnFQd1ZyT21QVnZjX0p2dHNHellCaDQ0enlzbUJNZU8zakRmQ1g0bktNcGpxZGp1VzdZQ3RBa1h1R1V2cDlmZ255WnVjaDNFeUthQVFBMW5oWTBVWEx0WnpCUUxOaU9udkZ0dERqcldxTV9QbHYzOXRvdUJTbU1mZ2VKRTRQYzBnWExzZHJ0amREZFl2NW9kMVdBY1VCWG9NYmZJV2xBNmZGZw?oc=5"
+          },
+          {
+            "title": "AI-assisted cyberattack steals over 50,000 digital credentials from 19,000 servers in 10 days - Gulf Business",
+            "source": "Gulf Business",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMjlPUkE0V0V1WWZJd3JXUERDZkExWndPWXhqaFV1WFlqV2dxeUxtM2Zhc3owZzdkZEtwUFB5SXFSbUhpVDBYZFNtMHZleUFQMzhzLWREQzRxVWkyUlR5SVdCRjVteU5lNW9odjNZTm5Hc2hUMnJXWU9pRkRjcTRBckt4TXRHN1dDUi1lRG54bEdSdkhFUm5xc3pLRU8xNk1TeWdTMkFUVVdtRjdiQk5Qa1lnc0pTS0dZNVVEWXJHNHpLSnppN0NuVF9yRDc3WUpQWlpPdg?oc=5"
+          },
+          {
+            "title": "Beyond the screen: How immersive technologies are reshaping learning, heritage and planning in India - DD News",
+            "source": "DD News",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcmpBWkRXNEs2MXZyQldkUUV0Z0VvS3RLZll5ZGF2NGxKa011M0szTDBsaW9zdEx4N0ZYcmZiZmVTM19mUV8wYmZhTFFZdmpLVXJsYlBzaGx3Q1FTRkNhTGxuN0hwQ2t3UVRTVUtFQW9WaDI0a1U5MWtuend3eGNHVmpOcHpEemtYTjM4VUVZVWdFOXRKSThiZ1c3SEtVUkwzM1hXb2hWVEdYSlVpWFNFZGNITFhXUnVVV2FXMDI5QUt3dw?oc=5"
+          },
+          {
+            "title": "500Tbps and 5,000km of AI infrastructure: Inside etisalat’s ambitious network expansion - Gulf Business",
+            "source": "Gulf Business",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZHBNY2wtQ2p1V09WanZ3OHUtVm1zaTJxZ1J1RmsxZnlCdU10bXRUTGM3Uml5eV9JVnoyS3N2Z29hTE5rYS13bEY5cUM1bW12ekgxYWV6b3Rhd3pDa0pmb0VEQzJGNklxTXRLdlhKcHJBd3VFR2l3ZHI0bmtQbjhKT0VlOEhldzFpd3BzWFlqQUN4TWE2eFQyaXp2My1OVURia2VjbGs5RDJZWGJVSGUzMU1KNnhKZUpjcjM1bzdSQU9nTFp5X2hn?oc=5"
+          },
+          {
+            "title": "Eid Al Etihad: Dubai to host massive 600-vehicle UAE Parade on December 2 - Gulf Business",
+            "source": "Gulf Business",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVENhd1ZsQ0RUSkRVWGRleldseVpjejEzWWRjV0hiaTZsWmJrS1dnbHI5cHo5SkROdVN0bF9hbUl4VDFZNGF3aWxtd01CSE4yWDQ5bld1OW8xRzlySG1BQ0JELVc5RkI3TThQU0tCUmt3enQwUzZzamJOQnBpbFFtTTI0bWFTbFFMUGo1c2loMWJWZnMzbk40R05IVkZmUUlSR19Qek9FU2tLczRtd3c?oc=5"
+          }
+        ]
       }
     },
     "Spatial Intelligence": {
       "city": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "summary": "No headlines were found regarding spatial intelligence in Kolkata over the past 24 hours.",
         "articles": []
       },
       "state": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
+        "summary": "No headlines were found regarding spatial intelligence in West Bengal over the past 24 hours.",
         "articles": []
       },
       "country": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "In India, technological infrastructure advancements were highlighted as XGRIDS 3DGS solutions partnered with Dell Computing to power BizzTech's urban digital twin initiatives. Other prominent technology and AI headlines in the region focused on unrelated cybersecurity breaches and consumer electronics pricing.",
+        "articles": [
+          {
+            "title": "Building Spatial Intelligence Infrastructure: How XGRIDS 3DGS Solutions Power BizzTech's Urban Digital Twin with Dell Computing - PR Newswire",
+            "source": "PR Newswire",
+            "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdGY3MWh0MWdjeGREOWF6SmFwUlJQUDhMVUxVVHZEaExJNEVxcTJERW1nSjVnQm9vMTlvU0w4RUlXbFJFazNjQ01hbnFGeFNfSnFWeHRHVDNnQnY4WGhGaVQyOTlXS0RCNVVkR0dXeVphVEdxcm0yWnpIVG1mMmw0N2lybnRjT1phd19VTjhmOExFUzExazhrc2FJaGR4QVRIX0x2NzY3dlMzRHBESlpsUnpZWW9IU1J1LUhLdG9hd0lPak9RRlZWWDJjYWc1YXV2eUlmdzJJaWQ0V290X011MDB0dE5iaDFRdXlUVFlKN3lwVWFLSDI4Wkx5NUItVWszZkhGSF8xMmEtd0hmOVE?oc=5"
+          },
+          {
+            "title": "AI-assisted cyberattack steals over 50,000 digital credentials from 19,000 servers in 10 days - Gulf Business",
+            "source": "Gulf Business",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMjlPUkE0V0V1WWZJd3JXUERDZkExWndPWXhqaFV1WFlqV2dxeUxtM2Zhc3owZzdkZEtwUFB5SXFSbUhpVDBYZFNtMHZleUFQMzhzLWREQzRxVWkyUlR5SVdCRjVteU5lNW9odjNZTm5Hc2hUMnJXWU9pRkRjcTRBckt4TXRHN1dDUi1lRG54bEdSdkhFUm5xc3pLRU8xNk1TeWdTMkFUVVdtRjdiQk5Qa1lnc0pTS0dZNVVEWXJHNHpLSnppN0NuVF9yRDc3WUpQWlpPdg?oc=5"
+          },
+          {
+            "title": "iPhone 16 Price in India: Buy Only Near ₹57,000 - TechnoSports Media Group",
+            "source": "TechnoSports Media Group",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkZ0Q2NTb2xzUXRGRVd2SnRocmxEcXplQlJ3dXE3c1hIbTFURGMwVFdpU1hTOXpWMG9CaS0yRnY4QkktdF8wSjJqOEpyRG00N2kxUGZWdmR3Y2w4bEFydGRKaWJ4RHMzVk95VE1rUXZBTjZWYWI3bEdvM3dnQU95bzJQemFJV3I4TVNDWEQ1LVFqUQ?oc=5"
+          }
+        ]
       },
       "world": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Globally, spatial intelligence developments centered on urban digital twinning and AI-driven mapping infrastructure, highlighted by XGRIDS 3DGS powering BizzTech's systems and startup Yuntu Zhixing securing substantial funding for global expansion. Academic and industry reports also explored the spatial effects of the intelligent economy on tourism green transformation, alongside new edge computing and smart home sensing innovations.",
+        "articles": [
+          {
+            "title": "Building Spatial Intelligence Infrastructure: How XGRIDS 3DGS Solutions Power BizzTech's Urban Digital Twin with Dell Computing - The Globe and Mail",
+            "source": "The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTVNDc3hmQWhTdEo1WDBXSVBHSXBvOUJNa1NyendmU2dWVTJBaHNZSTlyVlZ3UXpncWdBMjhLQlBJSks2a210eWdaN0hSUmF3cDZSckJheGttcjdVQ1B0bXdtWll0YUh6ZW02dktjaklqQXI2VWhpRmFhUHR2OGxpaFhEaUJqa3JWOXRkcDNQZ2pLdWpULWd1Nmw0QkFoWlh2ZV8zbE9ONHk1cDk0OXBVcU1TQzhUR29BcnBTenFqNklBejFlZVg4SnQ0MWVpUU5SZnRBWnBKcWNFNFV1eDBHOVQ3cjktejlINUtJOU5RWnBZN0k4UWVPNG81T3RYNnZ3MkhpQk5CeTlGalVpT3pDMk9ENEJ5YnVSdTlxZmktaWtHdTd6bWFNUWRwQWtJUjNEamtUZW5GOU8?oc=5"
+          },
+          {
+            "title": "Building Spatial Intelligence Infrastructure: How XGRIDS 3DGS Solutions Power BizzTech's Urban Digital Twin with Dell Computing - The Manila Times",
+            "source": "The Manila Times",
+            "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNak5GV1AtblF3T3JPUnRsM05sX0g3a2pzLWRnT3lnaHV6OXFTV2RHS0ZJRFlCUDcybWVhMWd6aXZUelVHcHU3dVFHUmJSdWpMeFVKaGdVWG9RUFFsX1gxRVN6R2pGTEtTbnVFcTFRVHk5MlM2VEJoYWk3R1JLTm5ObkMxa3ZZUnFQd1ZyT21QVnZjX0p2dHNHellCaDQ0enlzbUJNZU8zakRmQ1g0bktNcGpxZGp1VzdZQ3RBa1h1R1V2cDlmZ255WnVjaDNFeUthQVFBMW5oWTBVWEx0WnpCUUxOaU9udkZ0dERqcldxTV9QbHYzOXRvdUJTbU1mZ2VKRTRQYzBnWExzZHJ0amREZFl2NW9kMVdBY1VCWG9NYmZJV2xBNmZGZ9IBqAJBVV95cUxNak5GV1AtblF3T3JPUnRsM05sX0g3a2pzLWRnT3lnaHV6OXFTV2RHS0ZJRFlCUDcybWVhMWd6aXZUelVHcHU3dVFHUmJSdWpMeFVKaGdVWG9RUFFsX1gxRVN6R2pGTEtTbnVFcTFRVHk5MlM2VEJoYWk3R1JLTm5ObkMxa3ZZUnFQd1ZyT21QVnZjX0p2dHNHellCaDQ0enlzbUJNZU8zakRmQ1g0bktNcGpxZGp1VzdZQ3RBa1h1R1V2cDlmZ255WnVjaDNFeUthQVFBMW5oWTBVWEx0WnpCUUxOaU9udkZ0dERqcldxTV9QbHYzOXRvdUJTbU1mZ2VKRTRQYzBnWExzZHJ0amREZFl2NW9kMVdBY1VCWG9NYmZJV2xBNmZGZw?oc=5"
+          },
+          {
+            "title": "Former Tencent Maps VP Founded Startup Secures Tens of Millions USD Funding: Yuntu Zhixing Reconstructs Hundred-Billion-Yuan Mapping Industry with AI, Building Spatial Intelligent Infrastructure for Chinese Enterprises' Global Expansion | Under-the-Ra - eu.36kr.com",
+            "source": "eu.36kr.com",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Lcko1YW5zTS1wdDFZZ0IxWjM5SVBuQVRvRXd3NWR0RW9tUTJITkI1cHNzZ1pzcnFLUXJuNnB3SVpFR3RKRHlSRW9zLTRYRXJ4WlVR?oc=5"
+          },
+          {
+            "title": "The impact and spatial effects of the intelligent economy on tourism green transformation in China: Evidence from chinese cities - Nature",
+            "source": "Nature",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BRU4tcS1lNGp2OW9uM2lLa1BrZ3Q0Ymw0QjUyeC1McWxSaElIa0FPM3lNMFpodmMtVURETW50bkpmalBYamtIbzVQbHdnMzlrU2k4bVU3VHpYV19hblBn?oc=5"
+          },
+          {
+            "title": "Step Inside a Home That Senses: Ivani Brings sensify® to Las Vegas - Yahoo Finance",
+            "source": "Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMGJBZERhQ25vWl9BcEZFejMzWnRCbjQwbF9OMDV5Uk5xcHZjeWZ6OG5HbWFyT1FTLXlybTY4azM4NFBvSkhzaDQ3ME9ub0lIQ0E1YlBIWkpiUjBHOExQZkYtYWVoU3phN2JMTVBvcVZUdnM0NzJRcGxSa3JHRy11ZE9FY3AycnhUbm9FVTBCaTh6RkJP?oc=5"
+          },
+          {
+            "title": "Can world models help CIOs reduce risk? - TechTarget",
+            "source": "TechTarget",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnpsdXNzaXhqX2xWcHRlS0Y4Wk5rRGlCRTR2WUVZWi00dGxGWUpxLXloaUFVemI1VlRDVlF4eWNfWXEyM1VXQjNlMjhCZ1JYaFdfV2Ewdms1U2h2ZWp0a2RTZUJCajRQektZM1p4bWFJMU5idGpod2NCYnplNl9MSEJ5VnA?oc=5"
+          },
+          {
+            "title": "UBTECH Unveils New-Generation Walker S3, Edge Computing Power Reaches 2,070 TOPS - Gasgoo",
+            "source": "Gasgoo",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY05YV2FITzB6MU8zNUgyVVVFdmNxWlBKVENRYmt0c0J0ajJjMHM0cnBTMjVuSHVscnY3MG5ZNmM5eElqZ2t6cFJfd1RZM2U5OEtmYUcxR1hyODRMNDZkZ0QtRDhJVG1oTkQ2YVQ0aFZtNVdGNGpPWFRsUlJ4M1ROTUpmaXlKWlFKSmNZeUNTNWtKdWZRLU5VSzhuVmd3YVByelRrMjdqVXY5Mnc4bW5laG8tYkVDb1RVSDVUSEZSakNaM3pXVlA4aTNwLUZoNnRtTmhlQ0FzNA?oc=5"
+          },
+          {
+            "title": "WVU researcher putting AI tools to work to keep packages moving - EurekAlert!",
+            "source": "EurekAlert!",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ETktpZERqYU1pQjFEMDN5WlNobjYtbWZYQ1U2ZnlFbkV6cTgtRWUyblgzekxsTVRrSXVVbXU3U0NJR3dkWGI0MDVKc2JEbWt6LU51b1RtNnFfblBN?oc=5"
+          }
+        ]
       }
     },
     "AI": {
       "city": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Recent headlines in Kolkata highlight growing local intersections with artificial intelligence, notably within the hospitality sector where AI-generated imagery has sparked tourist concerns. Additionally, academic and institutional collaborations, such as programs involving TCG Crest and IIT, are fostering international partnerships focused on technology and development. Broader discussions also touched on global research regarding chatbot reliability and national semiconductor initiatives.",
+        "articles": [
+          {
+            "title": "OST Changemakers Program Builds Global Partnerships Through Collaboration with TCG Crest and IIT in Kolkata - The Korea Post",
+            "source": "The Korea Post",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zcVVsb0E3WG14WFNyZ3RhZ3Z2c010aExLZEJ4SjJ6N1ZXTERxS0ZvZnR6VmYza041eHNDYk5ENld4a1oyTVc2YjZXa3Y4dGhObXpqY293UFVwVVV0TmJtVXpQUDhyZnllQmJGNVB30gFuQVVfeXFMT3NxVWxvQTdYbXhYU3JndGFndnZzTXRoTEtkQnhKMno3VldMRHFLRm9mdHpWZjNrTjV4c0NiTkQ2V3hrWjJNVzZiNldrdjh0aE5tempjb3dQVXBVVXROYm1VelBQOHJmeWVCYkY1UHc?oc=5"
+          },
+          {
+            "title": "Modern chatbots mask internal disagreement with confidence; new study presents a quick test to check this - Research Matters",
+            "source": "Research Matters",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLW11MnNLZDNZcUZnX1VvNmxtS3pUV2dfQkd3bXBpZEFrbGcwN1ctV1FxNXNEekUtZ0M5UFFGWWk3bGhfZm1TaFNNVnVNbXpPMGdBclp5TFk3bFFacmJvR0ZMQ0RSTU5IZEY2SUs4cGVqMG9YSEd2eU1iUFYteldhajU3RmZ1VnpyRXFHdm12bjE3dGg3OC13b1o1dTVqc1BtcDBUc1RVODJCUHRCUjJPT2tpdEx2ZXhlMEliNlpwbndQeW12U1lnaEVZaVFVampPdHc?oc=5"
+          },
+          {
+            "title": "The ‘Monsoon Girl’ pauses to look: Aparna Sen on candid frames, staged truths and the Kolkata that is fading - The Indian Express",
+            "source": "The Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbEFsTmljaXl2dmxnRkJfUnRxZWdmZTRmdHpqaE00YUxDY29Xaml1ZzlpOHZZeWlPU2tCR0lfMXdPSDVFTVQ2T2U3b2VPSGFhQXN0azh1YXRfSzdGbDlIcTR0cWI4NlhMTlkxUDc1SDRCSTVLU3huUy1xQlNxd0JzcGlfRWw0ZmdCbGtEczM5cVZXTnNpeHlUeE5xWmhpX1pENEltQWZwOGZ2QlV1NzFueWstazNIdGNPVmo5SF9HS2Zzd1HSAcoBQVVfeXFMUE9iQlNVNGN6TnAtSVVZRFFLVEZ3M2J0WmxYWnNaT1VZbGs1clU2Nm51azdULXFHcUF3NURkTmlySGlJMWlBQlhndzU3cnBndUtMTjlxOU9TbDlpZHp3Z2ZTVnNXRXlSSGVQVVBlZkQ5MWcyNUN5eWttYzlRUjd2amdtMnd5LWZnY3hrajhrbUM0N1FOeTh3dW4tZ0Y5eTZLRmJmc0pjMnhXak5BNU00bHlJVFlEa1RVeVdkSzlqLXZmUzc5TGtpWUtBZw?oc=5"
+          },
+          {
+            "title": "‘ChatGPT, make us look good’: AI enters Bengal’s hotel blush-up business, tourists cry foul - Telegraph India",
+            "source": "Telegraph India",
+            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQkNBdVUzZ2J1bjBldGE0T2otTVB3YUk3aGxJdmRnVmNmTVNXdUhYMVRiaV9HTEhLV3E4NXRIUWI0ckdKekFNTXNGeUk5aDlwTktsV0RXMVRfLXRnZmx6UG1jWnZXR0hjQlMyUGxxNi1KMzhWZUNKMjJSeF9MdExlamhfMmdZSU9CLXFmUFRzQ0ZzMTBHWkVJRU9BX3FsM2lvT0lRejNGUFNucUZ6YWgtZlR3em5DRzF4Ri0xTWtMRHBnU05VSE1rTElrMmVhVTFDb0RuOS0yZHpMdHREcDZadWViNWZnU3NFVWNaQ2ZIUHVkb3pSWFHSAfsBQVVfeXFMTVRSTU1JOGFFZGtEd3NXVlNTMGNEcWtaYjJaNkxOOUg4X2VSWElHTFJrWTJYbFh0TXlFWi1tWDhVTS0taHl4YTFGSlBiNWhBb09jYk1DeDM1c1JBQlBqSFpVcWt4cjlyRDlYc0NZdk1HNUdqdnhuUzR0dzlQdTY1TGtUem8yZGVlUkc2Rk5uTk5UWkJxVUtEaEIwcDNPQmNBREdrTkU1LU1GN3puVm5JbjNWUWVwUFpDQ1J3X3NaekhrRURSQmRua29NektmZFA3RTRGby1VVTcwelgtZ05jZjJSYUNRaE5pRFZsbmtFZzRXRnNMSUtOSjVLWms?oc=5"
+          },
+          {
+            "title": "Hindware Home Innovation Scheme Takes Effect on December 1 - Multibagg AI",
+            "source": "Multibagg AI",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM250OEd4aWdpUk5QSnc5Znlyam9Yb3Y2SU5UM1ZpMUZrNGVsZEdlYV9DQjFRMDVRcGRJejljRWxBbUxrS0RWSUktWWFydHMzVUZxajRLQXJiU2RCcy1YWm02Vm5VelZ6QndzQmQ1a2R2bHB6ODdHMkxZVUNhaF9maXAtazl1U0ZHYng0QVdJaldMU2tKREk4Y3FzMjlaYzB0djlPTXFrOXBwQVU?oc=5"
+          },
+          {
+            "title": "Gold, silver prices today, 1 Dec Tuesday: Check 24K, 22K gold, 999 silver rates in Delhi, Mumbai, Kolkata and others - Livemint",
+            "source": "Livemint",
+            "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPazZfUjZLa3NON1lGMDExMlcyMTAwY1pIN092VTZQZE1yczBFc3N3UUpQZ0hrTzl2OVVwMVpTWTQwVkR4bVdHMlBxMFdZeFBKdE1ZQ3N1Y1V2NjBFMVFYNnRadGx3b3BQYS1TSHh2WnFLX2RhZlh1Q1hHb1B3M21SMTdWRFNNSWZXbWNReUd1ZDB4aVViYk9IVzV4SXl0ZzA5dy1BRi0tT1hHaktHT0pqMHBTbEd1TlREcktiRDVfWHAwUHFWRXBvZGRDOXd1Zy1hUjBvTWRWNTg0VFVqaVpxNDRaRTI2YTBTNDJuMjdmSmgteGRqRHcyamY1Sm1tRWFDVG9nbDVQSlHSAY4CQVVfeXFMTms2SmR5SzJZejUyNlgwalMzd0pNbkZza1lMWk9mTk1FTF85clpCY2F2Vy14V3g3enktU0RCbWFBbFpLY0tjQVJoOFBWcHBveW1BMGFSR0R0MGdzS0UtT2FmNE9hRHlha3FxaGxaY1FuT0VkTU9qRmZFQnJDbUt4WTdXQ0EyM2xYbmYxMnppRkJnZncxMm10cDJTc3NGZDF0M3R0TmpZUENqcFZybTVhNk5BMVRyVDNJREZfdzdRZFFTdDVNQmEyYXptbEE3TTBBSFRsLVVoZGFOcndkVzlZSm5YVG5BY2MtWFcyeDhFM2UzTEhIWjNHRGN6NkpsY3MwTERzT2hxYmpJUVN1S3d3?oc=5"
+          },
+          {
+            "title": "Semiconductor and AI Revolution - www.pib.gov.in",
+            "source": "www.pib.gov.in",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03SS1wZUdJOUt4dlpfa0pSWGJ4a0RSUEstVmRiRmYwYUYtSV9qWFNnZFZhR1ZwN0dqcEw5NEFnb1lxclBGOFI3V1dQMmxKZURwOWw0dk85TWlWWnRFdW91YW90Ujhudm4zSkdramxiVDd0akJfSV80?oc=5"
+          },
+          {
+            "title": "Why you must visit Solar Dome in Kolkata, India's first renewable energy museum; key details inside - Moneycontrol.com",
+            "source": "Moneycontrol.com",
+            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZnZIeWJGWk9Fc2V2VWhZVEpXSzlBYWxSRE5QUnNsVnlBdlI0aGVlTGp3Ry00ZmVXcG9EZlNQYl8yNjE2Wkh5SW84aEd2Qkh3anVMT1YxN05hcHRmam5IWDNpVHd1NmVjQVREWlVHLXlxcUVMeFJOZjVlYWJQOUFZMjlhdDF0NE41aUw0N2YxVDgtMEtNZUxPV1pkdGJZWEhMLUhYal9rRUNvSXFwdUNYZ0pjcnA1aGlHRGt6eTBPVWl2TDdHay1fWlZUTkQyODVZM2cyOFFzdTAzTENnLVQyN0VteGQySFNueTV3c25YWQ?oc=5"
+          }
+        ]
       },
       "state": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Across West Bengal, the integration of artificial intelligence is drawing scrutiny regarding consumer deception and personal privacy. Reports indicate that hotels are increasingly utilizing AI tools to enhance their online presentation, occasionally drawing complaints from visitors over discrepancies. Meanwhile, educational institutions in the region are actively addressing student dependence on generative AI through modified classroom strategies and oral assessments.",
+        "articles": [
+          {
+            "title": "AI on your face, privacy on the line - The Times of India",
+            "source": "The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZmFMNVpJTnhCSUE0NlNpYlI4UzhuZHBYZF80WGFJNnVSMGhxdGMyNWd2VEVGTWtFSVczcmdMUGllN1dSUGdSSGZ0dXBYTjJRNTdYaXRtZzlsTEc0YzlCY2JFcUtJcGF1QllXbEVXN016eTRaekZpU3k5VUZEZjJ4RnBtRUkwM19XZHVsODZvM1hWekZIQTJ4MXI1SjU2d2JDb09mTEJ30gGrAUFVX3lxTFBacThqSTItWTQwRXVwMFhINGIyeUdXalU2RXdGZnZUak5OVmFELTlJQ1hsQ3RDbGJZbmUwMnBYNkY5SS1lR0pIb1RmWDBXZjlHU1pCTnRiUVVIRk85TF9lQkFJaXhmazJ4WTRJel9yRzNwNXd6S3g0SVNnTGVSaGZJVUJVLWZtMlMyZUxUN3NyY3FxYTVYSFRuSURHV05Uci1nMnFETHN0ZTZHSQ?oc=5"
+          },
+          {
+            "title": "Romy Gill Chats The Pem, Borough Market Tips And Why Onions Matter - Forbes",
+            "source": "Forbes",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSTR5LXd5d3BmZjhMSDI2aFRWOF9zYzZieWRvRXBqdFphZGtieUdIc1Y0N1NpaVo3eXVhWmxOckJiV2FKbVk4R2tfQTN0a1hrSjc4YUlEc2dUODdQRzMzdlNKRzF4RWxoS3RCUGdOQVh3bEFSMGowYkpiX1BKdTJxeWE2RElQS0xicEh4MGcycmtfczgyQzVIb25FS2luOGhka09qRjVZNGlBUDV0c2Z3aTBBenVkdw?oc=5"
+          },
+          {
+            "title": "‘ChatGPT, make us look good’: AI enters Bengal’s hotel blush-up business, tourists cry foul - Telegraph India",
+            "source": "Telegraph India",
+            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQkNBdVUzZ2J1bjBldGE0T2otTVB3YUk3aGxJdmRnVmNmTVNXdUhYMVRiaV9HTEhLV3E4NXRIUWI0ckdKekFNTXNGeUk5aDlwTktsV0RXMVRfLXRnZmx6UG1jWnZXR0hjQlMyUGxxNi1KMzhWZUNKMjJSeF9MdExlamhfMmdZSU9CLXFmUFRzQ0ZzMTBHWkVJRU9BX3FsM2lvT0lRejNGUFNucUZ6YWgtZlR3em5DRzF4Ri0xTWtMRHBnU05VSE1rTElrMmVhVTFDb0RuOS0yZHpMdHREcDZadWViNWZnU3NFVWNaQ2ZIUHVkb3pSWFHSAfsBQVVfeXFMTVRSTU1JOGFFZGtEd3NXVlNTMGNEcWtaYjJaNkxOOUg4X2VSWElHTFJrWTJYbFh0TXlFWi1tWDhVTS0taHl4YTFGSlBiNWhBb09jYk1DeDM1c1JBQlBqSFpVcWt4cjlyRDlYc0NZdk1HNUdqdnhuUzR0dzlQdTY1TGtUem8yZGVlUkc2Rk5uTk5UWkJxVUtEaEIwcDNPQmNBREdrTkU1LU1GN3puVm5JbjNWUWVwUFpDQ1J3X3NaekhrRURSQmRua29NektmZFA3RTRGby1VVTcwelgtZ05jZjJSYUNRaE5pRFZsbmtFZzRXRnNMSUtOSjVLWms?oc=5"
+          },
+          {
+            "title": "AI in Education: Schools tackling dependence with outlines, oral explanations, classroom assignments - Careers360",
+            "source": "Careers360",
+            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb0M1MDFUbXc5Tzk4bUpka2NqdDJuWDgzZnBiTWMzSTgtYVdWZm9MbDZxYW80bC1USGtKSU1FTHpNbXRGX2pXX1ZhdHRIU1lmQnVQWTljWFVxbzBSODMxdmRqNFZiaTJJaEtQZG1sOEtUNDJiSGFfS3dkemwxd3NSRjkxNUIycXQxOE9IUF9tTWZZd2tkR0xBcWZQN01FOC1wWkpFUVhTUl9FUFV6bmpOd2doc1FVQVpvUFZQZE9nLWNZUW9UdTZMWl9RbFZJUU1Pc3dKRHpOUFhCWG4zc3o4akVQcVJ3bTJNSXRB0gHwAUFVX3lxTE9DX0RONDJsZXlmTk9uX0ZxUXhvV0NfUVJZcUpPNnlrbEd5Ujh1RFVaVWtZRVVmTGtfbFg3aWo4X1RURlJrMV8xU3p3ZG1VTDJORnoyVGV4ZXl1WC1YZVExOWdudUphb0FSbnlTTEJMN1prX2Q3UXUybGtiemRBdGw0Nk44SzdQOHg4ZU5kSDBtd2J1V1BZWUxfRmN2dk82N2YzaEJfNS1aMWRqSFBqeGhoaFNqdW1WTUxVQW1rUW9sX3Ntakh2X3M1ZVN6Y2JmWXpjbGNscWhiVDc2bjRYVlpnelI1RENPQVJwSWltR3ZBWg?oc=5"
+          },
+          {
+            "title": "India Potato Production Forecast Rises to 65.57 Million Tonnes, Increasing Pressure on Prices - PotatoPro",
+            "source": "PotatoPro",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2JpMjFhejA5c3FkbTVYOWlEcFhmSUNXVmx0VUoxaXJSNGJVTjA0c2JlV2Jkc2tBYUYxUUpoM1B5MksyMW8zRnloazVGSWFLdkhaeG9YZEl5WkFSWFNpb0lpUUctdkFsdkY4bVViLVNSU2pHWHNwXzBmZlF5YkwtNEtKcjV6c3FZNmJIQjhTNmR4ZEd3aFpxUlNSenNRTkE4S0NMcGtvU2t3d05iMVczb0NENFp0QlFCZFhvZU1B?oc=5"
+          },
+          {
+            "title": "AI Skills Every Biotechnology Student Should Learn - BioTecNika",
+            "source": "BioTecNika",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ2VHdWxSYmpzLXhCbUc2OV9PcFNvdGlLTUxqMEI0NEZsdkVicWs5TGNqSnhrRW42TDE4aWVOSm5lSXFYU0VRdkF2Q1RvQVFSY3ctZFk5ZUdUNDhiZVZjVm9HeFp3T3dIMW1WS2dGdEJOdS1MZGNERVB6MmozdlJsV0E0cVNZal80TXhtcmdfdw?oc=5"
+          },
+          {
+            "title": "Air India air hostess dies after Greater Noida hit-and-run; driver still absconding - The Indian Express",
+            "source": "The Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTVFQdE82b2NJdF8tWkhPY0FTU3NPZWZSQVpCTXFBRWpDU00ydUM2Z3FtQmp1dEVNbUVSWXV2Y2NWdEFQa0tUUEpaNGszYmRPN1c3NV9zRGw3Njh4RzNhXzcyWjh0SEUzeUkzU0dfZlFQbjdIZEU4QXctdm1XYWwwcHVkUnhUaE5adm5uNDhoTjdmdUZjdDU1dXg3NDF0dVkteVhJMWVTYU5EVnR0aEVSVXZneE9KS05QT0RSU1hlRmJhR3dFSGRLTmlGajQ0emdsVjM1TWNn0gHcAUFVX3lxTFBxT2s4OFRLUHNYS2N2NGRXdzRFVlA5Q2dlQThCa1FvMFhsdUN4OUJ2YzJfZ1JPQzVQTERGb2V4dWpxRldxWXpKaU5HSGVvYmNWX0JKN0I1WTcxZF9iTzhlRGpjbnlzZXBYRjJMaXRMY0dJZ09SMFUzVHpNZy1vNE92a0s3b19uQjdiWUdGNGltTDlIVS1xN3dtMndvMzREdC1vWV9ldFBuX2tXNUNDeXBVS29WNzE1WWZGSS0zTUJwT0t5WXVaT2RCSElfdmZERlJzYno5MkU1M3kzSEg?oc=5"
+          },
+          {
+            "title": "​SpaceX plans massive 4.3-GW power installation - Bloom Energy shares soar 18% after SpaceX AI data centre deal - The Economic Times",
+            "source": "The Economic Times",
+            "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZ19tcHpTd2I4R2hlSDlrc3ZoOFlfSTdjRGlMRHg3cG96dlM3Q2RMTHBWaml5M0xoakhoOGlRYzRJODM4a2JQTjIxRjhSNF9uYm03SnRiRXdRRi1SNnZqS256WnZESHQwTjdqOElYVXhWVm9YcEFHd0lPWlprUmhYb0laaHVyc29TVTE5Z2Q4SzFobDlMNEtBakM3Y2IzblpjNVhSNEVLQTVpRjNoWFRRTmNZZElsME9qem1BSk1HWGtHUUtXTjRFOXJfZmFYTkNOZkhJWVhyT2daVml1elN4RnJUYkJKend6ZG9jTC00OFo5S1hnc3Y3RGFvQVp4Mk9IczF3c090Yk00Sm1XbWZKeldDY3FZMS03OURJ?oc=5"
+          }
+        ]
       },
       "country": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "India's artificial intelligence sector saw notable developments in venture funding and infrastructure scaling over the past 24 hours. TechCrunch reported that local investors led a $27 million funding round for Soket after foreign venture capitalists hesitated over its AI model ambitions. Concurrently, Nokia announced a partnership with Neysa to expand AI infrastructure in the country, while Google expanded its AI-driven checkout features to the Indian market.",
+        "articles": [
+          {
+            "title": "Singapore Airlines backs Air India with up to $936 million capital injection - Reuters",
+            "source": "Reuters",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1p1OUlBaC1FeHU0VjZqTUpPdDNkcUgyYXhLdjUxbnBtbUxSZUZFR1pTdHg0N1BtX0ZrYzZfMWNZMDdhYVdIa1M5dnlQY0hKdF9CTTJ4T1RqbXd2Mm5RTW9vM3dPVXFVb3hPdkFmellhek1FdEJIMzJWNzRJbHQ5cVpSUEVNQnQ5cGQ5R1hIb3RXa2V3Sk00c3psOGd1TEZDM2pWamtFd2tqSmtDeXdSRGR3eWRnOHZvLXc?oc=5"
+          },
+          {
+            "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions - TechCrunch",
+            "source": "TechCrunch",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNldoQWR3ZUc1X185amtkYlBLYkJ1c2tFTFRJd1cwMGxGUjVCVEVDN2ttenZXdnFkeEphOEdGZEZqRmZXWjljYjFZNGsxcmxScVpYUFlQVkZ4R2dRWEc1R2x3ZXNGZzJYMkVrOXBuOVVXVXk4ZG1kaHQ0OG1hWXdieWI2VGRKSE11RGFLSnp0V1Mwa0NhU1RrYVZjR2RpZ1R3VjRQOWlHMA?oc=5"
+          },
+          {
+            "title": "Google Expands AI Mode Checkout From US To Include Australia & India - Search Engine Roundtable",
+            "source": "Search Engine Roundtable",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc1ZUTE05LTVrZmFBc19fTVY5Q3dmTDFHZ1hYcVI5R1pZZXRzZnNOSUdOMEtiLVFRLWNxM1owSFBVR1BhSk80NmpNel9UUjZHa0s0QTZMLU03YTh3SDYxS2RvOXJjbktoSFN4bnJtTTdZRU1qM0QxRDM2V043RzRqczN2WjgwQjRWcWc?oc=5"
+          },
+          {
+            "title": "Thought Leadership and Research | AI Across Borders: What Businesses Can Learn from the United States and India - Pace University",
+            "source": "Pace University",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjBrZ1RJUnhmaWhRek5zLURnOVBjR3NvQXRmLVJMMlg0WkVZOXo0Wk5PaVF6cHhEZ3l6S01raVhHMDhfT0NpNGFuQmo0UXAtZ0FpZEZoQWhCWHJ6MndldlFXaXJUN2RNS1hNUmttZFoyQnlGS084aGpVLWRLM1NPelNwOHQzREFIeEZMQ2RDaG1SZDBtZ1ZQZzNPLXFuZFdlS1NJanl2eUhyWFVjdVN6YTU4UnNZbU5UaE9KZw?oc=5"
+          },
+          {
+            "title": "India could be relatively insulated as AI export growth eases: Economist - CNBC",
+            "source": "CNBC",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFFVdTczWHFIT1FDSjZsaGN3YkQtRGpfQUpmWDdNMkVTdWdSV0phVno4R1ZtMW1FLU4wSHNWak9yTTBaR2N4UnJpV0NWTzNtNEQzbHJRS2pXYXRyNm10VThON1o1alNRRkJVeXJDalNVVkpUX1pqSkZQTFRiTVRLc0t2OExqTzl4bHkzZ0IxX2VEZDJSMWpUMGtvR1BsYWhmNTlTTFJYcFhVMVc3?oc=5"
+          },
+          {
+            "title": "India Should Not Simply Replicate the Global North's AI-Labour Policies - orfonline.org",
+            "source": "orfonline.org",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHJ6ZHc0cHh4WWxaN2h1Xy1kbU85aHEzdk8wLXo0MDRXMWVDUW5MMFJ0bGdTNVNOczcwcEpEUjlMWV9PN2FiM1JmdVlFVjNqR1BkcjdZcWlTOXlKdExtYS05djFybWlhMmRQcDlwQ054SzJhSDlXdHdMWWlUQnVQNFF2eHF0bzBaQUVodzhMUUNpaF9QRDcwWTBnZXpiclE5Qi1oTV92ekstaXY2YUVV?oc=5"
+          },
+          {
+            "title": "Nokia selected by Neysa to scale AI infrastructure in India - Nokia",
+            "source": "Nokia",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlA5czFrcWtTSFB2bUU1cVRzZGJkZ0lwY0RhanNfX21VSHBLX1JlSGVTMS1ZbkFaOG1teUdCbng5VlFIeTRPeVo5MjVoZ25tVEdZYmxuWWp2dWNJS3dIa0NudHBUa1NkNWdOb25PTGhBZk5fMUNFcmR5LU5mREdEbXFLYTVPbUpVNXZ3b2pBZWktOW9kLVE?oc=5"
+          },
+          {
+            "title": "AI-led Pricing Pressure To Drag Indian IT Revenue 3-4% In FY27: Report - TradingView",
+            "source": "TradingView",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZU5kSjJkNVFoR20waWdtRmZRLWdibHNBU0xNM2U2TkxVOG1vMmxOa1BrdWR4YUYxOGtIcTBQUDFwOFVvUkhhaGJIRmd2QjBmMzFyNWthd0NDbnp1YUNwNkt4V1IyQlRjR2VreW9zQ0xwTTBEWHQ0YjZqMkxPSUotenJYYU5GWFZXaXg3MHRFQTRKVXZTcDhQUUhUc0hVVVRMRU5sbnhGTkdodFNPNUVZTVJpV182bFNHYnQ1V2E5WnZwY1E?oc=5"
+          }
+        ]
       },
       "world": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Globally, cybersecurity and AI governance took center stage as governments and corporations respond to emerging digital threats. The FBI launched the Countershift program following a surge in AI-enabled attacks, and Canada warned of potential online service suspensions due to possible AI-driven security incidents. In the private sector, Anthropic's CEO announced delays in model training to advocate for stronger guardrails, while energy and infrastructure deals shifted to support expanding AI data center demands.",
+        "articles": [
+          {
+            "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack - The New York Times",
+            "source": "The New York Times",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlNVajFaUU0zb29ZeVJISGg4UE1Ic0xFVFctRllSM1BIZW5MUWxpbFJaSHBpWmc4eGFUaUhOX3Q5ckFfUHVXeDBfUF9ycC1ya1NrS3ZCUEdLNzF4WmtDRHhXT1hKWnpUeVV3eWRxUENFM0JhQVAxTndyUjk5aEtvWHpheVFSSjNyRDJZZEh3?oc=5"
+          },
+          {
+            "title": "The AI Cybersecurity Crisis Is Here - Persuasion | Yascha Mounk",
+            "source": "Persuasion | Yascha Mounk",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Zbi1JRFJyYkxHU1ZEdXFNMzJZZHhPbTNvWkJWWWN4RERheVB1VDJwXzhkd2VyWTd3cFVYR0J2Vks4NjcyYUhaeTZxOGJOOXFFamw5Nmw5eG5NdUd3QUlTY05vcGQ4WXVvVXNuVE03WE84TEtNUDhtNk1B?oc=5"
+          },
+          {
+            "title": "Anthropic CEO delays model training, urges AI guardrails - Axios",
+            "source": "Axios",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5"
+          },
+          {
+            "title": "Opinion | AI Can Broaden Our Minds - WSJ",
+            "source": "WSJ",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ib0xXVE5qMEJWaURQSWJVUXdUTnpGYk50S1lKWGV2YnJGd01PbW1rT3c4Qmw3elZQbnZZODhOdlhocVZHbzl4NWw0akFzb1ZTRmQzQjVLWVh4YjdPMWFzUHExTWRqTnZJUFBRdEdn?oc=5"
+          },
+          {
+            "title": "Contracting Considerations for Agentic AI - Morgan Lewis",
+            "source": "Morgan Lewis",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ3kxN2FZcnhrZnc4Y1Y4UTl3S2ZnSUNOUHQtT3Z6RlB3bnl1UTNneVFyaUFPQ1ZTSERMR1F4d05uVXlLUmhsMEJ4WVBFTmt1eklzZm1ESXhpd0JUaDRqZ1dtZk5fN0dldGEwc2ZKVDVad210Ry1CNGhFcGZ1RXhXaHN1ZlVlVHJjUW11ckZTenFZNFNCVUwzYUU5QXpWalNNNEtUWjR2M3U?oc=5"
+          },
+          {
+            "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds - CNBC",
+            "source": "CNBC",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1meUVOT1NFSTQ2TWhfaEdfbkkyZllnNVczLXlyNzdnOHN1eXVGOXFKNUg2Ty1PbGVCOHozdVA2R1lVV3NRT0s1ZWVOdk05dDZ0S3AwNVJWZ1FIamlVZC1rTE4tVHpIVHJKMGxLMnFnTzIzemI50gF6QVVfeXFMTWI1RWc1eklkdU03bTllZElMYmc2dWoyRXdsY3RMNUt2MDVhOXQwSlJxWjNqS2wwem5VX2hkdXV5b3l1TW9vVHk4Z09ibkg4VFlEbVVtdEpqcDdYbTdocnJVaU5RZlpma18zNlVNcGhYMDBNYnpNMUc2Rmc?oc=5"
+          },
+          {
+            "title": "FBI rolls out Countershift program in response to surge in AI-enabled attacks - Cybersecurity Dive",
+            "source": "Cybersecurity Dive",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZW1SbnVYNmZLa3FkNGVqUUp0WlVydHpKSHpaSlZMQ3NLOUlyN05Gb3VWRExNZEV3aFNfalppSEMwb3VNOG52V3hBNGU5NHJIMWhuLUVUVkRhamE2SjNfS0FCVkowUkd3b0VPN0twT2xtaGlJMG1BY0hrU3pJWTVKUURRckpLcXI3VmRHUmZQQkFGcHQ3U2JXNFcwZGw?oc=5"
+          },
+          {
+            "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
+            "source": "New York University",
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5"
+          }
+        ]
       }
     },
     "Politics": {
       "city": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Kolkata mourned the death of former Calcutta High Court judge and BJP MP Abhijit Gangopadhyay at age 64, following his transition from the judiciary to active politics. Tributes poured in as his mortal remains were brought to the High Court and the BJP party office. Meanwhile, broader national legislative changes, such as the delimitation bills passed by the Lok Sabha, dominated local political discourse alongside discussions on political history and gerrymandering.",
+        "articles": [
+          {
+            "title": "From Nazi Germany to Kolkata: The Politics of Book Burning - Frontline Magazine",
+            "source": "Frontline Magazine",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYzhiRVZkX09Jd3RFUlVGTWszanE0Y2FRemlUa2ZNVEZ0Wm1VN0wxQWxFRVpaRGpPQkswbEl2QkRIX0ZobUczUlpYTzZ4OXJRNW53N1ZCZ0R5YnZpSVQ3aG04RVk2cUNOVlZmQnBySjB4OHpwQU1QNHllVzU3OV9rTXlTN3VPNDBFYW1sX3lxbFlIQkk2TVFMUVAzb1R6TUxESmJYVVNXOEtsY1Mw0gGzAUFVX3lxTE0zek9TSHRtQTVqdnlNNmZwdUJtaWkwRlpJdzE2N2d3OE5NWnloeGhhNG94eHJ6a1pFVUJJb2lFNlNaT3haU2xBdmxsZEJ6cmZvLUNNRHFzdFdjUTA3TGpjTVJSTXhtUmlkc05XcHdJdDFibTA2RlhqR2NiX2J6RDQweUNiZURHX280dTR4ekpTSElEOXhzcUxMcDNXVS1kaDlOZ0JuVklERzI1YjV0eVRhRlJB?oc=5"
+          },
+          {
+            "title": "Abhijit Ganguly: A bureaucrat, a judge, a politician - The Times of India",
+            "source": "The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTlXZkVrcXU0eWdoemFSS011ODlha1JReGNRVUl1N0R5NlR0Q3UtRXI0SjhDRlJxZGY3NkVvb3NhdFBzUjFVU2lzeGJ1aXZMQTh5NTVfOGMtOGZVdnlzc0FiUmZOZEVsNW43YjJCS0w2VnNrVWxKUkFSa0RaTlNWTWxQWXo4SWZLbWt5U2hsWkUyVTlKTGZya3ZFeDlpczJqTXl6SVVBY3RqbVRGd0FtU3g2YTY1QXZxbU9oeDB6LXcwQdIBxwFBVV95cUxOeWlnR2o3RWZGQzhGOFFOTTlLcVZwUUhETWQwR2RBUkVoa3BTd21Gd2dYY2k5cWtWRmxaTmRNbER6cGR6cTY3bjVJTmpfSi1HV1luZDZtamxpT2JoSkdDb2ZqTkctZDluUGdDR1E1RmJJMHhMVkhBZWlQbWJOOF9HYTA4N3JfTi1iUHl1UE5sUmRVQlJJb0VFalQzYVBuYlpIZ2tPbWZmNndrUFY5cUd2RkVqVnQ5RkF3X2UwdjNlNnZwdUFiblZj?oc=5"
+          },
+          {
+            "title": "Delimitation bill: Narendra Modi government's bills to expand parliament passed by Lok Sabha - BBC",
+            "source": "BBC",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93N0NWRldoMEhNaXhNWW56aWtQUm5OdWRveUViVjJqdXZQMHEzQ3U3UWRGV0NldUtzRFV5S3JLd0FYR3A5VnBndzM2a2RLTlZoS0tEVE5UQlZfd0k?oc=5"
+          },
+          {
+            "title": "Gerrymandering explained: The intriguing story behind the political term - IndulgExpress",
+            "source": "IndulgExpress",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVVJ3eGl2SDFYSjlEb0JjbDhVcGctWlY5bk9VMHg3eDJmUFJmbm1FYXV0Vlh3c2F3SU5sV2RiR2J6VzV4QkQ3bFlydW1abHdPQzhkX3ZPWXF4WEVUNTdVY0FDNXpUNGlUelhPSjZsb2tHVGFZX3lYUENhbUpHSzFhWDBVczNPZmoyazFlcU4zeUs5Nms2UTd4ZjZEeXVHTjhqT3B4YUNRZzZkeV82MjJ5UWYwdHBkVHF3Sk1vcEpjMNIBzAFBVV95cUxPRGZaQW1nSEtRSnJqclhCZmpPYTFaMG42Qjc0Rk1XLVpTZjJHSmd2djVLbUI3cEJ2UHRIMHN3TFpFWGN2RTJKbVNmREhrZHJFYTN5R1pEajlkTlM2V3NIc0xaVkJLQnBnNy03bndKMDJnVTY3blJ2ekxILVVyTFRTcEM1VUotbUZXSWZiNDN5NWdWWktpby1HWWVMZllMdVoyMjJ1WEttUDV1R2ZHRXhKNG00Zk8xZFRqMWRjUkdjMHI1eGRJRkY2Z0xvRWQ?oc=5"
+          },
+          {
+            "title": "OST Changemakers Program Builds Global Partnerships Through Collaboration with TCG Crest and IIT in Kolkata - The Korea Post",
+            "source": "The Korea Post",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVM1RxY1F6WEJPTENpLUFmWHBBUEtzNVBQcHVURDRON09QSy1haXVZNUNjWW1CYzd4Uk5nclBMaDlaRmNqTC1fbG94cnMyMzdvWU1zX1NVTlIwVkY3UFpqYWFPQ1VJR01JUEHSAW5BVV95cUxPc3FVbG9BN1hteFhTcmd0YWd2dnNNdGhMS2RCeEoyejdWV0xEcUtGb2Z0elZmM2tONXhzQ2JORDZXeGtaMk1XNmI2V2t2OHRoTm16amNvd1BVcFVVdE5ibVV6UFA4cmZ5ZUJiRjVQdw?oc=5"
+          },
+          {
+            "title": "Abhijit Gangopadhyay’s final journey begins in Kolkata, mortal remains to be taken to HC, BJP office - ThePrint",
+            "source": "ThePrint",
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV3hBM000WEZnRTlqZ0xzcURhYUp3TjUzd1lfVS16OUtvVmNIVjg1NHRQSjExeW9UWWNYZUVOWWVIeWFJZzBwelJsQmFxbGtsZ0VlZzFGaG9Hb0U2M0tBaFJDUzl0VzVxXzdsek5ONXhVWHdyMFR4cHdNZUZneGYzX29yLWdsNWQxX3hHVlJUTmhBOE05ZUFMcjVmZEVpVWpMVWtQeGRoS3RLeFZxMjN1amZCNnB0QXdqNXZHN0EyTnN0WHNhd200WEdPbXHSAdIBQVVfeXFMTmRGY3RrdnJmZjdfX29CRTgtZFJNU1RGWmZFQjFpZkNRN2xCeGNHd3g2V2NiTkh3QVdXUE55WjBVbnQ2Xy1nRXZzdXJkaE13cVRCR3NmWXdUbzU5ZkxVRi1xTVM0bmEzRmhwR0FybG9pZTllajRhc2t1QnBXOGhZaHI1aFpjS3lhOFQyN1dlZHVfR3FrV3lQRWNyZjUtYTFXRFBSclJnbGJKZUZkRmpWbU9TMlpmLTVwNDlfclJlU3BkWWdleHREcnd1aVJxYW53bFpB?oc=5"
+          },
+          {
+            "title": "Former Kolkata High Court Judge & BJP MP Abhijit Gangopadhyay Passes Away. - TRIPURA STAR NEWS",
+            "source": "TRIPURA STAR NEWS",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbGxiNWI0Zm9FYmg0WWNHejJhVkJBTU1xT2FoVmh1UDRVa3hyMHhha3dkYlAyLXhENHNyUFM3bUhUM0c5cDVOY3BWQWQycjNWTjNFal84bWlrNU9QTkprbE5oT2NMTk1WUURiRUJLeWFudi03RWlBX1JySUpkN3kzZWM5MloyQjRZVUt4QkpyZVVsejUzTllBOElhNjdpYzYtb2dFZUF4aw?oc=5"
+          },
+          {
+            "title": "Abhijit Gangopadhyay: From judicial battles against graft to the rough and tumble of politics - The Economic Times",
+            "source": "The Economic Times",
+            "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPN1R6RTFkWkZvbnRUaEdwbFByeE5DZ1hyVkx3TXlKRlZNajhzUkJTbDJWeWpjZGV0bWdITFo3NjduVXBGZ1pOdmJ2UTlaRGwzbS1JQldkMFJIOEpxRm9PbF9PVnF1UWJTSEhaTWkyT0VYLTk2ZWFGYUdIaHU5amhqRDRMM3lsRnd1cGFxeXpEQ29uZnZsTWhVQjV5b2ZoLVdhclBiWlRERGtOZFhGZEh6RUtMVUluYWFiWERUQTc4XzZLVmJBWXozaVV4OG1zZ2E1R2ZPZmJqMjkyY2NjUElRUXpvZmlpVWNPT2lQMHhmVTlEMTVwNGM2U2k2cjhuUmRBNUVhOU90VFlteWJ0?oc=5"
+          }
+        ]
       },
       "state": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Across West Bengal, political circles reacted to the passing of BJP MP and former judge Abhijit Gangopadhyay, widely noted for his role in exposing the state's school jobs scam. Political analysis focused on the evolving dynamics between the ruling Trinamool Congress and the BJP, alongside commentary on central leadership strategies in the region. Additionally, Prime Minister Narendra Modi marked Paschimbanga Divas, celebrating the state's cultural legacy.",
+        "articles": [
+          {
+            "title": "The triad of Trinamool and how the arrangement favours the BJP - The Hindu",
+            "source": "The Hindu",
+            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb1FWTnFtdjRsbkVMek5LS1FGMlV5UXhLZjM0cUVEUlV4WWYtSnJBcHFGejY5SHNnTC0xZy16MEpXNTdmVXZTeDhDdjZmeVNiN09oY3Y5ME5SLXZDWk9WeldZSFRON1lCcXFuSFpiNDF6R2x4VTRoLUlBU0swRWJ5RGplRk5tb0NXY0otU1VGTnczSGdNMUFzRVpub2dfWThnbWttc1I2Q3ZQTF95M3kwX2NZVEdqRmZzX0FuYW5UODVRdDZqZGoxQ3JWQ3RjZ9IB1AFBVV95cUxPYzRIZ2tpR3gySWlDakQ1dzVPSGdyLTNYNHNDNnpMcEdVN0dxMktSdGhmS004enFPSXZkdTVlZ1hiZXNkR0FwbFc0M0VBbHpfd1F4WTNUUXRFU3NvMFMzMzZFVzhPSmJVWlJvTnFZeDlWLVdISzRUNWtQSjl0dWQxNmtXMHNwNnA3akFFOWFYNzk3MGpHOHg1SlBHRklrVm5CZTZTX2o2NnhVUWd1OUZYanQ5Sy1WeURBM0RQQXlLN0Q1QU1lR0oxSlVGTEFYeWo5eTdjaw?oc=5"
+          },
+          {
+            "title": "'Amit Shah Has A Very Hands-On Approach...' - Rediff.com",
+            "source": "Rediff.com",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeWk2SE95Um4zRlBvZGxSU3pNZEtXY2ZRTDhYTEhkRmxSZVFtNklHMHRXdDVkREhacDNrVXg5NkV2YWt2Z1UtUDRZWk5STm5BVTBhZFZZUFU3cHdPWU5kM2p0LUhFS1EwRGZ4NlVSbkZVMWh3anBxaGowQlJZdURaZ25Wdzgwc0FxdmtlTG5JeU9GaTBJTVVUMUU4UTM5Z2RXeHpyLVBmb9IBqgFBVV95cUxPSXZEejQ5NkJWbFZZTW93TkNJNk9PdHB5cldYcV9Md1NwUnIzWW1lOHRCYlB1OVg1VzZ3dDgxUTZTZVNLdXo0T1pGNzUzY3d4UGJyWmw3bG84OEMwQkJnZ3pSbGsyNWx5aktudHNYOEcxenVnZTJoU1VKMjZEX0w0RnExdUlrTmtOTk1Ob0lBbUN0OGhjNktCOENaRU1sMTdPTUpHSjlZMmZQQQ?oc=5"
+          },
+          {
+            "title": "West Bengal BJP MP Abhijit Gangopadhyay dies at 64, was undergoing treatment at Delhi hospital - The Times of India",
+            "source": "The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQU8zaHBDSHEycXZrdDAzM09qSVhYU1FfWktnUDNHYWRCOGhJNjhkc2NVR191MmJHTjhrS0tkTjBjRkNhQWJIS1ZGMzYtRXRuQTZfcFVfZ0prR3c3UEVHNlE2YUZ1TjZPVDBJUGlOeGtXQU13QmhEZnlJSUZfbVZod1d4d0JqMzhwaUZUNGRIRmhqaklWdDNoNVd5UFRodXpTTXk4NlJFR1dnZGpvTUhjaXhYRFlNZ0hsZ1lMNTdBbGLSAcYBQVVfeXFMTlZZTkdXb1FWOVQwaThQYmhQUFFjTXl0QnlqRUdXdmRBMERMVUJFZU9UaE1PWDFzODFQWGxXbGd4dWFwYVZoc2NxNzJETE9hV3JLSnhMVEdMa09ZdllBd0Q3dWJqR0stWUN5LXBKLWd6YkwyT2NMU05LWDBiR044ek1ELVluaEtGTzRsRG5rNFo4SjhfeGd0T2JtS01fVDVJZl92amtIY2E5TTBDMWtOY3pmV3V4bVctTHlDTEJZS1pUM3VQcmtR?oc=5"
+          },
+          {
+            "title": "Abhijit Gangopadhyay: Judge-turned MP who exposed Bengal's school jobs scam - Business Standard",
+            "source": "Business Standard",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb3VDekRMSTczWXJmMDYyTFctTzVack9MT05NRnB2eHlMZGNubmVWaXJTX0dUOTRJd2cyRkJLSzBubWlFMU55LWJqQ1BUcVYxRnJlcHdQSkpkY1dxZWdJdmtPcWVoc21vQXVtckE2OHowUFpOSmpyaTRwODlkTUM0cG5wcEZ0OUhVY09mQlNpVmUtNUpjaXhHbmdnSXljaGFsOUI4VnNOYVNjakZTcjhrR0NYQW54WmhyeTRpOG94UXltU1RsZURNWVAxU1p6S3o1ZS0wLXBR0gHbAUFVX3lxTFAxVVRFS21GWVIyZnpHSFlQck9qZHF6SGU1WUs5WmZPMTNJeF8yc2lvNjJ4MTFsTGRFNThlNWRaZnN1MThPWnJwZHg0Z2ZtTTVydnFTVF9PTmxWTmZic0dab0JVWW9ZNHdiYV9pOFdQMjlNVXJERFRXZS16VjNYbUhvMEZieXFfY2NpZnRKaGpBN2F3ZkNBV3JaOS1CS3FkeWEwbVdvUl9lZG5OMTRoaWJYZ3Q1SEFKd0RSb0ZwdnFiYnpIVTFVVVg4ZGVvbDliVWZJY0dqWUV4bW56UQ?oc=5"
+          },
+          {
+            "title": "How West Bengal Is Revolutionising Farming With Drones - Rediff.com",
+            "source": "Rediff.com",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcThKYmdDc2JXc0ZCZW81TEc0SWxVYnJoWl9WTzZHajJ1RXBHN25JeTdQVFhXeUNBZU9hV1lJcGhTdWlZMHI3UnRvckhBSFQtQTkxSlBxZ3lBdTZoTnp3ZXo5cUI3REtFR1BCNkkyNVFaLUNMamlibDVDX2c0OXpka0N5RkVwbFdXV3hnZjdkTXpxOWVzbVA3RlduUzlrM0RwMHlmZ2JzWUnSAasBQVVfeXFMTml5NDVndWhEWUtTSU5OSXR4VzA2dDg1dXU5RFlxV1ZHMUtVMWJvajU1bXdaY19wMnQzNlFpU01Ia0lVc1JNbU5zaHdjQzR0WVY2M3FmeXRJOWktWXV2SUU3bHRRWVNXcUN2SXJVd3REaUN6RUQ5THR2SXI4QlhYZ1B6bG9ObmdRMU5UOXBsVkc0bGZESG45QW9VbjJnTy13LVVSREVqMnpGbzk4?oc=5"
+          },
+          {
+            "title": "Former Calcutta HC judge and BJP MP Abhijit Gangopadhyay dies at 64 - India Legal",
+            "source": "India Legal",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN18zTjhIcnEtLVkwaVlmdzctZ0pTTUZUYzBLR242ZFB5YndFQ2JZQUFPaTQzYnZieFBOVUt6eVAwWTZvaXZkMHZ2MEhMa1BVSGFuVXIzR1h2dHc0Q0Q3M1o3eC1mWGJ4TFdxdDAyTE9xQ2ZTNWotNVZXVmx6SVZPWFpmd3dxd2V1QnpSSlVGTEFfR3lPQ29pWEhFeExjbXZQYVIxamJkNGt0LXBGeTYzdGhYdzV3UzhaQS1GTFVlUDZKeTJfa19hUXlVQnBEMElqeGh4WU1R?oc=5"
+          },
+          {
+            "title": "West Bengal BJP MP Abhijit Gangopadhyay passes away - FlipItMoney",
+            "source": "FlipItMoney",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZHhTQ05WSkpJVFJjN2xvcUcwb055czdsS1VyQmJFbHhWbnhySkVWcEpxWUVRcjZlczQxVnpLX0ZqakNTTzJ6aFRKVzNldVlFNUZEMllIbUI5TGtSQ0Z0WE1zZ1ZCeE43ZmhOVmd5eUswZGEwYVplVnY5ZlVyMmlHQXZQZE8?oc=5"
+          },
+          {
+            "title": "PM Modi greets West Bengal on Paschimbanga Divas, hails state’s rich legacy - DD News",
+            "source": "DD News",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWTI5YnduYjZ1Q2Z0NE9ZX0VrSm5uWEM1TU5reS1wMmREUG1XSzMzdEJDV0thbzhDNUp2SnQ0YzhvZmtrNEJnZWN6aEloMGN2TC1yV0dVMjFlQzNBUmtjV0JKX2tSM2tzX2VTcXVDUWN6UzY1ZXR0dUg0QThhYlJaaGhUUVZNOUZmYVZwcHNtcU9vM3ZlY0tSNVpCTFl0LWt1?oc=5"
+          }
+        ]
       },
       "country": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "The Indian parliament's lower house approved a major and divisive bill to expand the legislature and redraw the national political map, securing a significant legislative win for Prime Minister Narendra Modi's government. The legislation includes provisions to reserve a third of seats for women, drawing widespread domestic and international attention and debate. Critics and supporters alike analyzed the long-term implications of the electoral map overhaul.",
+        "articles": [
+          {
+            "title": "Indian parliament's lower house approves bill to expand legislatures in win for Modi - Reuters",
+            "source": "Reuters",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbDFyOENPQnZTZHhnTy1LWFkybEk4Yk1uQVhULWRYT29mcjNkRkhPUUN3WUhrOFFfQUNfZUU4VDVPbzF5d0pfQ29ST2V3eVh3Vi1hNF9FYld4eWZZeG5tT3loN2dnc2hyQkpUTnQxS3FOSkFiWEJJaTFDZ0cyTmVnV2h4RTMxNklLNk9ZQ21aSVBWVThNTVprMzBmcHZDT2h3OS0yVkl6aFlvS1VtNFN4MHFJeU1ubTlfRlFXNmd5U3Jtd3hmWmVN?oc=5"
+          },
+          {
+            "title": "Plan to Transform India’s Parliament Passes Its First Test - The New York Times",
+            "source": "The New York Times",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMEkxMGFuQ3NKWnl4RFlRckRYSG1fcHVYcklGRjlLZWllT0NhT0xuZ21lSVJKMFc0TUs2REZLMWx5OVNoTUd1cFhmWF92SU9aN2hLc3dkRnRCeVYwSWVJdnVnVGVxUGdfbjNRNnI1Q0ItdVoxcjFZbHBteWo0Zm9RLTZ2anNNYkEzM2Q1cW9KS2s4QlpwazNHYWliZVlSVHM?oc=5"
+          },
+          {
+            "title": "India’s lower house passes divisive bill to increase number of MPs and redraw political map - The Guardian",
+            "source": "The Guardian",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVElWQlphMHVsT2pxcXJpd1Z4SXpzajBJNVE1TzJQRC1uTTNZZ0ROMXlWYlpUeDM2bGlUQTJIQl9nZU5Fc2RMNWFweFdHUVc3MnB5dTUxX0JSQ01DbEdBY2ltQWJnNGp6OXUwNlJNNlVlNTViSUNEM2MyVmc1LVhBMlFOdDN6QTV0dklBcUczcDBSUVhEb19Bc0NTN195MGhTWnJSVkFHZjZpZlZLUXc?oc=5"
+          },
+          {
+            "title": "Why Modi’s Overhaul of India’s Electoral Map Is So Divisive - Bloomberg.com",
+            "source": "Bloomberg.com",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUjktQ3NVQjlCS1NqY0ZjdTk2ZlFiTkppY0NMSkZReENFU19QakhXSzJWNlhibUlNYkhCd29iaFdxMUtXYUxya2FNVTNReUQ1bGxmWUdaUWlLVjFBSFd3MnZHcVhmZmhrcGIyQTFUMFlqUEFRdDhXaXFkYXIyU1dUNV96VGJNMTAwN0ZBQWVlVkpTQlNYNDJURjF1cTdUYU03N1ZoRm5TTlUwa1NUMmw1X3h3ZWhEU1RPSXo0?oc=5"
+          },
+          {
+            "title": "India Votes to Expand Parliament, Reserving a Third of Seats for Women - WSJ",
+            "source": "WSJ",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFZ5OVduN3BLLWNpd2lnZ3VqbExYRGhQVzJNRFliSWNqUTVVRHlOU2lwTkdVeWRZVjNfTmVpeTloMTI0QkplaGNyOGVVdGRBUU9IbGcyYXctUWh6UTk1ckJBZWVRb2hxbm1jdDlYak9pTmhXbHFFbjJEMkdDS2NldjdTcjFOaFRvWGdQNVpjYTRvaFJCVF9RbGdHcGpFOTZaOVY1OVd6Q2pib3QtNHp3?oc=5"
+          },
+          {
+            "title": "What Modi's plan for a bigger Parliament could mean for India - PBS",
+            "source": "PBS",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcnZuTkxOSHpPVHVaSEVkWHFqVmpoaHkxSmt0UmdwSFRMaXJ6UHU4MVRLS3o0T2NORUpETmJOMElid3kxd2cweDNFR1JSdXh0WXBoWVctRkItNHJhQ3FBQmo5NjJtZHFjQW9VOERpcXFxODl1WG81eE9MYXZmTjBnUTlHSzJZcHlkRFJPSGJGRFJGSzN5eHUyUXBwa9IBoAFBVV95cUxPME4wWjBZTHVLeGM5UTY4Q3dreGx1c3Y3Q0oxSUplQnBGRDhfbTlqSjhzZGIxRWJCd0M0aEFIb05mUWtTTXhfVzA1ZENpMU5QVS1vMHpXYzRSVHRhcDVTekNVWm1XU0g3eUgycUxsdjVRS21ERmlZeFRBeHdScUZOVnlDcDVQUm50LVk5ejJfRDdVcU1JZjNlbDFMaWZRUGZK?oc=5"
+          },
+          {
+            "title": "Indian home minister says government will not influence redrawing of constituencies - WTVB",
+            "source": "WTVB",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmFJek9TMks0SzdUTE8xanRiRUZUMWRVZEx0MkRuUmdSM3hXcHdoZm9YVXozWVNiYVFGQXVLLTI0TXlHYWJGVGNVOUNablBhbUdSZWFtRFhPbndvTDFNRFpyMzhmZ2hZdGhSdzZZRGtCcWtJdkd6aTQ5R19kUzN5Qmo5azF1T2F0Y21nTGJTOWNlbkFEbTBrTmdZbGRCNFFyaXBlYlFtdDJsRUFwa1JUVWhHSTQ?oc=5"
+          },
+          {
+            "title": "How India’s CJP movement is shaking up the political scene - dandc.eu",
+            "source": "dandc.eu",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42MThfblF4cUI1WHBiQnNBLVUtTWhrN0RDTW1ROFpGbXhhY3ZHb3l1RlI4aW8tM3V4eXpYUG00OHBQT0ZISFV0bUt3TzFVbzdyV1BBSnctd2lQcUpJbzFWWGFkSU0wLVE?oc=5"
+          }
+        ]
       },
       "world": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Global political coverage over the past 24 hours was fragmented, featuring regional developments such as former U.S. Representative Louie Gohmert's federal prosecutor nomination and debates over artificial intelligence in California politics. Discussions also touched on local naming controversies and newly published literature on political history, suffering, and public policy. No single dominant geopolitical event overshadowed these localized updates.",
+        "articles": [
+          {
+            "title": "Politics | Local, California, U.S & World Politics - ABC7 Los Angeles",
+            "source": "ABC7 Los Angeles",
+            "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE84UUlxX3ltbEVyT2dzVERPMjZDaGxXbXlacHY0SGhpendJcU9QbnM5SVN5WXJqS1QwOGJTVnZRbw?oc=5"
+          },
+          {
+            "title": "Politics & Film screening: ‘Commanding Heights,’ Dec. 2 - Marquette Today",
+            "source": "Marquette Today",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPalZlSDVyc21aRGVHTXQ0MVA4aUhUcDRKVmhxdXJMQXdFdUhxMW1rN2RRdTFGTEtCR2tBMEpreFNqeUFPQXpnaTdPOGJneUFiOF90QzU5Tjl6RnhURjlLbVotcmpFMmNHSzNyYlNoLXRVWkpaMldwN2NIMVFfR2J0NlplRE5TMXo4VExaU2JB?oc=5"
+          },
+          {
+            "title": "Artificial intelligence fears and profits play yin-and-yang roles in California politics - CalMatters",
+            "source": "CalMatters",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTVNKOHVZY1pOLTA3ZjE1OXJZNTJGVVBmS0gtNjFoZ0Q3ZVNITERCZFVZV3g4U1JLM0RaTXpuMzVsUEhFbjBVRzd2M1pXemh6MGdkbXFJSDFjdXZLdTJqTEV4MkJzUnlDNXpmRGh2RnZKNWNkQkhzdFg5SzI3T3pvZHk0Y1p1WU41UjczM1B2RnBlZ1NFZ0Rr?oc=5"
+          },
+          {
+            "title": "Santana: Rush to Rename John Wayne Airport Is Pure Politics - Voice of OC",
+            "source": "Voice of OC",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaUpBYWlSanRaVE1xT1huM1k2d2hjQXdON2lmR1JxZDdQamNWRDR6U0lNSDNQNXhGMHAyZFUyN1IxMkZhREhJZWduVXpOQV9pS2djZDhydnE3V01VMXpLeGpWSktjN01JU1hCdHFTWTEtbXhrYkN4cVBLWmZXZHhJdXhSaWNMVHNUT3JYcWRWOFFQMDA?oc=5"
+          },
+          {
+            "title": "The best history and politics books of 2026 - The Guardian",
+            "source": "The Guardian",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVI1bWtfUmR1ZThWeHJ3Z0dreXJXLTZTMkF4QndmN0NxRDN5dFlBMXNQNGVpWXAzSkhWVXhILTRKdlQtRlk3Z1VxeUxNZEtPN0d3Z0VZN2hmdmd1Tkx4UzBldmpNRmdES3prVHV2dldrWG1RUkJyN2JlRE9UZ0d1RmxydGU2R2gxMTBuMXRNR0tqLWc?oc=5"
+          },
+          {
+            "title": "What Was Climate Politics? - Phenomenal World",
+            "source": "Phenomenal World",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5LThKMXFrM2tmNTdkN2ltZkF5NlJKa1NVU1ltZWJmT0JQZmU5SDBQQ1ZvczVzV0dRcTkzOWhLU1hjdUlYNFM1RElJb3FxRjF0cFhHYm1mN3owa3dRVzFlQThvbnRadHJZN2YydllObjE?oc=5"
+          },
+          {
+            "title": "Traumatized: The New Politics of Public Suffering by Catherine Liu - California Review of Books",
+            "source": "California Review of Books",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2U2S0dDeFVNVTBySHhuSk5hc0djNlgzQXFkWi12cnpINWlTSU5Oay1jQnlxMC1aS0lGTUJTMUVmbjJUMlhZdnZCcGNkNWlHdkNPMFhuUEJ4d3VhcXlyN2dUek1BVVdrQTVWMF9PdUxUeVowcUw0M3JnZGQ5elNsbEhsekJoMHdRRTlndnJ3?oc=5"
+          },
+          {
+            "title": "Trump nominates former U.S. Rep. Louie Gohmert to be East Texas’ top federal prosecutor - Houston Public Media",
+            "source": "Houston Public Media",
+            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQzNnSUJua0VEazBOdzVYOGJZUVQ4MjhlZjhfcTdRVG1FZE1udnYyQlNIaFBuNnM1dDFOeXRKMlRhUnZ4dXZ5TVZoMS1aRjRTT0VHUXFNMVpzZ2o4RlJfT0dfbFVoVGl5ZEpzemtHNXZRNXFnM2JVLVNQenVDSDdTeDFyWkpld3UyWVlGbmxuUm1WWDItSlVaemcwRjNJcmdSaVZKYUd2cFRrcllmVmMxSk0yUi1vdEFiXzFkY0duNU5SUjAyNlN2Q0JhUnI5dzdqSHBjRjEySGlVc01ROG9tU1dfeWJ0U1JzSlQwWEZrb1pIZ1NETHdOVm5oMNIB-wFBVV95cUxNQzNnSUJua0VEazBOdzVYOGJZUVQ4MjhlZjhfcTdRVG1FZE1udnYyQlNIaFBuNnM1dDFOeXRKMlRhUnZ4dXZ5TVZoMS1aRjRTT0VHUXFNMVpzZ2o4RlJfT0dfbFVoVGl5ZEpzemtHNXZRNXFnM2JVLVNQenVDSDdTeDFyWkpld3UyWVlGbmxuUm1WWDItSlVaemcwRjNJcmdSaVZKYUd2cFRrcllmVmMxSk0yUi1vdEFiXzFkY0duNU5SUjAyNlN2Q0JhUnI5dzdqSHBjRjEySGlVc01ROG9tU1dfeWJ0U1JzSlQwWEZrb1pIZ1NETHdOVm5oMA?oc=5"
+          }
+        ]
       }
     },
     "Economics": {
       "city": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Recent local economic headlines in Kolkata are thin and unrelated, featuring isolated items such as an academic award for an IIM Calcutta professor alongside broader national and regional retrospectives. There are no cohesive local economic developments reported over the past 24 hours.",
+        "articles": [
+          {
+            "title": "IIM Calcutta professor Somdeep Chatterjee wins Mahalanobis Medal - The Times of India",
+            "source": "The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTTEyMGdrV2VJcGtTTTc3Q1ZEZlIzVHJJZk1qcjNreVdtd0UxM3BtNHJscTd2LTBPemJoY1FuS0hVa2xVOEwySGxWdU5GREQtdGhfWE1jTHZHX0VoVjRZc0FNMHZGZ05jVGVjSnYxb0pOM2NNNUdOTHVDWG9uZktoRGFVc2h6U0hIN3F3NTRpYkktckNaWjVpNFNSSXEwUkFCTWxoWHA5TjJkcG5KWXlWbjM3c1F1Tjh5aXpMRnN0aGwtQ0NHeXFTcjdaV0FDTEpBUUdLanpn0gHbAUFVX3lxTE5xdXZZWkZtakFxVC1PYWsyNE9hSzVoQl9aQ3lZM2tid0Z4TTFKSDdWUHNlcTV6cE5ZV2NNcWZILXdMak5kRzFDblNNUFBlTFVqVmdLNU1neWtYN1hzYllYX2NaRVJMTnVpMTl1a3h0ckpMaGNQQVBxbklqOWl3bjllb01KeS1xQkREUVdCQ3VhbVhWa2Q0ME43Rld3cl9ISWM3cHRJWFBrUzB5Y2xsT0pzT3VoMjNuRHFjUW42Um1FNERPVExVeTFZMXZvTjAzNVNZYmlyRDQtOXQ5TQ?oc=5"
+          },
+          {
+            "title": "From Skipping Economics Classes To Winning 2019 Nobel Prize: Abhijit Banerjee's Unusual Journey - NDTV Profit",
+            "source": "NDTV Profit",
+            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPd0Y0cVUxUHBCRzRkR09FVUY4V3k4MUJ3Vk9UTFduWXpKUXZTbDZBZTE2RzRSNm82b1RjT1dISzN2b0NEd29DRkttYXZNaHFpMkE5cFUzUFc5TlI3NklOcHFGODR5V1N4SkxwdE42S1NTdFJUS0MwQnpNZl80NUszNDZ5ZXFrTEw1NE1mYVVQYkwxV180WW9XdjRoRFVabGJCNFg2Vm44TDh4WGwwTHNKa2hTM2tFTmZmaXV2RnZmTzhGbm5TSUJKWjE4Ynl1M2RrUnE2RTFpUGI1QdIB4gFBVV95cUxQdjdNSjJ6VHhjOG1YVy1MOHQ4Vm1XRkVQTkdBd294eWtRWXNtUnIwa0Q3UkxTZVdLTnhweExyM3Q2SDQ2bkhEN2JUdGhFTktIaDlveW5VUE5JRDZtTjk3dERMUXNEMkRfNjdsS0EzM01qOXJoSDhMbFBtZHM3c1ZGVkczLXFLUU12TTUyaWtha1oxalN6REtxTEY2U2NzX19RWWRYckpXWThpMnlkOUtieEs1ZjNOd2hMRklWRUlIT3duUFlZQXZWSVh4cmNJUUVZZ2kxOW54ZVhLazlXMEQydWd3?oc=5"
+          },
+          {
+            "title": "From scripts to screen with AI: Bengaluru company EloElo Group wants to change the economics of content creation - Livemint",
+            "source": "Livemint",
+            "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQXp0b2tPTksyTUZfcEtVT2pOSkVFSUVHY1hXMVo4Zm9SNHJDcjNTYkVWNzh5VlNwRnRXWV9yN1FwUzZjTlBTUnN4VVJzbTJjbjZ5c3BKaVA2aHRReEx4ZTlCcUFhaVkxT05DWmlsZ0JTcDMyYUdTVWZhNE5aYUZWLU8yUm8tekFjUlBGTTJBeEROd29vU2tTVjEtaUVITVZUMjVnSy1wZ1l6ZGRubkxqaDYwYk1KWjlCZ1hodEd2b3lyQUlVMXBtemVWamVkSEFQdG1wTVU3TGtOUllXUWYybF9mcDhmRTZoVkxCN0lTTFR0T2VtWFJmSmFjNWVwNG9wOEFmNUN30gGGAkFVX3lxTE9BenRva09OSzJNRl9wS1VPak5KRUVJRUdjWFcxWjhmb1I0ckNyM1NiRVY3OHlWU3BGdFdZX3I3UXBTNmNOUFNSc3hVUnNtMmNuNnlzcEppUDZodFF4THhlOUJxQWFpWTFPTkNaaWxnQlNwMzJhR1NVZmE0TlphRlYtTzJSby16QWNSUEZNMkF4RE53b29Ta1NWMS1pRUhNVlQyNWdLLXBnWXpkZG5uTGpoNjBiTUpaOUJnWGh0R3ZveXJBSVUxcG16ZVZqZWRIQVB0bXBNVTdMa05SWVdRZjJsX2ZwOGZFNmhWTEI3SVNMVHRPZW1YUmZKYWM1ZXA0b3A4QWY1Q3c?oc=5"
+          },
+          {
+            "title": "Pradip Agarwal: Advancing Global Talent - Outlook India",
+            "source": "Outlook India",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSkJmb2NTVHczU25vRkJ2ZFo2RWFyTkVuRlRCaEpHZWk3a0k3YVlQQy1rUzBQb3JGeWdQNWg1RkdvVURyVml2bmpTVkFDZHJGaHlyMGk4TFZlMTFtWWtuWU9pc2ZMTnlVai1iVDg3bTYyNzE3TDhKSEJ5ajZObnlaTzh1VW5UVlNCeVh0a25tZ1NFSmZxT1NYd1k1TTVOQdIBqwFBVV95cUxQbTZmZnY5MXllVFNyZ2NMZkttSDVIUkloVGRfV0VZWEpLbDd1OFNrTHJmdXlsNk13Q09RaUJkMWxCWGw4OTlMZHV1R0hwSE5IMTBObjJ6VXZ5VXZPNWlkSm00VEVfSWVkOTNuR2pKZjFQNDNxbU85R01aMHdIbk4zNmt0UlFiNUYwQkFnWjdsWkZYdkQyVnFZa2RiUWJRSzlmSXpuSEs0bVdpUTA?oc=5"
+          },
+          {
+            "title": "Philippines Urges India, ASEAN to Co-Develop Technology - Wisevoter",
+            "source": "Wisevoter",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjgwajZlYVZqWDhBQ0NKTnM0ZTNTRVZTTkRiUGJ0UThqN3R3V1ZyTDBXclRBS3kwSFVURi1FMVZ3SXMwejNHdk9FRzMzd1dVeVFDanFvQ0ctSEctYXBRSXMwM2pTekloQXVvZUdGOVNKcFltYXVNZ2RKRjV2dm1mU3ZfcmlQb21lZVozdl9ia20zUHJE?oc=5"
+          }
+        ]
       },
       "state": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "West Bengal's economic news is overshadowed by broader national indicators, notably a significant surge in India's November GST collections to Rs 2.16 lakh crore. Discussions also touched upon agricultural organization gains and the broader macroeconomic impacts of national GDP growth.",
+        "articles": [
+          {
+            "title": "Farmer Producer Organisations in India: Beyond Numbers to Real Gains for Farmers - Countercurrents",
+            "source": "Countercurrents",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYXBNUjRFTXRSa2JIZWJDMjFDX2VYTUZ4T0dHZzJvbmRIYm05THp0VEhKMWY0aVMtQmNOcUFQNHJnQUphNEdwcjZXQlhfbUFkQ2o1NzJVLVJoZVZpcWdWSVNDVUYwa1lSUDk2TU9oNE9CX1pJV1BpMTJSWWlrdXY3cXM5Nm5XWElLWDlwbGlpeF90SWJUNjZMZEhVNkhDTU1vVXdvc043NGI3SlRMNGNUNTdGQkF4VG8?oc=5"
+          },
+          {
+            "title": "Other side of GDP surge: India’s economic growth party faces interest rate hangover - Telegraph India",
+            "source": "Telegraph India",
+            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeUdhbjZFUWR4Y2tvaVA1MjY0cTBTcThaVlZyeldVZDRDY0VrU25SQ3lyN09rc3ZmcTNJLU1mOXJSMWlaS2Q4TVUzUlo0ZlZwN3VOeWVUYVRuSWZCU0tqSFN5MDdvNFFNS3ppbDJodWZ5RXVUamp0QWIzMkktOWI0Y3JObVJQUGJiU201dFVjc240Y2ViX3ZLM2wtR0xXQWkyZHJENjg4QmFhTmtLUnl4dTZqNzlwRmh2QWVueGNORGlTZnZ0U0JqaldkQklyWmhURnAw0gHTAUFVX3lxTFB5R2FuNkVRZHhja29pUDUyNjRxMFNxOFpWVnJ6V1VkNENjRWtTblJDeXI3T2tzdmZxM0ktTWY5clIxaVpLZDhNVTNSWjRmVnA3dU55ZVRhVG5JZkJTS2pIU3kwN280UU1LemlsMmh1ZnlFdVRqanRBYjMySS05YjRjck5tUlBQYmJTbTV0VWNzbjRjZWJfdkszbC1HTFdBaTJkckQ2ODhCYWFOa0tSeXh1Nmo3OXBGaHZBZW54Y05EaVNmdnRTQmpqV2RCSXJaaFRGcDA?oc=5"
+          },
+          {
+            "title": "PM Modi set important tone for India-ASEAN technology cooperation during Manila visit: Philippines envoy Ignacio - Big News Network.com",
+            "source": "Big News Network.com",
+            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTU1jZTJVRnFPSnZkWkp4OWRpODFiZWM1ZFFXaS1HRUpnRXp1NUFzRnVURURkaTBTNWtGVWxCLVUwWU50SXprYzVPaHJMeUxJSzVEWUNzTDFIT2x1OHBsYWlzblowaHE2ZjJmVXNVU3Q4YkhWQWRvLUl5QWtaU04yckJnb2QyX3FFRklkOVhwT0YtVnRNQlBSZUpJd0ZmY0dHdjBwY3B2VGZ3YmN2eWN3SnNuYW1hdnpMRkxpOG9SRVNKMjFRaHJXX1Jzei1wVEtVa1YxclpTODJ6QjRTa1ItQWptRnZFOHpvOTQ0am9R?oc=5"
+          },
+          {
+            "title": "Philippines Urges India, ASEAN to Co-Develop Technology - Wisevoter",
+            "source": "Wisevoter",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjgwajZlYVZqWDhBQ0NKTnM0ZTNTRVZTTkRiUGJ0UThqN3R3V1ZyTDBXclRBS3kwSFVURi1FMVZ3SXMwejNHdk9FRzMzd1dVeVFDanFvQ0ctSEctYXBRSXMwM2pTekloQXVvZUdGOVNKcFltYXVNZ2RKRjV2dm1mU3ZfcmlQb21lZVozdl9ia20zUHJE?oc=5"
+          },
+          {
+            "title": "India's November GST collections jump 27.2% to Rs 2.16 lakh crore - The Economic Times",
+            "source": "The Economic Times",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeEwwbEEyVExhTmVlV1gtQ1hxNlVJM3BqTTlpU1djMW1CUmYzcEhFMDlza0JVQ1RHSE9Xd25hX2lVYTRJck1Jd01tcFNuVDJfcFlsbnhiazZKdGlXZm1GTkdlbFpFQ0dJTDRTamVwaEJRem9KYV81YVluaUdjaEdGQ2x2TFRucDdpcURNNE5scHhGSjVDR3VFaWxRYkE3LTJDWmtQVHdXVFpWZUJKRlFjck5ieC1LbGVtQ1pKdXZ6MlBWeXhHaGxLdVJ0bDZxeXZ4SzJoadIB2gFBVV95cUxNUFJpTURxWnVWUGY4R3EtWlJJNTFYSUZXbVRrWV8wNy1CS21UVWk2MjdYMlZtbHFhWmV5cVgzNW5Lc2FySjlRVVIyOEt1aGFPbnRlMHNNM1U5dzZuQXdJODRaZ0hrX3N4ZVBjZWxYRGhSQXNSSlY3OE5fNmFtXzNLcmctdnNBVkFERUwxbjNKVERIMzBQcm5PWTJFTEpKRVcwZnFNVW1jVGpJXzNScndJbXZ2LURlT0J1a0M5S0FlanZQY0l6OTNqdVRuXzNFSHBWbi1uYWlOV2ZHUQ?oc=5"
+          },
+          {
+            "title": "Delimitation Bill decoded: How India’s political map could be redrawn - The Economic Times",
+            "source": "The Economic Times",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPX1hyNVNfMkU0MkFRTnpib1R1MGtiekxnWFpCRENYOEpOS0ZhcUlLX3o5Rlpua2wwc1hCUjNWRGU2MTNJcUhwUVFKNlhmWlRlLUJYcXVnTjJSTUp2RF9NdkVGUno5dFdSdWZRWDJ6TEp6NHp6ZDBSTjAwdTN4RTJoQnBkcktsMHVyYnZQS1NfOUo2X0U5SzU1aUo3U3FrMEctU0QwOUZ6NHRjYjlHM21Jd1M4ZExRUW45UmhLaUlzMWhMQ0RJZWgwNUlXcDhRZElqQkJqYVZiRDRTOUV4SHNhSkxmY2rSAeQBQVVfeXFMT19YcjVTXzJFNDJBUU56Ym9UdTBrYnpMZ1haQkRDWDhKTktGYXFJS196OUZabmtsMHNYQlIzVkRlNjEzSXFIcFFRSjZYZlpUZS1CWHF1Z04yUk1KdkRfTXZFRlJ6OXRXUnVmUVgyekxKejR6emQwUk4wMHUzeEUyaEJwZHJLbDB1cmJ2UEtTXzlKNl9FOUs1NWlKN1NxazBHLVNEMDlGejR0Y2I5RzNtSXdTOGRMUVFuOVJoS2lJczFoTENESWVoMDVJV3A4UWRJakJCamFWYkQ0UzlFeEhzYUpMZmNq?oc=5"
+          },
+          {
+            "title": "Mediator Qatar says efforts ongoing to revive US-Iran talks - The Economic Times",
+            "source": "The Economic Times",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS09jY3FiV0xjVjdaaGdJeTNNcldwSUwxU3hpeXM5N25RVnBsd3RSbWQ4MFowWnBVeTVwSGJjX1lyQXVlNzlBVlgzcFd4T2EtRnVJTDU4SU5uWDR6V0FpUFhXS1hDdFdQNWx4WFBYSy0tbG9ER1BadG8tVWl5aWNpZUVCTmxBdWVtUi1xSlJWOEhwV2UzVHhpMDlzUEp4SHRfNDJTVW5maTV4Rm82c013eEItZVpGN0s1Z0cwWHhWUUZqN0dOZkhjQnZ30gHKAUFVX3lxTE9LT2NjcWJXTGNWN1poZ0l5M01yV3BJTDFTeGl5czk3blFWcGx3dFJtZDgwWjBacFV5NXBIYmNfWXJBdWU3OUFWWDNwV3hPYS1GdUlMNThJTm5YNHpXQWlQWFdLWEN0V1A1bHhYUFhLLS1sb0RHUFp0by1VaXlpY2llRUJObEF1ZW1SLXFKUlY4SHBXZTNUeGkwOXNQSnhIdF80MlNVbmZpNXhGbzZzTXd4Qi1lWkY3SzVnRzBYeFZRRmo3R05mSGNCdnc?oc=5"
+          },
+          {
+            "title": "Rajnath Singh urges DRDO to shift mindset, adapt to disruptive tech for defence push - The Economic Times",
+            "source": "The Economic Times",
+            "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaUF4cVZDSUltX0tIejRFZEVZdlR3YnhIX0pXb0JCeExOR3R2dGdkWVBtek9nVm5CNW5RUXl2OGo3VXU1RFdWcmRISjRzRkgyR0lwWWQzYmtPVkwzaVJvLUc1X01VVkxZekN0UGJCNVR3QUszdlJuTzJJd3VzbTQwWk1jekRzR3R4bnhiSXp2RlpZalJCdGNHbE12ZEY4NFI2RmoxM1FEbDVkczlUNEYzT043a1V0THlSRnBTR0hoTExQM0VHOG9sS29QMS1LakJ6R25Dc2hhNmotbzVqMU9Yei1iMTRyUElsOWfSAeoBQVVfeXFMTmlBeHFWQ0lJbV9LSHo0RWRFWXZUd2J4SF9KV29CQnhMTkd0dnRnZFlQbXpPZ1ZuQjVuUVF5djhqN1V1NURXVnJkSEo0c0ZIMkdJcFlkM2JrT1ZMM2lSby1HNV9NVVZMWXpDdFBiQjVUd0FLM3ZSbk8ySXd1c200MFpNY3pEc0d0eG54Ykl6dkZaWWpSQnRjR2xNdmRGODRSNkZqMTNRRGw1ZHM5VDRGM09ON2tVdEx5UkZwU0dIaExMUDNFRzhvbEtvUDEtS2pCekduQ3NoYTZqLW81ajFPWHotYjE0clBJbDln?oc=5"
+          }
+        ]
       },
       "country": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "India's economic landscape over the past 24 hours has been dominated by robust third-quarter GDP growth reaching nearly 8 percent, driven by strong exports and accelerating industrial output. However, this growth has heightened expectations among top economists for imminent interest rate hikes to counter potential inflation pressures, while unfavorable weather continues to pose risks to the agricultural sector.",
+        "articles": [
+          {
+            "title": "India’s GDP grew by 7.9% in third quarter, strengthening case for rate hike - The Real Economy Blog",
+            "source": "The Real Economy Blog",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55LXNGeDJ2cWFlZFlpa3JTOEowVTFaaFhLSW9sZjVHVW9JSUcySzFjVzFyalhMSXg1Y1dydVM1MTF0b3BEbFRTb0FTNXk1N3Q0a2lQSFE3MW5hTmRMTGZycXAtTTJHeHJENUpMZHFDXzByYmk2Uldodlpn?oc=5"
+          },
+          {
+            "title": "Unfavourable weather sows uncertainty for India's farmers, economic growth - Reuters",
+            "source": "Reuters",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMFM0U29VZEpLSERsUmFOUTRqd0lnZlB0cHhUNFZjWm10R0tNN1l2VjRSLWhFcDduT1hEUmJCSDNiQ0lfbzN3ZVdnMWhCcVZXSUJpc1pjMms2TVh3bGl1NnJYR0VNcnhHTzZqUFR3SnJEalZJVThzQm5jUGxSaWF4aWpXVmpvQ3h1M0kyamJyVm5jM2tKakNNMmNnSEtHWHVibGNNMFgxMXFnNWNvY01OZE5vanVwQ0lWY01GX3lnVlpsc00?oc=5"
+          },
+          {
+            "title": "Top Economists See Bigger India Rate Hike on GDP, Inflation - Bloomberg.com",
+            "source": "Bloomberg.com",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUNTdHI2WTNkbzQyYVFSN2k4RV9XMDJUNWw2NGd5WlVoVXJiUDl1Z3NHRkJLWFMzZjNVVTVfN2lBQ2ZXajN0UlJkdWstcUt6dU9nR2llWEFiRnJfZ1FMc3UyYU1uTnZLUDFFT29CN1pBbW44cldhOGsxVUlUZXU4LUlsYlpncEJKVFBjc3NCTjJ3Y0pIeGpMcURpTHhEa1RSYXI1dk9RT1cwa0c3am9BQkxR?oc=5"
+          },
+          {
+            "title": "India’s industrial growth accelerated in October - The Real Economy Blog",
+            "source": "The Real Economy Blog",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjd5RjgwTjB4TXhCYWJkczktb20zc1A5WVNqeFA3Mmw5Q0FwSGFuQVBxNHRfalBrV1p5aGVSeUowcWx0eDNaOUpNaVVIWGdhZG5Va0xMVmk4TF9UeHFMT1g0RnBlb3RFd2dCYlNmOWlqdV80VV9iVmk3cWZvN0pkRjNqWEw?oc=5"
+          },
+          {
+            "title": "India Should Not Simply Replicate the Global North's AI-Labour Policies - orfonline.org",
+            "source": "orfonline.org",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHJ6ZHc0cHh4WWxaN2h1Xy1kbU85aHEzdk8wLXo0MDRXMWVDUW5MMFJ0bGdTNVNOczcwcEpEUjlMWV9PN2FiM1JmdVlFVjNqR1BkcjdZcWlTOXlKdExtYS05djFybWlhMmRQcDlwQ054SzJhSDlXdHdMWWlUQnVQNFF2eHF0bzBaQUVodzhMUUNpaF9QRDcwWTBnZXpiclE5Qi1oTV92ekstaXY2YUVV?oc=5"
+          },
+          {
+            "title": "India’s IPL is getting too rich for cricket - Deccan Herald",
+            "source": "Deccan Herald",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVFNT0U2WnZqSnJDeHBJT1RaVGZobjRsOG1tOTM5dTVOdDYtU3NmM2U3LUp5QnEwVEdzMmpscWkxOEJyMklPcjNkcExIQml4SnB6WVB5Zm0zU0x5WlVaNXUyelRxOXB2ejdpVmVJaUxKcTNGYUFVakpVUlFjTENiU0t6aVY2bWdUbGJ4VnFWVWF6UVFMQzE3eHFB?oc=5"
+          },
+          {
+            "title": "‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold? - The Indian Express",
+            "source": "The Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdHZBVVQ0UHpJZ0FOd2ZkXzBFSjk4LUJsLXQtMkFfSldKV3hwaVU2T2JncFZEZ1VOZ1ZWbHo2WUVnc1dFeDNncWkyZkMxTDUyazA5QUE2VVI2aFpSbEpPejhDdFFVOWtLc1JacFVmMkhsLTJ0LU9jNDNyVkt0aVkwRkk2Z1gweEFJcjdabEVSeUw0bjRMRllHNEczYmFnaVVjWWhZYmNrYjNzVFZKSVZSX1draFVpSDRKT1dDYmJoZXppMGZkd2EwNzdBaDF5ZkxLa0VUQ0xCRVh6UdIB4AFBVV95cUxQdmtweGthek5oeVBacmswMDdIRVM1TnVWU2phd2l2NjVYU0IwcUg4dWJpS2NOTXV1dkNIbXp4NFVPams3S3RjSkVGOGUxN0gzYy1TVGNqcTBxblQ3bWp2WGVmQ0tFN0g3WmJhS0NXc3lhN25SdG51RHllbnFWdW0zS28zUG1HUHVrTjFsTU56WDllMlNackJBMHV1LUhncTR0NFE2ZkN0Rk96LW9PYTV0OVZQN3F5X281YnZfbjM1WnZhamlWUVJCdHd0TzdkTzYzR2Z6SURlLUx5eWVnYnBMRA?oc=5"
+          },
+          {
+            "title": "India’s IPL Is Getting Too Rich for Cricket - Bloomberg.com",
+            "source": "Bloomberg.com",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNREZpV1VRRWhTYVFFckQ0UHRjZDhickZmQW9pVkVCeXJTNVIyVXpIMk9PcGhjYUlpSnd2bUFBM1hOY2Z4eG9sZkxsRlBDZ0xpeW1zaFhIRHFlbDRnbDJfd3NfV19RVGZxcGFSZVlKVGVHNXhLUVJ2SGxXc2Q2ZzNHbDduRExrNXBneDZpTm96ai1XSGpWUnlZQy1pSGRUZw?oc=5"
+          }
+        ]
       },
       "world": {
-        "summary": "No notable stories turned up for this topic and region in the last day.",
-        "articles": []
+        "summary": "Global economic discussions over the past 24 hours focused heavily on the intersection of climate and finance, including the emerging economics of extreme weather, resilience, and carbon dioxide removal initiatives. Additional reports highlighted the ongoing impacts of immigration on the U.S. economy and technological shifts in specialized sectors like nuclear recycling.",
+        "articles": [
+          {
+            "title": "Rouse named among Poets&Quants’ 50 best professors - Elon University",
+            "source": "Elon University",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbE5CajZZSmpNalZtYzFqSTZwbTd4dUlxQm90OGFmV1Z4SVRPNkktWFFRS3d4bXVOVjRjc01UTmtKTk8wa0dyS2djZVAtdmlJMFVjMTRaMmZoTEdYSE91QUg2bUM0QTFMZWItS2R4TGwyM04wTlRZOTVUWnJKb1VQd2pTS09XaU5lMlVmbUhjRGNTQQ?oc=5"
+          },
+          {
+            "title": "Immigration and the U.S. economy: Highlights from our webinar - The Journalist's Resource",
+            "source": "The Journalist's Resource",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXbG94c2t0SlpfV2pieDNzWnJZd3BPYkhNazBUaUM5Zm1mN0Fuc2NrZUhiM3Z0YTdnMzdCTlRGWm5ZOEZJQXpmVV9lR0FEdjdTR0xhMlhhN3dnNzdVY2FTMmtfcFltYVlzaUFGdU9QLW10Z1lZU0hreTNYbE1OZw?oc=5"
+          },
+          {
+            "title": "The Economics of Resilience - International Banker",
+            "source": "International Banker",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CYlhoZFAzSENlS0p1cWNiWjdOZVJLSm1mYmNBdWFydlNpUE51ekJ1UEZrOVJ3V2ZFQ29lVlppWGF6N2ZkeGxyUV84LVNUUjR1SXdJbm1ZNGRqNXVaWENTU0oxNGxVR3hoUnlzRFFhNXVhUEdtSklieXJR?oc=5"
+          },
+          {
+            "title": "SHINE, University of Alabama at Birmingham and Oak Ridge National Laboratory pioneer uranium crystallization process that could reshape nuclear recycling economics - The University of Alabama at Birmingham",
+            "source": "The University of Alabama at Birmingham",
+            "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOTTdYTXJrWlRiUm1GLWpQM2VERGhtb0ZJUlo1eUlVX1F4N3FjMTcxTGtiY095Sy1ZS1JWeUdOUG9mMlVVaHBXLTllVHk0WTFlNzNlUm9JU1V3ZEpsZVBNcEdNYTJCUTg0aUJqQjl6aXlHYUl5UDhZdXVZYVpkdUpwTUpBSnNmOFBZNkVvY3dDZndDb1NjSWNRNWpxUFdEUDBlWTBYNDV2aDBHS2NaOXM5WXYwUkpMYUZZdVdrSTBDcFU0VlNBWkc2ZHBWVnJ5ZVpMQTllY2pMdHpXcm5xZzl3MkUtWl9GcUhNazJCSkpnWGgwT1dUMTRCb1dfSTRMOE4yN0FGTEVENlZNTjRvdjFWLUo1Smp3WnNYMUNPekJJcFlxd1dZeFBCTE1laWtDRjNF?oc=5"
+          },
+          {
+            "title": "The New Economics of Extreme Weather - CNBC",
+            "source": "CNBC",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHh0RjlnQ202eFVQcXlDdmNOTzh4U0lYR0hjSTBjVnY1Y3g0MC1WWmVrZENITmIyU0RwTmYtbDREU2gwOF9mZDlZMURSLWZmVzVETGYwWEswWmNaTVdyYi1lT185THVmakMxLWZpdEZqWVM3SkRPelMyUi1mZFdpb2h0ZldFZw?oc=5"
+          },
+          {
+            "title": "The Economic Case for Carbon Dioxide Removal - Bipartisan Policy Center",
+            "source": "Bipartisan Policy Center",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX2laU3A0QzA1Tk1XM1c5TU00dlRLVDFPZ2M5clpBNnhiT0dNY3pmVGtoc1NXNUhyTmJHbE9mYXIzMktKX2ZCcFNGQ3A4QjhKNlVvaFVCUlJEekF0UkRZa09SUURUcUtNSHNqZ3dXV2s0SFo4ZC1LR3dUcGJEcW45cTJWUFVvYzJIeVhIWHphNA?oc=5"
+          },
+          {
+            "title": "Why new physicians need AI judgment, not just AI tools - Medical Economics",
+            "source": "Medical Economics",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMkZkeFRIWUZWdHYtQVBTNjJpc0psZXhRMDZaVEd5YkdCZW16MHlEY3BLYVZia2RveklhU0dWTVluOFJYOXRqaTQzaUQ0cjBzVlc0UWpvRkttMGNBM1BGbjhpemkzMjU5LTFxd1NWTk4xOXJKTXo2WHRia0llMTRXb0h3bWQzN1FSOHMxaVJjd1I?oc=5"
+          },
+          {
+            "title": "U of I to host Farm Economics Summits - FarmWeekNow",
+            "source": "FarmWeekNow",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTWJqSVI3NkJVZ1VmRTBCU1pUSS1iSmdQOGMtQ0FmSnpWamcxaW93MUpSQTJwczY0aXRnakMzbVdLMW5rQVFFc0k3TENEaHB6RmdEVUtscWpLNEp6LWhhc2dsRDZBZk5DcVJnWU1pTEIxQlcwSC0wSmN2aWZ2bGF2a3lCeWhkNm5TZVhoY0lRSmozZ0JfV0t1djAtMHF3YTRSTndhMFIxR1FWMUNyUHYtaHJWa1lVc0VaSFhYVUVla2E3YUdBVjhvSw?oc=5"
+          }
+        ]
       }
     }
   }
